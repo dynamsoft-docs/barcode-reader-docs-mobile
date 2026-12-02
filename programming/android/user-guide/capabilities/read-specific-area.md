@@ -35,8 +35,8 @@ mCamera.scanRegion = DSRect(0.15f, 0.25f, 0.85f, 0.65f, true)
 
 **Related APIs**
 
-- [`CameraEnhancer`]({{ site.dbr_android_api }}camera-enhancer/camera-enhancer.html)
-  - [`setScanRegion`]({{ site.dbr_android_api }}camera-enhancer/camera-enhancer.html#setscanregion)
+- [`CameraEnhancer`]({{ site.dce_android }}primary-api/camera-enhancer.html)
+  - [`setScanRegion`]({{ site.dce_android }}primary-api/camera-enhancer.html#setscanregion)
 
 ## Set an ROI via Simplified Settings
 

@@ -55,7 +55,7 @@ This release includes security maintenance updates to ensure continued protectio
 
 ### Fixed
 
-- Fixed a bug that some OneD barcodes without start & stop characters are not decoded when parameter [`RequireStartStopChars`]({{ site.parameters_reference }}require-start-stop-chars.html) is set to 0.
+- Fixed a bug that some OneD barcodes without start & stop characters are not decoded when parameter `RequireStartStopChars` is set to 0.
 - Fixed a crash bug by adding protection in algorithm.
 
 ### Improved
@@ -96,15 +96,15 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### New
 
-- Added a new method [`setLogConfig`](../api-reference/primary-status-retrieval.html#setlogconfig) so that users can set whether to save the log to a file and where the log file will be saved. Enumeration [`EnumLogMode`](../../enumeration/log-mode.html) is added so that users can set whether to save the log information.
-- Enabled decoding methods [`decodeFileWithName`](../api-reference/primary-decode.html#decodefilewithname), [`decodeFileinMemory`](../api-reference/primary-decode.html#decodefileinmemory) and [`decodeBase64`](../api-reference/primary-decode.html#decodebase64) to read EXIF data of the given image so that the library can obtain the orientation information when processing image file.
-- Enabled decoding method [`decodeImage`](../api-reference/primary-decode.html#decodeimage) to read orientation information from `UIImage`.
-- Override method [`decodeBuffer`](../api-reference/primary-decode.html#decodebuffer). You can input an [`iImageData`](../api-reference/auxiliary-iImageData.html) object as the barcode decoding parameter. The library can obtain the orientation information from the `iImageData` object.
-- Added a new property [`transformationMatrix`](../api-reference/auxiliary-iLocalizationResult.html#transformationmatrix) to class `iLocalizationResult` so that the library can output a transformation matrix for users to transform the coordinates of the barcode result.
-- Added a new property [`duplicateForgetTime`](../api-reference/primary-video.html#duplicateforgettime) to filter out all duplicate barcode results for a period of time when processing video streaming.
-- Added new properties [`hasLeftRowIndicator`](../api-reference/auxiliary-iPDF417Details.html#hasleftrowindicator) and [`hasRightRowIndicator`](../api-reference/auxiliary-iPDF417Details.html#hasrightrowindicator) to class `iPDF417Details` to return whether the left or right row indicator of the PDF417 barcode is detected.
-- Added a new member [`BF2_ALL`](../../enumeration/barcode-format.html) to enumeration `BarcodeFormatIds_2`.
-- Extended the features of <a href="https://www.dynamsoft.com/barcode-reader/docs/core/parameters/reference/deformation-resisting-modes.html?ver=latest" target="_blank">`DeformationResistingModes`</a>:
+- Added a new method `setLogConfig` so that users can set whether to save the log to a file and where the log file will be saved. Enumeration `EnumLogMode` is added so that users can set whether to save the log information.
+- Enabled decoding methods `decodeFileWithName`, `decodeFileinMemory` and `decodeBase64` to read EXIF data of the given image so that the library can obtain the orientation information when processing image file.
+- Enabled decoding method `decodeImage` to read orientation information from `UIImage`.
+- Override method `decodeBuffer`. You can input an `iImageData` object as the barcode decoding parameter. The library can obtain the orientation information from the `iImageData` object.
+- Added a new property `transformationMatrix` to class `iLocalizationResult` so that the library can output a transformation matrix for users to transform the coordinates of the barcode result.
+- Added a new property `duplicateForgetTime` to filter out all duplicate barcode results for a period of time when processing video streaming.
+- Added new properties `hasLeftRowIndicator` and `hasRightRowIndicator` to class `iPDF417Details` to return whether the left or right row indicator of the PDF417 barcode is detected.
+- Added a new member `BF2_ALL` to enumeration `BarcodeFormatIds_2`.
+- Extended the features of `DeformationResistingModes`:
   - Extended the valid mode arguments of `DRM_BROAD_WARP`, `DRM_LOCAL_REFERENCE` and `DRM_DEWRINKLE` with two new arguments: `GrayscaleEnhancementMode` and `BinarizationMode`.
   - Support mode `DRM_AUTO`.
 
@@ -119,12 +119,12 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### Changed
 
-- Method [`toUIImage`](../api-reference/auxiliary-iImageData.html#touiimage) in class `iImageData` will rotate the image physically according the `orientation` property.
+- Method `toUIImage` in class `iImageData` will rotate the image physically according the `orientation` property.
 
 #### Fixed
 
 - Fixed a bug that DotCodes might not be decoded when they are densely arranged.
-- Fixed a crash bug when trying to output a template which includes customized value for parameterd <a href="https://www.dynamsoft.com/barcode-reader/docs/core/parameters/reference/barcode-text-regex-pattern.html?ver=latest" target="_blank">`BarcodeTextRegEexPattern`</a>.
+- Fixed a crash bug when trying to output a template which includes customized value for parameterd `BarcodeTextRegEexPattern`.
 
 #### Removed
 
@@ -147,9 +147,9 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### New
 
-- Added an argument [`IsOneDStacked`]({{ site.parameters_reference }}localization-modes.html#isonedstacked) to `LM_SCAN_DIRECTLY` to process stacked OneD barcodes.
-- Added a parameter [`PatchCodeSearchingMargins`]({{ site.parameters_reference }}patchcode-searching-margins.html) to specify the searching area of PatchCode.
-- Added the supported data format of [`FormatSpecification.PartitionModes`]({{ site.parameters_reference }}partition-modes.html) to enhance the readability of the parameters. Users can use a list of enumeration names to specify the `PartitionModes`.
+- Added an argument `IsOneDStacked` to `LM_SCAN_DIRECTLY` to process stacked OneD barcodes.
+- Added a parameter `PatchCodeSearchingMargins` to specify the searching area of PatchCode.
+- Added the supported data format of `FormatSpecification.PartitionModes` to enhance the readability of the parameters. Users can use a list of enumeration names to specify the `PartitionModes`.
 
 #### Improved
 
@@ -162,7 +162,7 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### Deprecated
 
-- Deprecated the attribute `barcodeFormatString_2` of [`TextResult`](../api-reference/auxiliary-iTextResult.html), [`ExtendedResult`](../api-reference/auxiliary-iExtendedResult.html) and [`LocalizationResult`](../api-reference/auxiliary-iLocalizationResult.html). All the barcode format strings will be returned by the attribute [`barcodeFormatString`](../api-reference/auxiliary-iTextResult.html#barcodeformatstring).
+- Deprecated the attribute `barcodeFormatString_2` of `TextResult`, `ExtendedResult` and `LocalizationResult`. All the barcode format strings will be returned by the attribute `barcodeFormatString`.
 
 ## 9.2.13 (09/05/2022)
 
@@ -196,26 +196,26 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### New
 
-- Added a new method [`setDeviceFriendlyName`]({{ site.oc_api }}primary-license.html#setdevicefriendlyname) to set a human-readable name that identifies the device.
-- Added a new method [`decodeFileInMemory`]({{ site.oc_api }}primary-decode.html#decodefileinmemory) to decode from the images that are stored in memory.
-- Added a new interface [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html). It acts as an adapter that transfers image data from external resources to the format that can be recognized by the Barcode Reader. The following APIs are available for users to reduce the code complexity when working with [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html):
-  - [`setImageSource`]({{ site.oc_api }}primary-video.html#setimagesource): Set [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html) as the source of image data.
-  - [`startScanning`]({{ site.oc_api }}primary-video.html#startscanning): Start obaining image from the [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html) continuously.
-  - [`stopScanning`]({{ site.oc_api }}primary-video.html#stopscanning): Stop obtaining image from the [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html).
-  - [`TextResultListener`]({{ site.oc_api }}protocol-dbrtextresultdelegate.html): The protocol that includes a callback method for users to receive decoded barcode results when decoding from the [`ImageSource`]({{ site.oc_api }}protocol-imagesource.html).
-- Added a new method [`minImageReadingInterval`]({{ site.oc_api }}primary-video.html#minimagereadinginterval) to set the minimum interval between consecutive barcode decoding processes.
+- Added a new method `setDeviceFriendlyName` to set a human-readable name that identifies the device.
+- Added a new method `decodeFileInMemory` to decode from the images that are stored in memory.
+- Added a new interface `ImageSource`. It acts as an adapter that transfers image data from external resources to the format that can be recognized by the Barcode Reader. The following APIs are available for users to reduce the code complexity when working with `ImageSource`:
+  - `setImageSource`: Set `ImageSource` as the source of image data.
+  - `startScanning`: Start obaining image from the `ImageSource` continuously.
+  - `stopScanning`: Stop obtaining image from the `ImageSource`.
+  - `TextResultListener`: The protocol that includes a callback method for users to receive decoded barcode results when decoding from the `ImageSource`.
+- Added a new method `minImageReadingInterval` to set the minimum interval between consecutive barcode decoding processes.
 
 ## 9.0.2 (05/26/2022)
 
 ### New
 
 - Added the following property/Method to iImageData class:
-  - [`toUIImage`]({{ site.oc_api }}auxiliary-iImageData.html#touiimage): The method that can convert the iImageData to an UIImage.
-  - [`orientation`]({{ site.oc_api }}auxiliary-iImageData.html#orientation): The property that indicates the orientation of the image.
+  - `toUIImage`: The method that can convert the iImageData to an UIImage.
+  - `orientation`: The property that indicates the orientation of the image.
 
 ### Changed
 
-- Changed [`getVersion`]({{ site.oc_api }}primary-status-retrieval.html#getversion) from a dynamic method to a static method. The format of the return value is changed as well.
+- Changed `getVersion` from a dynamic method to a static method. The format of the return value is changed as well.
 
 ### Fixed
 
@@ -241,17 +241,17 @@ This release includes security maintenance updates to ensure continued protectio
 
 #### New
 
-- Added `EnumBarcodeFormatCODE11` under enumeration [`EnumBarcodeFormat`]({{ site.mobile_enum }}barcode-format.html?lang=objc,swift) to specify newly supported barcode format, Code 11. The enumeration value of `EnumBarcodeFormatONED` and `EnumBarcodeFormatALL` are updated as well.
-- Added `EnumBarcodeFormat2PHARMACODEONETRACK`, `EnumBarcodeFormat2PHARMACODETWOTRACK` and `EnumBarcodeFormat2PHARMACODE` under enumeration [`EnumBarcodeFormat_2`]({{ site.mobile_enum }}barcode-format2.html?lang=objc,swift) to specify newly supported barcode format, Pharmacode.
-- Added a new error code [`DBRERR_PHARMACODE_LICENSE_INVALID`]({{ site.mobile_enum }}error-code.html#error-code--10062) which will be returned when the license of Pharmacode is invalid.
-- Added `EnumDeformationResistingModeBroadWarp`, `EnumDeformationResistingModeLocalReference` and `EnumDeformationResistingModeDewrinkle` under enumeration [`EnumDeformationResistingMode`]({{ site.mobile_enum }}deformation-resisting-mode.html) to apply new deformation resisting modes.
-- Added a parameter [`FormatSpecification.VerifyCheckDigit`]({{ site.parameters_reference }}verify-check-digit.html).
-- Added new argument [`ConfidenceThreshold`]({{ site.parameters_reference }}localization-modes.html#confidencethreshold) to the `LocalizationModes` mode arguments.
-- Added static method [`DynamsoftBarcodeReader.initLicense`]({{ site.oc_api }}primary-license.html#initlicense) to replace legacy license activation APIs.
-- Added protocol [`DBRLicenseVerificationListener`]({{ site.oc_api }}protocol-dmdlslicenseverificationdelegate.html) to get license verification callback when using `DynamsoftBarcodeReader.initLicense`.
-- Added protocol [`DBRTextResultListener`]({{ site.oc_api }}protocol-dbrtextresultdelegate.html).
-- Added protocol [`DBRIntermediateResultListener`]({{ site.oc_api }}protocol-dbrintermediateresultdelegate.html).
-- Added the following image [decoding methods]({{ site.oc_api }}primary-decode.html). The parameter `templateName` is not required in the new methods.
+- Added `EnumBarcodeFormatCODE11` under enumeration `EnumBarcodeFormat` to specify newly supported barcode format, Code 11. The enumeration value of `EnumBarcodeFormatONED` and `EnumBarcodeFormatALL` are updated as well.
+- Added `EnumBarcodeFormat2PHARMACODEONETRACK`, `EnumBarcodeFormat2PHARMACODETWOTRACK` and `EnumBarcodeFormat2PHARMACODE` under enumeration `EnumBarcodeFormat_2` to specify newly supported barcode format, Pharmacode.
+- Added a new error code `DBRERR_PHARMACODE_LICENSE_INVALID` which will be returned when the license of Pharmacode is invalid.
+- Added `EnumDeformationResistingModeBroadWarp`, `EnumDeformationResistingModeLocalReference` and `EnumDeformationResistingModeDewrinkle` under enumeration `EnumDeformationResistingMode` to apply new deformation resisting modes.
+- Added a parameter `FormatSpecification.VerifyCheckDigit`.
+- Added new argument `ConfidenceThreshold` to the `LocalizationModes` mode arguments.
+- Added static method `DynamsoftBarcodeReader.initLicense` to replace legacy license activation APIs.
+- Added protocol `DBRLicenseVerificationListener` to get license verification callback when using `DynamsoftBarcodeReader.initLicense`.
+- Added protocol `DBRTextResultListener`.
+- Added protocol `DBRIntermediateResultListener`.
+- Added the following image decoding methods. The parameter `templateName` is not required in the new methods.
   - `DynamsoftBarcodeReader.decodeBuffer`
   - `DynamsoftBarcodeReader.decodeImage`
   - `DynamsoftBarcodeReader.decodeFileWithName`

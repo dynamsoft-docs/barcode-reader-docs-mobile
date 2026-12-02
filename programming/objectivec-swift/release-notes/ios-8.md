@@ -38,9 +38,9 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 
 #### New
 
-- Added methods [`setCameraEnhancer`]({{ site.oc_api }}primary-video.html#setcameraenhancer) to replace `SetCameraEnhancerPara` and `iDCESettingParameters`. This method will simplify the binding of the Camera Enhancer to the Barcode Reader.
-- Added methods [`startScanning`]({{ site.oc_api }}primary-video.html#stopscanning) and [`stopScanning`]({{ site.oc_api }}primary-video.html#stopscanning) to control the start and stop of the video streaming barcode decoding thread. These methods are only active when using the Dynamsoft Camera Enhancer along with the Barcode Reader.
-- Overwrited method [`updateRuntimeSettings`]({{ site.oc_api }}primary-parameter-and-runtime-settings-basic.html#updateruntimesettings). Users can specify a member of [`EnumPresetTemplate`]({{ site.mobile_enum }}preset-template.html?lang=objc,swift) in the method to select a preset parameter setting template for barcode decoding.
+- Added methods `setCameraEnhancer` to replace `SetCameraEnhancerPara` and `iDCESettingParameters`. This method will simplify the binding of the Camera Enhancer to the Barcode Reader.
+- Added methods `startScanning` and `stopScanning` to control the start and stop of the video streaming barcode decoding thread. These methods are only active when using the Dynamsoft Camera Enhancer along with the Barcode Reader.
+- Overwrited method `updateRuntimeSettings`. Users can specify a member of `EnumPresetTemplate` in the method to select a preset parameter setting template for barcode decoding.
 
 #### Improved
 
@@ -86,21 +86,21 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 #### New
 
 - Added xcframework to the install package.
-- Added a new `LocalizationModes` item [`LM_ONED_FAST_SCAN`]({{site.parameters_reference}}localization-modes.html#lm_oned_fast_scan), which significantly improved the localization speed for 1D barcodes.
+- Added a new `LocalizationModes` item `LM_ONED_FAST_SCAN`, which significantly improved the localization speed for 1D barcodes.
 
 #### Improved
 
 - Improved the confidence calculation algorithm for 2D barcode results. Users can get even more accurate results by configuring the confidence filter.
-- Improved the barcode reading speed by applying the localized barcodes filter. The barcodes will be filtered according to the parameters [`BarcodeHeightRangeArray`]({{site.parameters_reference}}barcode-height-range-array.html), [`BarcodeWidthRangeArray`]({{site.parameters_reference}}barcode-width-range-array.html), [`BarcodeAngleRangeArray`]({{site.parameters_reference}}barcode-angle-range-array.html) and [`MinRatioOfBarcodeZoneWidthToHeight`]({{site.parameters_reference}}min-ratio-of-barcode-zone-width-to-height.html).
+- Improved the barcode reading speed by applying the localized barcodes filter. The barcodes will be filtered according to the parameters `BarcodeHeightRangeArray`, `BarcodeWidthRangeArray`, `BarcodeAngleRangeArray` and `MinRatioOfBarcodeZoneWidthToHeight`.
 - Updated the exception message when the full license is invalid or has expired.
 
 #### Breaking Change(s)
 
-- The low confidence barcode results will no longer be returned by default. The default value of parameter [`minResultConfidence`]({{site.parameters_reference}}min-result-confidence.html) is preset to 30, which can filter out the majority of misreading results and keep as many correct results as possible.
+- The low confidence barcode results will no longer be returned by default. The default value of parameter `minResultConfidence` is preset to 30, which can filter out the majority of misreading results and keep as many correct results as possible.
 
 #### API Changes
 
-- Removed the class `iTextResultEx`. Merged all `iTextResultEx` properties to [`iTextResult`]({{site.oc_api}}auxiliary-iTextResult.html).
+- Removed the class `iTextResultEx`. Merged all `iTextResultEx` properties to `iTextResult`.
 - Removed the method `getEnabledResultVerificationStatus` from the `BarcodeReader` Class.
 - Removed the method `getEnabledDuplicateFilterStatus` from the `BarcodeReader` Class.
 
@@ -131,7 +131,7 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 
 #### Improved
 
-- Improved the [`confidence`]({{site.oc_api}}auxiliary-iExtendedResult.html#confidence) algorithm for 1D barcode results. Users can get even more accurate results by configuring the `confidence` filter.
+- Improved the `confidence` algorithm for 1D barcode results. Users can get even more accurate results by configuring the `confidence` filter.
 
 ### Fixed
 
@@ -141,8 +141,8 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 
 ### New
 
-- Added a new attribute [`isMirrored`]({{site.oc_api}}auxiliary-iTextResult.html#ismirrored) to the `iTextResultEx` class. `isMirrored` returns whether the barcode is mirrored.
-- Added a new attribute [`isDPM`]({{site.oc_api}}auxiliary-iTextResult.html#isdpm) to the `iTextResultEx` class. `isDPM` returns whether the barcode is recognized by the DPM mode.
+- Added a new attribute `isMirrored` to the `iTextResultEx` class. `isMirrored` returns whether the barcode is mirrored.
+- Added a new attribute `isDPM` to the `iTextResultEx` class. `isDPM` returns whether the barcode is recognized by the DPM mode.
 - Added a new argument, `ThresholdCompensation`, to the `BinarizationModes` mode arguments.
 
 ### Improved
@@ -156,15 +156,15 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 
 ### Fixed
 
-- Fixed an issue that happens when calling `initLicenseFromLTS` if [`handShakeCode`]({{site.oc_api}}auxiliary-iDMDLSConnectionParameters.html#handshakecode) is not set.
+- Fixed an issue that happens when calling `initLicenseFromLTS` if `handShakeCode` is not set.
 - Replaced the static library with a dynamic library to avoid compatibility issues with other Dynamsoft products or third-party libraries.
 
 ## 8.2.1 (05/27/2021)
 
 ### New
 
-- [Dynamsoft Camera Enhancer (DCE)]({{site.dce_ios}}) is now available for DBR users to quickly deploy the camera module. We added a new API and a new class to simplify the user operations when using DBR and DCE at the same time.  
-- Added a new class, [`iDCESettingParameters`]({{site.oc_api}}auxiliary-iDCESettingParameters.html), and a new API, [`SetCameraEnhancerParam`]({{site.oc_api}}primary-camera.html#setcameraenhancerparam), to enable the parameter transfer between DBR and the DCE. The parameter transferring will improve the focus ability of the camera.
+- Dynamsoft Camera Enhancer (DCE) is now available for DBR users to quickly deploy the camera module. We added a new API and a new class to simplify the user operations when using DBR and DCE at the same time.  
+- Added a new class, `iDCESettingParameters`, and a new API, `SetCameraEnhancerParam`, to enable the parameter transfer between DBR and the DCE. The parameter transferring will improve the focus ability of the camera.
 
 ### Improved
 
@@ -174,7 +174,7 @@ permalink: /programming/objectivec-swift/release-notes/ios-8.html
 
 ### New
 
-- Added a new mode argument, `FindAccurateBoundary`, to [`RegionPredetectionModes`]({{ site.parameters_reference }}Region-Predetection-Modes.html) that determines if the SDK attempts to find an accurate boundary when `RegionPredetectionModes` is set to `RPM_GENERAL_HSV_CONTRAST`.
+- Added a new mode argument, `FindAccurateBoundary`, to `RegionPredetectionModes` that determines if the SDK attempts to find an accurate boundary when `RegionPredetectionModes` is set to `RPM_GENERAL_HSV_CONTRAST`.
 - Added a new an attribute, `organizationID` (string) to `iDMLTSConnectionParameters`. The attribute adds a new layer of security for both full and trial licenses.
 
 ### Improved

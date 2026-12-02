@@ -55,7 +55,7 @@ var location: DSQuadrilateral? { get set }
 
 ### possibleFormats
 
-The possible format(s) of the barcode in the candidate barcode zone as [`EnumBarcodeFormat`]({{ site.mobile_enum }}barcode-format.html?lang=objc,swift) items.
+The possible format(s) of the barcode in the candidate barcode zone as [`EnumBarcodeFormat`](./enum/barcode-format.md.html) items.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

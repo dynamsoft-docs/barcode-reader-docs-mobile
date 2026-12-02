@@ -145,7 +145,7 @@ bool IsAutoZoomEnabled;
 
 ### barcodeFormats
 
-Defines the barcode format(s) (represented as [`EnumBarcodeFormat`](../barcode-reader/enum/barcode-format.md)) that the BarcodeScanner instance will be able to read.
+Defines the barcode format(s) (represented as [`EnumBarcodeFormat`]({{ site.dcv_flutter_api }}core/enum/barcode-format.html)) that the BarcodeScanner instance will be able to read.
 
 ```dart
 EnumBarcodeFormat barcodeFormats;

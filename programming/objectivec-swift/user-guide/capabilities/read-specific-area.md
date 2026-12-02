@@ -37,8 +37,8 @@ try? dce.setScanRegion(region)
 
 **Related APIs**
 
-- [`CameraEnhancer`]({{ site.dbr_ios_api }}camera-enhancer/camera-enhancer.html)
-   - [`setScanRegion`]({{ site.dbr_ios_api }}camera-enhancer/camera-enhancer.html#setscanregion)
+- [`CameraEnhancer`]({{ site.dce_ios }}primary-api/camera-enhancer.html)
+   - [`setScanRegion`]({{ site.dce_ios }}primary-api/camera-enhancer.html#setscanregion)
 
 ## Set an ROI via Simplified Settings
 
