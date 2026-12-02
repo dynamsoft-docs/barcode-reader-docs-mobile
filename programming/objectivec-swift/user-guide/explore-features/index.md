@@ -21,7 +21,7 @@ Once you have got an application running with Dynamsoft Barcode Reader iOS editi
 <!-- * [Read barcode from image]({{site.features}}read-different-source.html?lang=objc,swift) -->
 * [Read barcode from video streaming]({{site.features}}read-video-streaming-mobile.html?lang=objc,swift)
 * [Read a specific area/region]({{site.features}}barcode-scan-region-mobile.html?lang=objc,swift)
-* [Customize the UI]({{site.oc}}ui-configurations.html)
+* [Customize the UI](../ui-configurations.html)
 
 ## Handle Difficult Scenarios
 
