@@ -43,7 +43,7 @@ val config = BarcodeScannerConfig().apply {
 
 ### For Foundational Barcode Reader
 
-The following shows how to set the license in the code.
+Use [`initLicense(license, listener)`]({{ site.dcvb_android_api }}license/license-manager.html#initlicense) to initialize the license. This overload does not require an Android `Context`.
 
 <div class="sample-code-prefix"></div>
 >- Java
@@ -58,8 +58,8 @@ public class MainActivity extends AppCompatActivity {
           super.onCreate(savedInstanceState);
           setContentView(R.layout.activity_main);
           if (savedInstanceState == null) {
-             LicenseManager.initLicense("YOUR-LICENSE-KEY", this, (isSuccess, error) -> {
-                if (!isSuccess) {
+             LicenseManager.initLicense("YOUR-LICENSE-KEY", (isSuccess, error) -> {
+                if (!isSuccess && error != null) {
                    error.printStackTrace();
                 }
              });
@@ -75,9 +75,9 @@ class MainActivityKt : AppCompatActivity() {
           super.onCreate(savedInstanceState)
           setContentView(R.layout.activity_main_kt)
           if (savedInstanceState == null) {
-             LicenseManager.initLicense("YOUR-LICENSE-KEY", this) { isSuccess: Boolean, error: Exception ->
+             LicenseManager.initLicense("YOUR-LICENSE-KEY") { isSuccess, error ->
                 if (!isSuccess) {
-                   error.printStackTrace()
+                   error?.printStackTrace()
                 }
              }
           }
