@@ -305,6 +305,8 @@ func setUpCamera() {
 
 Now that all of the main functions are defined and configured, let's finish things off on the code side of things by completing the `viewDidLoad`, `viewWillAppear`, and `viewWillDisappear` functions.
 
+In `viewWillDisappear`, close the camera and stop capturing before calling [`clearBuffer()`]({{ site.dcvb_ios_api }}core/basic-structures/image-source-adapter.html#clearbuffer) to discard any remaining camera frames. `CameraEnhancer` inherits this method from `ImageSourceAdapter`. It clears buffered images, not the cached deep learning models discussed in Step 9.
+
 <div class="sample-code-prefix"></div>
 >- Objective-C
 >- Swift
@@ -330,6 +332,7 @@ Now that all of the main functions are defined and configured, let's finish thin
 - (void)viewWillDisappear:(BOOL)animated {
    [self.dce close];
    [self.cvr stopCapturing];
+   [self.dce clearBuffer];
    [super viewWillDisappear:animated];
 }
 ...
@@ -358,6 +361,7 @@ override func viewWillAppear(_ animated: Bool) {
 override func viewWillDisappear(_ animated: Bool) {
    dce.close()
    cvr.stopCapturing()
+   dce.clearBuffer()
    super.viewWillDisappear(animated)
 }
 ...
