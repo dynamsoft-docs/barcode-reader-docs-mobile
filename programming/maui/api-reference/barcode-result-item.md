@@ -36,6 +36,7 @@ class BarcodeResultItem extends CapturedResultItem
 | [`ModuleSize`](#modulesize) | *int* | Get the module size of the barcode. |
 | [`IsDPM`](#isdpm) | *bool* | Check whether the barcode is a DPM barcode. |
 | [`IsMirrored`](#ismirrored) | *bool* | Check whether the barcode is mirrored. |
+| [`IsInverted`](#isinverted) | *bool* | Indicates whether the barcode image has light bars on a dark background. |
 | [`ECISegments`](#ecisegments) | *ECISegment[]?* | The ECI segments of the decoded barcode. |
 
 The following properties are inherited from class [`CapturedResultItem`]({{ site.dcvb_maui_api }}core/captured-result-item.html).
@@ -125,6 +126,18 @@ Check whether the barcode is mirrored.
 ```csharp
 bool IsMirrored { get; }
 ```
+
+### IsInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+```csharp
+bool IsInverted { get; }
+```
+
+**Remarks**
+
+Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
 ### ECISegments
 

@@ -10,6 +10,12 @@ noTitleIndex: true
 
 # Release Notes for iOS SDK - 11.x
 
+## 11.6.6000
+
+### New
+
+- Added [`isInverted`]({{ site.dbr_ios_api }}barcode-result-item.html#isinverted) to `DSBarcodeResultItem` and [`isInverted`]({{ site.dbr_ios_api }}decoded-barcode-element.html#isinverted) to `DSDecodedBarcodeElement` to indicate whether the barcode image has light bars on a dark background.
+
 ## 11.6.5000 (11/13/2026)
 
 ### Fixed

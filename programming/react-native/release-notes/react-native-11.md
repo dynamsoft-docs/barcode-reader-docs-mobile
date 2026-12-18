@@ -9,6 +9,12 @@ breadcrumbText: Release Notes
 
 # Dynamsoft Barcode Reader React Native SDK - Release Notes
 
+## 11.6.6000
+
+### New
+
+- Added [`isInverted`]({{ site.dbr_react_native_api }}barcode-reader/barcode-result-item.html#isinverted) to `BarcodeResultItem` to indicate whether the barcode image has light bars on a dark background.
+
 ## 11.6.5000 (11/13/2026)
 
 ### New

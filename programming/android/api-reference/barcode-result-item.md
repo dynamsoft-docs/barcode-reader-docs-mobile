@@ -37,6 +37,7 @@ class BarcodeResultItem extends CapturedResultItem
 | [`getDetails`](#getdetails) | Returns the details of the decoded barcode. |
 | [`isDPM`](#isdpm) | Specifies if the decoded barcode is a DPM code or not. |
 | [`isMirrored`](#ismirrored) | Specifies if the decoded barcode is mirrored or not. |
+| [`isInverted`](#isinverted) | Indicates whether the barcode image has light bars on a dark background. |
 | [`getECISegments`](#getecisegments) | Returns the ECI segments of the decoded barcode. |
 
 The following methods are inherited from [`CapturedResultItem`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html).
@@ -179,6 +180,22 @@ boolean isMirrored()
 **Return Value**
 
 A `BOOL` value describing whether the barcode is mirrored or not.
+
+### isInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+```java
+boolean isInverted();
+```
+
+**Return Value**
+
+`true` if the barcode image is inverted; otherwise, `false`.
+
+**Remarks**
+
+Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
 ### getECISegments
 

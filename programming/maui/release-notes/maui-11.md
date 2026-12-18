@@ -10,6 +10,12 @@ noTitleIndex: true
 
 # Release Notes for MAUI SDK - 11.x
 
+## 11.6.6000
+
+### New
+
+- Added [`IsInverted`]({{ site.dbr_maui_api }}barcode-result-item.html#isinverted) to `BarcodeResultItem` to indicate whether the barcode image has light bars on a dark background.
+
 ## 11.6.5000 (11/25/2026)
 
 ### New

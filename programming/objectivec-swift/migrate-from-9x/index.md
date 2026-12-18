@@ -35,42 +35,18 @@ Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCapt
 
 ## Update the Libraries
 
-There are three ways in which you can include the `DynamsoftBarcodeReaderBundle` library in your app:
+Use Swift Package Manager (SPM) to upgrade to the `DynamsoftBarcodeReaderBundle` library. You can also update local XCFrameworks manually.
 
-### Option 1: Add the xcframeworks via Swift Package Manager
+<div class="blockquote-note"></div>
+> **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
 
-1. In your Xcode project, go to **File --> AddPackages**.
+### Add the SDK via Swift Package Manager (Recommended)
 
-2. In the top-right section of the window, search "https://github.com/Dynamsoft/barcode-reader-spm"
+Before switching to SPM, remove the old Dynamsoft SDK from your app target. If you installed it through a `Podfile`, remove the Dynamsoft entries and run `pod install` to update the workspace. Keep any unrelated pods.
 
-3. Select `barcode-reader-spm`, choose `Up to Next Major Version`, then click **Add Package**.
+Follow the [SPM installation steps](../user-guide.md#add-the-sdk-via-swift-package-manager-recommended).
 
-4. Check all the **xcframeworks** and add.
-
-### Option 2: Add the Frameworks via CocoaPods
-
-1. Add the frameworks in your **Podfile**, replace `TargetName` with your real target name.
-
-   ```sh
-   target 'ScanSingleBarcode' do
-      use_frameworks!
-
-   pod 'DynamsoftBarcodeReaderBundle','{version-number}'
-
-   end
-   ```
-
-   <div class="blockquote-note"></div>
-   > Please view [user guide](../user-guide.md#option-2-add-the-frameworks-via-cocoapods) for the correct version number.
-
-
-2. Execute the pod command to install the frameworks and generate workspace(**[TargetName].xcworkspace**):
-
-   ```sh
-   pod install
-   ```
-
-### Option 3: Add Local xcframeworks files
+### Add Local XCFrameworks
 
 1. Download the SDK package from the <a href="https://www.dynamsoft.com/barcode-reader/downloads/?utm_source=docs#mobile" target="_blank">Dynamsoft Website</a>. After unzipping, you will find a collection of **xcframework** files under the **Dynamsoft\Frameworks** directory.
 

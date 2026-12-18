@@ -44,6 +44,7 @@ class BarcodeResultItem : DSCapturedResultItem
 | [`details`](#details) | *DSBarcodeDetails \** | The details of the decoded barcode. |
 | [`isDPM`](#isdpm) | *BOOL* | Specifies if the decoded barcode is a DPM code or not. |
 | [`isMirrored`](#ismirrored) | *BOOL* | Specifies if the decoded barcode is mirrored or not. |
+| [`isInverted`](#isinverted) | *BOOL* | Indicates whether the barcode image has light bars on a dark background. |
 | [`eciSegments`](#ecisegments) | *NSArray<DSECISegment \*>\** | The ECI segments of the decoded barcode. |
 
 The following attributes are inherited from [`DSCapturedResultItem`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html).
@@ -241,6 +242,27 @@ Specifies if the decoded barcode is mirrored or not. Mirrored barcodes are read 
 ```swift
 var isMirrored: Bool { get }
 ```
+
+### isInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+@property (nonatomic, readonly, assign) BOOL isInverted;
+```
+2. 
+```swift
+var isInverted: Bool { get }
+```
+
+**Remarks**
+
+Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
 ### eciSegments
 
