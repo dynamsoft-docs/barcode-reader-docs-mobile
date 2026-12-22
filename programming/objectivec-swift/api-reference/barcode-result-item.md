@@ -58,7 +58,7 @@ The following attributes are inherited from [`DSCapturedResultItem`]({{ site.dcv
 
 ### format
 
-The format of the barcode. This format will be one of the [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) enumerations.
+The format of the barcode. This format will be one of the [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) enumerations.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

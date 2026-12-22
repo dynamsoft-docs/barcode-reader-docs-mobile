@@ -44,7 +44,7 @@ interface BarcodeResultItem extends CapturedResultItem
 
 ### format
 
-The format of the barcode. One of the [`EnumBarcodeFormat`]({{ site.dcv_react_native_api }}core/enum/barcode-format.html).
+The format of the barcode. One of the [`EnumBarcodeFormat`]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html).
 
 ```tsx
 format: EnumBarcodeFormat | bigint;

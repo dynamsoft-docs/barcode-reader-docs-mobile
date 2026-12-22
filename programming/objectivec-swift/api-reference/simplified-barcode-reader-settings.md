@@ -48,7 +48,7 @@ class SimplifiedBarcodeReaderSettings : NSObject
 
 ## barcodeFormatIds
 
-Defines a combined value of enumeration [`BarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) to specify which barcode format(s) the library should target.
+Defines a combined value of enumeration [`BarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) to specify which barcode format(s) the library should target.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

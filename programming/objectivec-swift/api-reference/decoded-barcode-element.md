@@ -168,7 +168,7 @@ Returns the `ErrorCode` if it fails. Otherwise, returns 0.
 
 ### getFormat
 
-Returns the format of the decoded barcode as a [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item.
+Returns the format of the decoded barcode as a [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -185,11 +185,11 @@ func getFormat() -> BarcodeFormat
 
 **Return Value**
 
-A [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item representing the format of the decoded barcode.
+A [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item representing the format of the decoded barcode.
 
 ### setFormat
 
-Set the format of the decoded barcode using a [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item.
+Set the format of the decoded barcode using a [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
