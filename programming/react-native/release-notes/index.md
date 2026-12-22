@@ -9,7 +9,7 @@ breadcrumbText: Release Notes
 
 # Dynamsoft Barcode Reader React Native SDK - Release Notes
 
-- [11.6.6000](react-native-11.md#1166000)
+- [11.6.6000 (12/22/2026)](react-native-11.md#1166000-12222026)
 - [11.6.5000 (11/13/2026)](react-native-11.md#1165000-11132026)
 - [11.6.2000 (08/25/2026)](react-native-11.md#1162000-08252026)
 - [11.4.3010 (07/09/2026)](react-native-11.md#1143000-07082026)

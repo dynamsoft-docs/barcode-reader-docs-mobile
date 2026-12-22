@@ -10,11 +10,19 @@ noTitleIndex: true
 
 # Release Notes for Android SDK - 11.x
 
-## 11.6.6000
+## 11.6.6000 (12/22/2026)
 
 ### New
 
 - Added [`isInverted()`]({{ site.dbr_android_api }}barcode-result-item.html#isinverted) to `BarcodeResultItem` and [`isInverted()`]({{ site.dbr_android_api }}decoded-barcode-element.html#isinverted) to `DecodedBarcodeElement` to indicate whether the barcode image has light bars on a dark background.
+
+### Fixed
+
+- Fixed several known crash issues.
+
+### Security Updates
+
+- Updated third-party libraries to incorporate the latest security fixes.
 
 ## 11.6.5000 (11/13/2026)
 
