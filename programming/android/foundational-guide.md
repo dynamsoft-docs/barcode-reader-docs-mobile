@@ -155,7 +155,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
 
 ### Initialize License
 
-1. Initialize the license in the file `MainActivity.java`.
+1. Initialize the license in `MainActivity` using [`initLicense(license, listener)`]({{ site.dcvb_android_api }}license/license-manager.html#initlicense). This overload does not require an Android `Context`.
 
    <div class="sample-code-prefix"></div>
    >- Java
@@ -170,8 +170,8 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
              super.onCreate(savedInstanceState);
              setContentView(R.layout.activity_main);
              if (savedInstanceState == null) {
-                LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", this, (isSuccess, error) -> {
-                   if (!isSuccess) {
+                LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", (isSuccess, error) -> {
+                   if (!isSuccess && error != null) {
                       error.printStackTrace();
                    }
                 });
@@ -187,9 +187,9 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
              super.onCreate(savedInstanceState)
              setContentView(R.layout.activity_main_kt)
              if (savedInstanceState == null) {
-                LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", this) { isSuccess: Boolean, error: Exception ->
+                LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9") { isSuccess, error ->
                    if (!isSuccess) {
-                      error.printStackTrace()
+                      error?.printStackTrace()
                    }
                 }
              }

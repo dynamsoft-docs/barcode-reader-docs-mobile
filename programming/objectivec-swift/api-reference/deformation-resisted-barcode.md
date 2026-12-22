@@ -73,7 +73,7 @@ var location: DSQuadrilateral? { get set }
 
 ### format
 
-A [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) enum that represents the format of the deformation-resisted barcode.
+A [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) enum that represents the format of the deformation-resisted barcode.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

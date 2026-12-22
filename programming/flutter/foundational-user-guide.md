@@ -24,7 +24,7 @@ The Foundational API provides full control over barcode scanning performance and
 * iOS
   * Supported OS: iOS 13+
   * Supported ABI: arm64 and x86_64
-  * Development Environment: Xcode 13+ (Xcode 14.1+ recommended)
+  * Development Environment: Use an Xcode version supported by your Flutter SDK. Swift Package Manager integration for this plugin requires Xcode 15 or later.
 
 ## Adding the Library
 
@@ -263,22 +263,16 @@ For more advanced customization options:
 
 ### iOS
 
-1. Install CocoaPods dependencies
+Use Swift Package Manager (SPM) to resolve the Dynamsoft iOS SDK. Use `dynamsoft_barcode_reader_bundle_flutter` 11.6.5000 or later, which declares the native Swift package dependency. Do not add the native SDK separately in Xcode.
 
-   Before the project can be deployed to an iOS device, the camera permissions and the developer signature must first be set. To add the camera permissions to the iOS portion of the app, we recommend first installing the **pods** dependencies to generate the **.xcworkspace** project under the ios folder (`ios/Runner.xcworkspace`). Please run the following commands from the root directory:
+<div class="blockquote-note"></div>
+> **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
 
-   ```bash
-   cd ios/
-   pod install --repo-update
-   ```
+1. Use Flutter 3.44 or later, which enables SPM by default. If you previously disabled it, run `flutter config --enable-swift-package-manager`. For existing projects, see [Flutter's SPM migration instructions](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers).
 
-2. Configure the project in Xcode
+2. Open `ios/Runner.xcworkspace` in Xcode. For the `Runner` target, add **Privacy – Camera Usage Description** under **Info** and configure **Signing & Capabilities**.
 
-   Open Runner.xcworkspace in Xcode and:
-
-   - Add **Privacy – Camera Usage Description** under **Project → Info**
-   - Configure **Signing & Capabilities**
-   - Connect your device and run the project
+3. Connect your iOS device and run `flutter run` from the project root. Flutter configures SPM for the project and resolves the plugin's native dependencies.
 
 ### Android
 

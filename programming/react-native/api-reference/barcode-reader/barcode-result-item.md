@@ -34,6 +34,7 @@ interface BarcodeResultItem extends CapturedResultItem
 | [`moduleSize`](#modulesize) | *int* | The size of the smallest module (dot or line) of the barcode. |
 | [`isDPM`](#isdpm) | *bool* | Indicates whether the barcode is a Direct Part Marking (DPM). |
 | [`isMirrored`](#ismirrored) | *bool* | Indicates whether the barcode image is mirrored. |
+| [`isInverted`](#isinverted) | *boolean* | Indicates whether the barcode image has light bars on a dark background. |
 | [`pdf417Details`](#pdf417details) | *[PDF417Details](pdf417-details.md)* | Represents extended info that is specific to PDF417 codes, if the decoded barcode is a PDF417 code. |
 | [`oneDCodeDetails`](#onedcodedetails) | *[OneDCodeDetails](oned-details.md)* | Represents extended info that is specific to 1D codes, if the decoded barcode is a 1D code. |
 | [`dataMatrixDetails`](#datamatrixdetails) | *[DataMatrixDetails](datamatrix-details.md)* | Represents extended info that is specific to DataMatrix codes, if the decoded barcode is a DataMatrix code. |
@@ -43,7 +44,7 @@ interface BarcodeResultItem extends CapturedResultItem
 
 ### format
 
-The format of the barcode. One of the [`EnumBarcodeFormat`]({{ site.dcv_react_native_api }}core/enum/barcode-format.html).
+The format of the barcode. One of the [`EnumBarcodeFormat`]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html).
 
 ```tsx
 format: EnumBarcodeFormat | bigint;
@@ -120,6 +121,18 @@ Indicates whether the barcode image is mirrored.
 ```tsx
 isMirrored: boolean;
 ```
+
+### isInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+```tsx
+isInverted: boolean;
+```
+
+**Remarks**
+
+Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
 ### qrCodeDetails
 

@@ -27,10 +27,10 @@ class SimplifiedBarcodeReaderSettings
 
 | Property | Type | Description |
 |----------|------|-------------|
-| [`barcodeFormatIds`](#barcodeformatids) | [*EnumBarcodeFormat*]({{ site.dcv_react_native_api }}core/enum/barcode-format.html) | Specifies which barcode format(s) the Barcode Reader will target. |
+| [`barcodeFormatIds`](#barcodeformatids) | [*EnumBarcodeFormat*]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html) | Specifies which barcode format(s) the Barcode Reader will target. |
 | [`expectedBarcodesCount`](#expectedbarcodescount) | *number* | Determines the expected barcode count, which can be set to 0 if the barcode count is unknown. |
 | [`localizationModes`](#localizationmodes) | *Array\<EnumLocalizationMode\>* | Defines which localization modes (as [`EnumLocalizationMode`]({{ site.dcv_react_native_api }}core/enum/localization-mode.html)) the barcode reader will use during the detection process. |
-| [`deblurModes`](#deblurmodes) | *Array\<EnumDeblurMode\>* | Sets which deblur algorithms (as [`EnumDeblurMode`]({{ site.dcv_react_native_api }}core/enum/deblur-mode.html)) the library will apply during the detection process when dealing with blurry images/frames. |
+| [`deblurModes`](#deblurmodes) | *Array\<EnumDeblurMode\>* | Sets which deblur algorithms (as [`EnumDeblurMode`]({{ site.dbr_react_native_api }}barcode-reader/enum/deblur-mode.html)) the library will apply during the detection process when dealing with blurry images/frames. |
 | [`minResultConfidence`](#minresultconfidence) | *number* | Specifies the minimum barcode result confidence to help filter out inaccurate results. |
 | [`minBarcodeTextLength`](#minbarcodetextlength) | *number* | Sets the minimum barcode text length (in characters) for the barcode result to be considered valid. |
 | [`barcodeTextRegExPattern`](#barcodetextregexpattern) | *string* | Defines a regular expression pattern that the barcode text must match to be considered valid. |
@@ -41,7 +41,7 @@ class SimplifiedBarcodeReaderSettings
 
 ### barcodeFormatIds
 
-Specifies which barcode format(s) (as [`EnumBarcodeFormat`]({{ site.dcv_react_native_api }}core/enum/barcode-format.html)) the Barcode Reader will target. To learn more on how to set the barcode formats, please refer to the [Foundational Guide](../../foundational-user-guide.md#specify-barcode-formats-and-count). 
+Specifies which barcode format(s) (as [`EnumBarcodeFormat`]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html)) the Barcode Reader will target. To learn more on how to set the barcode formats, please refer to the [Foundational Guide](../../foundational-user-guide.md#specify-barcode-formats-and-count).
 
 ```tsx
 barcodeFormatIds?: EnumBarcodeFormat | bigint;
@@ -78,7 +78,7 @@ localizationModes?: Array<EnumLocalizationMode> | Int32Array;
 Determines which deblur algorithms to apply when decoding the barcodes.
 
 - View more information about [DeblurMode Parameters]({{ site.dcvb_parameters }}reference/barcode-reader-task-settings/deblur-modes.html).
-- View the available [`EnumDeblurMode`]({{ site.dcv_react_native_api }}core/enum/deblur-mode.html) members.
+- View the available [`EnumDeblurMode`]({{ site.dbr_react_native_api }}barcode-reader/enum/deblur-mode.html) members.
 
 ```tsx
 deblurModes?: Array<EnumDeblurMode> | Int32Array;

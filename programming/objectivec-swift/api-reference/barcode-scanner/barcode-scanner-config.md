@@ -103,7 +103,7 @@ var barcodeFormats: BarcodeFormat { get set }
 
 **See also**
 
-- [DSBarcodeFormat]({{ site.dcvb_ios_api }}core/enum//barcode-format.html?lang=objc,swift)
+- [DSBarcodeFormat]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift)
 
 ### scanRegion
 

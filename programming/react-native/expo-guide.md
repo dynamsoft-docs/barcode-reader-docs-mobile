@@ -97,13 +97,18 @@ Since this SDK requires native code, you need to generate the native projects:
 npx expo prebuild
 ```
 
-For iOS, install the CocoaPods dependencies:
+The published React Native packages still use CocoaPods to link their iOS native modules. If Expo prebuild did not install the pods, run the following from the project root:
 
 ```bash
 cd ios
 pod install
 cd ..
 ```
+
+<div class="blockquote-note"></div>
+> **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
+
+For native iOS apps, we recommend [adding the SDK via Swift Package Manager (SPM)](../objectivec-swift/user-guide.md#add-the-sdk-via-swift-package-manager-recommended). The native Swift package does not include the React Native bridge and cannot replace the pods required by these React Native packages.
 
 ### Implementing the Barcode Scanner
 

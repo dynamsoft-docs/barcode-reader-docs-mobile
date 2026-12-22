@@ -52,12 +52,19 @@ npm install
 yarn install
 ```
 
-For iOS, you must install the necessary native frameworks from CocoaPods by running the pod install command as below:
+### iOS native dependencies
+
+The published React Native packages still use CocoaPods to link their iOS native modules. From your project root, run:
 
 ```bash
 cd ios
 pod install
 ```
+
+<div class="blockquote-note"></div>
+> **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
+
+For native iOS apps, we recommend [adding the SDK via Swift Package Manager (SPM)](../objectivec-swift/user-guide.md#add-the-sdk-via-swift-package-manager-recommended). The native Swift package does not include the React Native bridge and cannot replace the pods required by these React Native packages.
 
 ## License Actication
 

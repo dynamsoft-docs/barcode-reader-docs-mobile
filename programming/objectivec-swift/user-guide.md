@@ -46,38 +46,22 @@ The first thing that we are going to do is to create a fresh new project. Here a
 
 ### Step 2: Add the SDK
 
-There are three ways in which you can add the `DynamsoftBarcodeReaderBundle` SDK to your project:
+Use Swift Package Manager (SPM) to add the `DynamsoftBarcodeReaderBundle` SDK to your project. You can also add local XCFrameworks manually.
 
-#### Option 1: Add the xcframeworks via Swift Package Manager
+<div class="blockquote-note"></div>
+> **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
 
-1. In your Xcode project, go to **File --> AddPackages**.
+#### Add the SDK via Swift Package Manager (Recommended)
 
-2. In the top-right section of the window, search "https://github.com/Dynamsoft/barcode-reader-spm"
+1. In your Xcode project, select **File > Add Package Dependencies**.
 
-3. Select `barcode-reader-spm`, choose `Exact version`, enter **11.6.5000**, then click **Add Package**.
+2. Enter `https://github.com/Dynamsoft/barcode-reader-spm` in the search field.
 
-4. Check all the **xcframeworks** and add.
+3. Select `barcode-reader-spm`, choose **Exact Version**, enter **11.6.5000**, and click **Add Package**.
 
-#### Option 2: Add the Frameworks via CocoaPods
+4. Add the `DynamsoftBarcodeReader` package product to your app target.
 
-1. Add the frameworks in your **Podfile**, replace `TargetName` with your real target name.
-
-   ```sh
-   target 'ScanSingleBarcode' do
-      use_frameworks!
-
-   pod 'DynamsoftBarcodeReaderBundle','11.6.5000'
-
-   end
-   ```
-
-2. Execute the pod command to install the frameworks and generate workspace(**[TargetName].xcworkspace**):
-
-   ```sh
-   pod install
-   ```
-
-#### Option 3: Add Local xcframeworks files
+#### Add Local XCFrameworks
 
 1. Download the SDK package from the <a href="https://www.dynamsoft.com/barcode-reader/downloads/?utm_source=docs#mobile" target="_blank">Dynamsoft Website</a>. After unzipping, you will find a collection of **xcframework** files under the **Dynamsoft\Frameworks** directory.
 

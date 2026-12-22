@@ -49,6 +49,7 @@ class DecodedBarcodeElement: RegionObjectElement
 | [`getExtendedBarcodeResults`](#getextendedbarcoderesults) | Returns the extended barcode results of the decoded barcode. |
 | [`isDPM`](#isdpm) | Specifies if the decoded barcode is a DPM code or not. |
 | [`isMirrored`](#ismirrored) | Specifies if the decoded barcode is mirrored or not. |
+| [`isInverted`](#isinverted) | Indicates whether the barcode image has light bars on a dark background. |
 | [`setLocation`](#setlocation) | Sets the location of the decoded barcode. |
 | [`getECISegments`](#getecisegments) | Returns the ECI segments of the decoded barcode. |
 
@@ -167,7 +168,7 @@ Returns the `ErrorCode` if it fails. Otherwise, returns 0.
 
 ### getFormat
 
-Returns the format of the decoded barcode as a [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item.
+Returns the format of the decoded barcode as a [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -184,11 +185,11 @@ func getFormat() -> BarcodeFormat
 
 **Return Value**
 
-A [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item representing the format of the decoded barcode.
+A [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item representing the format of the decoded barcode.
 
 ### setFormat
 
-Set the format of the decoded barcode using a [`DSBarcodeFormat`]({{site.dcvb_enumerations}}barcode-reader/barcode-format.html?lang=objc,swift) item.
+Set the format of the decoded barcode using a [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) item.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -403,6 +404,31 @@ func isMirrored() -> Bool
 **Return Value**
 
 A `BOOL` value describing whether the barcode is mirrored or not.
+
+### isInverted
+
+Indicates whether the barcode image is inverted (light bars on a dark background).
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (BOOL)isInverted;
+```
+2. 
+```swift
+func isInverted() -> Bool
+```
+
+**Return Value**
+
+`YES` in Objective-C or `true` in Swift if the barcode image is inverted; otherwise, `NO` or `false`.
+
+**Remarks**
+
+Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
 ### setLocation
 
