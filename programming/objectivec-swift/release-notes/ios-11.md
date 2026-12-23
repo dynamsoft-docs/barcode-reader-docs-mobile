@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # Release Notes for iOS SDK - 11.x
 
-## 11.6.6000 (11/13/2026)
+## 11.6.6000 (12/22/2026)
 
 ### New
 
