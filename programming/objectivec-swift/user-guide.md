@@ -57,7 +57,7 @@ Use Swift Package Manager (SPM) to add the `DynamsoftBarcodeReaderBundle` SDK to
 
 2. Enter `https://github.com/Dynamsoft/barcode-reader-spm` in the search field.
 
-3. Select `barcode-reader-spm`, choose **Exact Version**, enter **11.6.5000**, and click **Add Package**.
+3. Select `barcode-reader-spm`, choose **Exact Version**, enter **11.6.6000**, and click **Add Package**.
 
 4. Add the `DynamsoftBarcodeReader` package product to your app target.
 

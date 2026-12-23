@@ -403,7 +403,7 @@ void initSdk() async {
 
 ### iOS
 
-Use Swift Package Manager (SPM) to resolve the Dynamsoft iOS SDK. Use `dynamsoft_barcode_reader_bundle_flutter` 11.6.5000 or later, which declares the native Swift package dependency. Do not add the native SDK separately in Xcode.
+Use Swift Package Manager (SPM) to resolve the Dynamsoft iOS SDK. Use `dynamsoft_barcode_reader_bundle_flutter` 11.6.6000 or later, which declares the native Swift package dependency. Do not add the native SDK separately in Xcode.
 
 <div class="blockquote-note"></div>
 > **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
