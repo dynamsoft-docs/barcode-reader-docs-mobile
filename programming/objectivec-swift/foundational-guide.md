@@ -12,7 +12,7 @@ noTitleIndex: true
 
 ## Requirements
 
-- Supported OS: **iOS 11** or higher (**iOS 13** and higher recommended).
+- Supported OS: **iOS 13** or higher.
 - Supported ABI: **arm64** and **x86_64**.
 - Development Environment: Xcode 13 and above (Xcode 14.1+ recommended).
 
@@ -242,7 +242,9 @@ func setUpCamera() {
       dispatch_async(dispatch_get_main_queue(), ^{
              UIAlertController *alert = [UIAlertController alertControllerWithTitle:title message:message preferredStyle:UIAlertControllerStyleAlert];
              [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:^(UIAlertAction * _Nonnull action) {
-                completion();
+                if (completion) {
+                   completion();
+                }
              }]];
              [self presentViewController:alert animated:YES completion:nil];
       });
@@ -287,7 +289,7 @@ func setUpCamera() {
 
 Now that all of the main functions are defined and configured, let's finish things off on the code side of things by completing the `viewDidLoad`, `viewWillAppear`, and `viewWillDisappear` functions.
 
-In `viewWillDisappear`, close the camera and stop capturing before calling [`clearBuffer()`]({{ site.dcvb_ios_api }}core/basic-structures/image-source-adapter.html#clearbuffer) to discard any remaining camera frames. `CameraEnhancer` inherits this method from `ImageSourceAdapter`. It clears buffered images, not the cached deep learning models discussed in Step 9.
+In `viewWillDisappear`, close the camera and stop capturing before calling [`clearBuffer()`]({{ site.dcvb_ios_api }}core/basic-structures/image-source-adapter.html#clearbuffer) to discard any remaining camera frames. `CameraEnhancer` inherits this method from `ImageSourceAdapter`. It clears buffered images, not the cached deep learning models discussed in Step 8.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -353,35 +355,7 @@ override func viewWillDisappear(_ animated: Bool) {
 
 Add **Privacy - Camera Usage Description** to the `Info.plist` of your project to request camera permission. An easy way to do this is to access your project settings, go to *Info* and then add this Privacy property to the iOS target properties list.
 
-### Step 8: Additional Steps for iOS 12 or Lower Versions
-
-If your iOS version is less than 13, please follow these additional steps:
-
-1. Remove the methods `application:didDiscardSceneSessions:` and `application:configurationForConnectingSceneSession:options:` from your `AppDelegate` file.
-2. Remove the `SceneDelegate.swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
-3. Remove the `Application Scene Manifest` from your Info.plist file.
-4. Declare the window in your `AppDelegate.swift` file (`AppDelegate.h` for Objective-C).
-
-   <div class="sample-code-prefix"></div>
-   >- Objective-C
-   >- Swift
-   >
-   >1. 
-   ```objc
-   @interface AppDelegate : UIResponder <UIApplicationDelegate>
-   @property (strong, nonatomic) UIWindow *window;
-   @end
-   ```
-   2. 
-   ```swift
-   import UIKit
-   @main
-   class AppDelegate: UIResponder, UIApplicationDelegate {
-      var window: UIWindow?
-   }
-   ```
-
-### Step 9: (Optional) Manually Releasing Deep Learning Models
+### Step 8: (Optional) Manually Releasing Deep Learning Models
 
 Starting from v11.2.1000, Dynamsoft Barcode Reader integrates deep learning models to enhance decoding ability. Once initialized, these models remain cached in memory until they are explicitly released. If the decoding task has finished, call `clearDLModelBuffers` to free the associated memory.
 
@@ -403,7 +377,7 @@ deinit
 }
 ```
 
-### Step 10: Run the Project
+### Step 9: Run the Project
 
 1. Select the device that you want to run your app on. **Please note that you will require a physical device to run the application on.** If you run the app on a simulator, you will experience some errors at runtime as a physical camera component is required. *If you have an M1 MacBook (or a later model) you can run the app on your MacBook directly as it has the same architecture as your iPhone/iPad.*
 2. Run the project, then your app will be installed on your device.

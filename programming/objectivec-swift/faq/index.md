@@ -12,7 +12,7 @@ noTitleIndex: false
 
 ## What are the minimum system requirements of Dynamsoft Barcode Reader iOS?
 
-- Supported OS: **iOS 11** or higher (**iOS 13** and higher recommended).
+- Supported OS: **iOS 13** or higher.
 - Supported ABI: **arm64** and **x86_64**.
 - Development Environment: Xcode 13 and above (Xcode 14.1+ recommended).
 
@@ -140,7 +140,7 @@ DBR iOS is compatible with the arm64 and x86_64 architectures only. If you attem
 
 > Undefined symbols for architecture armv7
 
-Please note that this will mostly occur with older versions of Xcode or iOS that are still compatible with the older iOS device models that used the armv7 architecture. For most devices that are able to run iOS 11 and higher, the architecture will be arm64.
+Please note that this will mostly occur with older versions of Xcode or iOS that are still compatible with the older iOS device models that used the armv7 architecture. For most devices that are able to run iOS 13 and higher, the architecture will be arm64.
 
 By default, when you set the *Architectures* in *Build Settings* to the "$(ARCHS_STANDARD) - Standard Architectures (arm64)", the armv7 architecture should automatically not be included. To ensure that your app ignores the armv7 architecture, you can add it to the *Excluded Architectures* field of the *Build Settings*.
 
@@ -166,7 +166,7 @@ Alternatively, here are the general troubleshooting steps:
 
 ## Can I extract the driver’s information from a PDF417 barcode?
 
-View the [DriversLicenseScanner sample](https://github.com/Dynamsoft/capture-vision-mobile-samples/tree/dcv_v2.6.1003/ios/DriversLicenseScanner){:target="_blank"} for how to decode the PDF417 barcode on the driver's license and parse the driver's information.
+View the [ReadDriversLicense sample](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/FoundationalAPISamples/ReadDriversLicense){:target="_blank"} for how to decode the PDF417 barcode on the driver's license and parse the driver's information.
 
 <div class="blockquote-note"></div>
 > Parsing the driver's information is an additional feature that requires a [DCV license](https://www.dynamsoft.com/customer/license/trialLicense/?product=cvs&utm_source=github&package=mobile){:target="_blank"}.
@@ -268,6 +268,7 @@ typedef NS_ENUM(NSInteger,EnumResultProcessMode)
 ...
 - (void)onDecodedBarcodesReceived:(DSDecodedBarcodesResult *)result {
     if (result.items.count > 0) {
+        NSString *msgText = @"";
         for (DSBarcodeResultItem *item in result.items) {
             NSString *modifiedBarcodeText = [self processBarcodeBytes:item.bytes mode:RPM_CONVERT isBreaklineKept:NO];
             msgText = [msgText stringByAppendingString:[NSString stringWithFormat:@"\nFormat: %@\nText: %@\n", item.formatString, modifiedBarcodeText]];
@@ -283,7 +284,7 @@ typedef NS_ENUM(NSInteger,EnumResultProcessMode)
     for (int i=0; i<_nonPrintingAsciiCharsKey.count;i++){
         [_charValueToStringDict setObject:_nonPrintingAsciiCharsString[i] forKey:_nonPrintingAsciiCharsKey[i]];
     }
-    const char* _Nonnull barcodeByteChar = byte.bytes;
+    const unsigned char* _Nonnull barcodeByteChar = byte.bytes;
     NSString *processedText = @"";
     for (int i=0;i<byte.length;i++){
         if ((isKept && (barcodeByteChar[i]==10 || barcodeByteChar[i]==13)) || mode==RPM_KEEP || ((int)barcodeByteChar[i]>31 && (int)barcodeByteChar[i]!=127 && (int)barcodeByteChar[i]!=0)){
@@ -319,7 +320,7 @@ private func processBarcodeBytes(byte:Data, processMode:EnumResultProcessMode, i
     var processedString = ""
     for i in 0...byte.count-1{
         if ((isKeep && ((byte[i]==10) || (byte[i]==13))) || (processMode == EnumResultProcessMode.keep) || ((byte[i]>31) && (byte[i] != 127) && (byte[i] != 0))){
-            let nextText:String = String(bytes: [byte[i]], encoding: String.Encoding.utf8)!
+            let nextText:String = String(Character(UnicodeScalar(byte[i])))
             processedString += nextText as String
         }
         else if (processMode == EnumResultProcessMode.convert){
