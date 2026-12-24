@@ -54,12 +54,20 @@ yarn install
 
 ### iOS native dependencies
 
-The published React Native packages still use CocoaPods to link their iOS native modules. From your project root, run:
+The React Native packages link their iOS native modules with CocoaPods by default. From your project root, run:
 
 ```bash
 cd ios
 pod install
 ```
+
+With React Native 0.88 or later, you can use Swift Package Manager instead. It requires iOS 15.1 or later. Projects from the React Native template are configured for CocoaPods. To convert such a project, run the following from your project root in place of `pod install`:
+
+```bash
+npx react-native spm add --deintegrate
+```
+
+Then open the `.xcodeproj` file in Xcode, not the workspace.
 
 <div class="blockquote-note"></div>
 > **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
@@ -108,7 +116,7 @@ import {
   LicenseManager,
 } from 'dynamsoft-capture-vision-react-native';
 import React, {useEffect, useRef} from 'react';
-import {Alert, AppState, SafeAreaView, StyleSheet} from 'react-native';
+import {Alert, AppState, StyleSheet, View} from 'react-native';
 
 const License = 'DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9';
 LicenseManager.initLicense(License).catch(e => {
@@ -186,9 +194,9 @@ function App(): React.JSX.Element {
   }, [cvr, camera]);
 
   return (
-    <SafeAreaView style={StyleSheet.absoluteFill}>
+    <View style={StyleSheet.absoluteFill}>
       <CameraView style={StyleSheet.absoluteFill} ref={cameraView}/>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -215,7 +223,7 @@ yarn android
 
     ```xml
     <key>NSCameraUsageDescription</key>
-        <string></string>
+        <string>Open camera to scan barcode.</string>
     ```
 
 2. Open the workspace via Xcode.

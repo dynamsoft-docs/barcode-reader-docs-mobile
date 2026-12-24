@@ -1,8 +1,8 @@
 ---
 layout: default-layout
 title: How to Customize UI in DBR React Native Edition
-description: The UI customization guide for the foundational edition of Dynamsoft Barcode Reader Flutter.
-keywords: ui, customization, foundational, Flutter, barcode reader
+description: The UI customization guide for the foundational edition of Dynamsoft Barcode Reader React Native.
+keywords: ui, customization, foundational, React Native, barcode reader
 needAutoGenerateSidebar: true
 noTitleIndex: true
 ---
@@ -40,7 +40,7 @@ Customizable UI elements on the CameraView include:
 **Code Snippet**
 
 ```js
-<SafeAreaView style={StyleSheet.absoluteFill}>
+<View style={StyleSheet.absoluteFill}>
   <CameraView 
     style={StyleSheet.absoluteFill} 
     ref={cameraView}
@@ -53,5 +53,5 @@ Customizable UI elements on the CameraView include:
     // Add a torch button with default position and image.
     torchButtonVisible={true}
   />
-</SafeAreaView>
+</View>
 ```

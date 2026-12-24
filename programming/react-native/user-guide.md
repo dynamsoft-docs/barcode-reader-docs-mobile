@@ -54,12 +54,20 @@ yarn install
 
 ### iOS native dependencies
 
-The published React Native packages still use CocoaPods to link their iOS native modules. From your project root, run:
+The React Native packages link their iOS native modules with CocoaPods by default. From your project root, run:
 
 ```bash
 cd ios
 pod install
 ```
+
+With React Native 0.88 or later, you can use Swift Package Manager instead. It requires iOS 15.1 or later. Projects from the React Native template are configured for CocoaPods. To convert such a project, run the following from your project root in place of `pod install`:
+
+```bash
+npx react-native spm add --deintegrate
+```
+
+Then open the `.xcodeproj` file in Xcode, not the workspace.
 
 <div class="blockquote-note"></div>
 > **Note:** CocoaPods is officially in maintenance mode. The [Trunk repository](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) became permanently read-only on December 2, 2026, and no longer accepts new Podspec submissions. Existing projects can still build with published pods, but cannot receive new SDK versions through Trunk.
@@ -183,7 +191,7 @@ You can configure the `BarcodeScanner` by setting the following properties in th
   let barcodeScanConfig = {
     license: LICENSE,
     scanningMode: EnumScanningMode.SM_SINGLE,
-    /** Set the supported barcode format.*/
+    /** Set the supported barcode format. Import EnumBarcodeFormat from 'dynamsoft-capture-vision-react-native'.*/
     barcodeFormats: EnumBarcodeFormat.BF_QR_CODE | EnumBarcodeFormat.BF_ONED,
     /** Restrict the scan region.*/
     scanRegion: {top: 0.35, bottom: 0.65, left: 0.15, right: 0.85, measuredInPercentage: true}, 
@@ -226,7 +234,7 @@ yarn android
 
     ```xml
     <key>NSCameraUsageDescription</key>
-        <string></string>
+        <string>Open camera to scan barcode.</string>
     ```
 
 2. Open the workspace via Xcode.
