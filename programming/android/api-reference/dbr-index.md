@@ -18,7 +18,7 @@ keywords: BarcodeReader, api reference, Android
   - Barcode Details
     - [AztecDetails]({{ site.dbr_android_api }}auxiliary-AztecDetails.html)
     - [BarcodeDetails]({{ site.dbr_android_api }}barcode-details.html)
-    - [DataMatrixDetails]({{ site.dbr_android_api }}auxiliary-DatamatrixDetails.html)
+    - [DataMatrixDetails]({{ site.dbr_android_api }}auxiliary-DataMatrixDetails.html)
     - [OneDCodeDetails]({{ site.dbr_android_api }}auxiliary-OneDCodeDetails.html)
     - [PDF417Details]({{ site.dbr_android_api }}auxiliary-PDF417Details.html)
     - [QRCodeDetails]({{ site.dbr_android_api }}auxiliary-QRCodeDetails.html)
@@ -32,7 +32,7 @@ keywords: BarcodeReader, api reference, Android
     - [DeformationResistedBarcode]({{ site.dbr_android_api }}deformation-resisted-barcode.html)
     - [ECISegment]({{ site.dbr_android_api }}eci-segment.html)
     - [ExtendedBarcodeResult]({{ site.dbr_android_api }}auxiliary-ExtendedResult.html)
-    - [LocalizedBarcodesElement]({{ site.dbr_android_api }}localized-barcode-element.html)
+    - [LocalizedBarcodeElement]({{ site.dbr_android_api }}localized-barcode-element.html)
     - [LocalizedBarcodesUnit]({{ site.dbr_android_api }}localized-barcodes-unit.html)
     - [ScaledBarcodeImageUnit]({{ site.dbr_android_api }}scaled-up-barcode-image-unit.html)
 - Auxiliary Classes
