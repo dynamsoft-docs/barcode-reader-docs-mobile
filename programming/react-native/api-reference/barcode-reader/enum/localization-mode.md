@@ -49,8 +49,7 @@ enum EnumLocalizationMode {
 | `LM_STATISTICS_POSTAL_CODE` | Combines methods of locating connected blocks and linear patterns to efficiently localize postal codes. |
 | `LM_CENTRE` | Initiates barcode localization from the image center, facilitating faster detection in certain layouts. |
 | `LM_ONED_FAST_SCAN` | Specialized for quick localization of 1D barcodes, enhancing performance in fast-scan scenarios. |
-| `LM_NEURAL_NETWORK` | Localizes barcodes by utilizing a neural network model. |
 | `LM_END` | Placeholder value with no functional meaning. |
 
 > [!NOTE]
-> View more about [LocalizationModes Parameters]({{ site.dcv_parameters_reference }}barcode-reader-task-settings/localization-modes.html) page.
+> View more about [LocalizationModes Parameters]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/localization-modes.html) page.
