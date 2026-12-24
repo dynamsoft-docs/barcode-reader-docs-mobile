@@ -25,12 +25,6 @@ This sample demonstrates how to scan barcodes from live camera preview using the
 
 [Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-react-native-samples/tree/main/ScanBarcodes_FoundationalAPI){:target="_blank"}
 
-### ScanBarcodes_Expo
-
-This sample demonstrates barcode scanning using the [Foundational API]({{ site.dbr_react_native_api }}) in an Expo (Bare) project, showing how to integrate Dynamsoft Barcode Reader into an Expo-based workflow.
-
-[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-react-native-samples/tree/main/ScanBarcodes_Expo){:target="_blank"}
-
 ### ScanDriversLicense
 
 This sample demonstrates how to recognize and extract information from drivers' licenses in real-time video streaming.

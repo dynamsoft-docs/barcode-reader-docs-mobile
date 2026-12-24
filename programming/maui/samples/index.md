@@ -14,7 +14,8 @@ noTitleIndex: true
   - [Barcode Decoding Samples](#barcode-decoding-samples)
     - [ScanBarcodes_FoundationalAPI](#scanbarcodes_foundationalapi)
     - [ScanBarcodes_ReadyToUseComponent](#scanbarcodes_readytousecomponent)
-    - [ScanDriverLicense](#scandriverlicense)
+    - [ScanDriversLicense](#scandriverslicense)
+    - [ScanVIN](#scanvin)
     - [ScenarioOptimizedScanning](#scenariooptimizedscanning)
     - [BarcodeReaderSettings](#barcodereadersettings)
     - [LocateAnItemWithBarcode](#locateanitemwithbarcode)
@@ -41,11 +42,17 @@ This is a sample that illustrates the simplest way to recognize barcodes from vi
 
 [Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-maui-samples/tree/main/ScanBarcodes_ReadyToUseComponent){:target="_blank"}
 
-### ScanDriverLicense
+### ScanDriversLicense
 
 This sample demonstrates the simplest approach to recognizing a PDF417 barcode from video streaming and extracting structured data from its encoded data.
 
 [Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-maui-samples/tree/main/ScanDriversLicense){:target="_blank"}
+
+### ScanVIN
+
+This sample demonstrates how to recognize and extract information from VIN barcodes in real-time video streaming.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-maui-samples/tree/main/ScanVIN){:target="_blank"}
 
 ### ScenarioOptimizedScanning
 

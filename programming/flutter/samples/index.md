@@ -25,6 +25,42 @@ This is a sample that demonstrates the simplest implementation of the Barcode Re
 
 [Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/ScanBarcodes_ReadyToUseComponent){:target="_blank"}
 
+### BarcodeReaderSettings
+
+This sample demonstrates how to configure the barcode reading settings via the [Foundational API]({{ site.dbr_flutter_api }}), including barcode formats, expected barcode count, minimum result confidence, and timeout.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/BarcodeReaderSettings){:target="_blank"}
+
+### LocateAnItemWithBarcode
+
+This sample demonstrates how to locate an item by scanning or entering its barcode ID, using visual guidance to help find the matching item in real-time video streaming.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/LocateAnItemWithBarcode){:target="_blank"}
+
+### ReadGS1AI
+
+This sample demonstrates how to recognize and parse GS1 Application Identifiers (AIs) from barcodes, extracting and formatting fields such as dates and other AI data.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/ReadGS1AI){:target="_blank"}
+
+### ScanDriversLicense
+
+This sample demonstrates how to recognize and extract information from drivers' licenses in real-time video streaming.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/ScanDriversLicense){:target="_blank"}
+
+### ScanVIN
+
+This sample demonstrates how to recognize and extract information from VIN barcodes in real-time video streaming.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/ScanVIN){:target="_blank"}
+
+### ScenarioOptimizedScanning
+
+This sample demonstrates how to optimize scanning performance for different barcode formats and scenarios by loading scenario-specific templates.
+
+[Check code on GitHub](https://github.com/Dynamsoft/barcode-reader-flutter-samples/tree/main/ScenarioOptimizedScanning){:target="_blank"}
+
 ## Demos
 
 If you would like to see the Barcode Reader in action before starting the development journey, we have a demo app available on both the App Store as well as the Google Play Store.

@@ -18,8 +18,8 @@ This guide will help you develop a barcode scanning app with an Expo project.
 > To use it with Expo, you must use **Expo Bare Workflow**.
 
 ```bash
-npx expo prebuild
 npx expo install dynamsoft-capture-vision-react-native dynamsoft-barcode-reader-bundle-react-native
+npx expo prebuild
 npx expo run:android # or: npx expo run:ios
 ```
 
@@ -97,7 +97,7 @@ Since this SDK requires native code, you need to generate the native projects:
 npx expo prebuild
 ```
 
-The published React Native packages still use CocoaPods to link their iOS native modules. If Expo prebuild did not install the pods, run the following from the project root:
+The React Native packages link their iOS native modules with CocoaPods by default. If Expo prebuild did not install the pods, run the following from the project root:
 
 ```bash
 cd ios
@@ -112,7 +112,7 @@ For native iOS apps, we recommend [adding the SDK via Swift Package Manager (SPM
 
 ### Implementing the Barcode Scanner
 
-To implement the barcode scanning feature, replace the content of `app/(tabs)/index.tsx` with the following code:
+To implement the barcode scanning feature, replace the content of `src/app/index.tsx` with the following code:
 
 ```tsx
 import {
@@ -236,7 +236,7 @@ npx expo run:ios
 
 ## Full Sample Code
 
-The full sample code is available [here](https://github.com/Dynamsoft/barcode-reader-react-native-samples/tree/main/ScanBarcodes_Expo).
+For a full Expo project that uses the Foundational API, see the [BarcodeReaderSettings_Expo sample](https://github.com/Dynamsoft/barcode-reader-react-native-samples/tree/main/BarcodeReaderSettings_Expo).
 
 ## License
 
