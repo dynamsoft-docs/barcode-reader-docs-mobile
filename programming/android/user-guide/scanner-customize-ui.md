@@ -80,7 +80,7 @@ cameraView.setScanLaserVisible(true);
 2. 
 ```kotlin
 val cameraView = findViewById<CameraView>(R.id.camera_view)
-val mCamera = CameraEnhancer(this)
+val mCamera = CameraEnhancer(cameraView, this)
 mCamera.scanRegion = DSRect(0.15f, 0.25f, 0.85f, 0.65f, true)
 cameraView.isScanLaserVisible = true
 ```

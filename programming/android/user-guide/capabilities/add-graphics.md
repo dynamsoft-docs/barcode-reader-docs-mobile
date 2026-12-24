@@ -58,7 +58,7 @@ barcodeLayer.setDrawingItems(drawingItemArrayList);
 2. 
 ```kotlin
 val barcodeLayer = cameraView.getDrawingLayer(DrawingLayer.DBR_LAYER_ID)
-val drawingItemArrayList = ArrayList<DrawingItem>()
+val drawingItemArrayList = ArrayList<DrawingItem<*>>()
 val quadDrawingItem = QuadDrawingItem(...)
 drawingItemArrayList.add(quadDrawingItem)
 barcodeLayer.setDrawingItems(drawingItemArrayList)
@@ -95,14 +95,14 @@ layer.setDefaultStyle(DrawingStyleManager.STYLE_BLUE_STROKE)
 
 Set the style of the highlight overlays with a user defined style:
 
-1. Create colours in the **values/colours.xml** file.
+1. Create colors in the **values/colors.xml** file.
 
     ```xml
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_200_transparent">#2003DAC5</color>
     ```
 
-2. Create your style with the colour and set to the layer.
+2. Create your style with the color and set it to the layer.
 
     <div class="sample-code-prefix"></div>
     >- Java

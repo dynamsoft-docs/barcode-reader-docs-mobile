@@ -35,7 +35,7 @@ Example:
 try {
   SimplifiedCaptureVisionSettings settings = mRouter.getSimplifiedSettings(EnumPresetTemplate.PT_READ_BARCODES);
   SimplifiedBarcodeReaderSettings barcodeSettings = settings.barcodeSettings;
-  // Only read QR Code.
+  // Only read QR Code and DataMatrix.
   barcodeSettings.barcodeFormatIds = EnumBarcodeFormat.BF_QR_CODE | EnumBarcodeFormat.BF_DATAMATRIX;
   mRouter.updateSettings(EnumPresetTemplate.PT_READ_BARCODES, settings);
 } catch (CaptureVisionRouterException e) {
@@ -47,8 +47,8 @@ try {
 try {
   val settings = mRouter.getSimplifiedSettings(EnumPresetTemplate.PT_READ_BARCODES)
   val barcodeSettings = settings.barcodeSettings
-  // Only read QR Code.
-  barcodeSettings.barcodeFormatIds = EnumBarcodeFormat.BF_QR_CODE or EnumBarcodeFormat.BF_DATAMATRIX
+  // Only read QR Code and DataMatrix.
+  barcodeSettings!!.barcodeFormatIds = EnumBarcodeFormat.BF_QR_CODE or EnumBarcodeFormat.BF_DATAMATRIX
   mRouter.updateSettings(EnumPresetTemplate.PT_READ_BARCODES, settings)
 } catch (e: CaptureVisionRouterException) {
   throw RuntimeException(e)

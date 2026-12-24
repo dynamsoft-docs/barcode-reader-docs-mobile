@@ -56,7 +56,7 @@ try {
    // Obtain current runtime settings. `cvr` is an instance of `CaptureVisionRouter`.
    // Here we use `EnumPresetTemplate.PT_READ_BARCODES` as an example. You can change it to your own template name or the name of other preset template.
    SimplifiedCaptureVisionSettings captureVisionSettings = cvr.getSimplifiedSettings(EnumPresetTemplate.PT_READ_BARCODES);
-   captureVisionSettings.barcodeSettings.localizationModes = new int[]{EnumLocalizationModes.LM_CONNECTED_BLOCKS,EnumLocalizationModes.LM_STATISTICS,EnumLocalizationModes.LM_LINES};
+   captureVisionSettings.barcodeSettings.localizationModes = new int[]{EnumLocalizationMode.LM_CONNECTED_BLOCKS,EnumLocalizationMode.LM_STATISTICS,EnumLocalizationMode.LM_LINES};
    // Update the settings. Remember to specify the same template name you used when getting the settings.
    cvr.updateSettings(EnumPresetTemplate.PT_READ_BARCODES, captureVisionSettings);
 } catch (CaptureVisionRouterException e) {
@@ -156,7 +156,7 @@ dce.setZoomFactor(2.5f);
 You can use the following attempts to speed up the barcode decoding:
 
 * Set a Region Of Interest (ROI). [Read more about how to set up ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
-* Scale down the image. [Read more about how to scale down the image.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
+* Scale down the image. [Read more about how to scale down the image.]({{ site.features }}read-a-large-image.html?lang=android).
 * Reduce the timeout. Configure the [timeout]({{ site.dcvb_android_api }}capture-vision-router/auxiliary-classes/simplified-capture-vision-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
 * Reduce the complexity of your barcode decoding template. For example reduce the `LocalizationModes` or the `DeblurModes`.
 

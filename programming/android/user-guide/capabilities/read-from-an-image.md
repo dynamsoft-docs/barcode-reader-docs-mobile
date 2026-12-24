@@ -63,7 +63,7 @@ For details, see [Parameters and Settings - Use a Customized Template](init-cust
 ```java
 CapturedResult capturedResult = mRouter.capture("Your file path",EnumPresetTemplate.PT_READ_BARCODES_READ_RATE_FIRST);
 DecodedBarcodesResult decodedBarcodesResult = capturedResult.getDecodedBarcodesResult();
-BarcodeResultItem[] barcodeResultItems = decodedBarcodesResult.getItems();
+BarcodeResultItem[] barcodeResultItems = decodedBarcodesResult != null ? decodedBarcodesResult.getItems() : new BarcodeResultItem[0];
 for(BarcodeResultItem barcodeResultItem: barcodeResultItems)
 {
    String barcodeText = barcodeResultItem.getText();
@@ -74,7 +74,7 @@ for(BarcodeResultItem barcodeResultItem: barcodeResultItems)
 ```kotlin
 val capturedResult = mRouter.capture("Your file path", EnumPresetTemplate.PT_READ_BARCODES_READ_RATE_FIRST)
 val decodedBarcodesResult = capturedResult.decodedBarcodesResult
-val barcodeResultItems = decodedBarcodesResult.items
+val barcodeResultItems = decodedBarcodesResult?.items ?: emptyArray()
 for (barcodeResultItem in barcodeResultItems) {
    val barcodeText = barcodeResultItem.text
    val barcodeFormatString = barcodeResultItem.formatString
