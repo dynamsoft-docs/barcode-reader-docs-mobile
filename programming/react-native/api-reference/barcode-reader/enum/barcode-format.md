@@ -80,7 +80,7 @@ const EnumBarcodeFormat = {
 | `BF_NULL` | No barcode format specified. |
 | `BF_ALL` | Represents all supported barcode formats. Useful for scanning operations where any type of barcode is acceptable. |
 | `BF_DEFAULT` | Default barcode formats that are commonly used. This is a subset of `BF_ALL` tailored for general use. |
-| `BF_ONED` | One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED and BF_MSI_CODE. |
+| `BF_ONED` | One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED, BF_MSI_CODE and BF_CODE_11. |
 | `BF_CODE_39` | Code 39 format, widely used in various industries for inventory and manufacturing. |
 | `BF_CODE_128` | Code 128 format, a high-density barcode for alphanumeric or numeric-only data. |
 | `BF_CODE_93` | Code 93 format, similar to Code 39 but more compact and secure with support for the full ASCII character set. |
