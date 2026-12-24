@@ -88,7 +88,7 @@ var expectedBarcodesCount: UInt { get set }
 
 ## localizationModes
 
-Defines the localization algorithm(s) used to localize barcodes. The array consists of one or more modes, with each [LocalizationMode]({{site.dcvb_enumerations}}barcode-reader/localization-mode.html?lang=objc,swift) representing a different localization process.
+Defines the localization algorithm(s) used to localize barcodes. The array consists of one or more modes, with each [LocalizationMode]({{site.dbr_ios_api}}enum/localization-mode.html?lang=objc,swift) representing a different localization process.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -109,7 +109,7 @@ If you would like to learn more about the localization modes and how they work, 
 
 ## deblurModes
 
-Sets the priority for which deblurring algorithms the library will employ when dealing with blurry images. This array consists of [`DeblurMode`]({{site.dcvb_enumerations}}barcode-reader/deblur-mode.html?lang=objc,swift) items.
+Sets the priority for which deblurring algorithms the library will employ when dealing with blurry images. This array consists of [`DeblurMode`]({{site.dbr_ios_api}}enum/deblur-mode.html?lang=objc,swift) items.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -202,7 +202,7 @@ var maxThreadsInOneTask: UInt { get set }
 
 ## grayscaleTransformationModes
 
-Sets which grayscale transformation mode(s) the library will employ when reading barcodes. This parameter controls the library's ability to read inverted barcodes. The array consists of [GrayscaleTransformationMode]({{site.dcvb_enumerations}}core/grayscale-transformation-mode.html?lang=objc,swift) items.
+Sets which grayscale transformation mode(s) the library will employ when reading barcodes. This parameter controls the library's ability to read inverted barcodes. The array consists of [GrayscaleTransformationMode]({{site.dcvb_ios_api}}core/enum/grayscale-transformation-mode.html) items.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

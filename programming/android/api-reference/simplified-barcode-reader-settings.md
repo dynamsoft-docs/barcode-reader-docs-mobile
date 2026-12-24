@@ -133,7 +133,7 @@ int maxThreadsInOneTask;
 
 ### grayscaleTransformationModes
 
-Sets which grayscale transformation mode(s) the library will employ when reading barcodes. This parameter controls the library's ability to read inverted barcodes. The array consists of [GrayscaleTransformationMode]({{site.dcvb_enumerations}}core/grayscale-transformation-mode.html?lang=android) items.
+Sets which grayscale transformation mode(s) the library will employ when reading barcodes. This parameter controls the library's ability to read inverted barcodes. The array consists of [GrayscaleTransformationMode]({{site.dcvb_android_api}}core/enum/grayscale-transformation-mode.html) items.
 
 ```java
 int[] grayscaleTransformationModes;
