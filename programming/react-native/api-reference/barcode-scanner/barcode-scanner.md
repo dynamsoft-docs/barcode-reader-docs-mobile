@@ -42,5 +42,5 @@ static async launch(config?: BarcodeScanConfig): Promise<BarcodeScanResult>
 Promise that resolves with the scan result as a [`BarcodeScanResult`](barcode-scan-result.md) object.
 
 - If the scan is successful, the Promise resolves with the scan result.
-- If an error occurs during the scan, the Promise rejects with an error message.
-- If the user manually exits the scanner, the Promise resolves with `null`.
+- If an error occurs during the scan, the Promise resolves with a result whose `resultStatus` is [`EnumResultStatus.RS_EXCEPTION`](enum/result-status.md). The `errorCode` and `errorString` of the result describe the error.
+- If the user manually exits the scanner, the Promise resolves with a result whose `resultStatus` is [`EnumResultStatus.RS_CANCELED`](enum/result-status.md).
