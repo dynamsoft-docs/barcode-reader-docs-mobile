@@ -37,12 +37,12 @@ typedef NS_ENUM(NSInteger, DSQRCodeErrorCorrectionLevel)
 public enum QRCodeErrorCorrectionLevel : Int
 {
    /**Error Correction Level H (high) */
-   errorCorrectionH = 0
+   case errorCorrectionH = 0
    /**Error Correction Level L (low) */
-   errorCorrectionL = 1
+   case errorCorrectionL = 1
    /**Error Correction Level M (medium-low) */
-   errorCorrectionM = 2
+   case errorCorrectionM = 2
    /**Error Correction Level Q (medium-high) */
-   errorCorrectionQ = 3
+   case errorCorrectionQ = 3
 }
 ```

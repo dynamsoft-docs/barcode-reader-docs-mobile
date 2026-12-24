@@ -107,9 +107,6 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    DSBarcodeFormatMatrix25 = 1L << 36,
    /**PHARMACODE*/
    DSBarcodeFormatPharmaCode = 0xC00000000,
-   /**Combined value of DSBarcodeFormatUSPSIntelligentMail, DSBarcodeFormatPostnet, DSBarcodeFormatPlanet, DSBarcodeFormatAustralianPost, DSBarcodeFormatRM4SCC.
-   When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   DSBarcodeFormatPostalCode = 0x1F0000000000000,
    /**USPS Intelligent Mail.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
    DSBarcodeFormatUSPSIntelligentMail = 1 << 52,
@@ -128,127 +125,125 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    /**Kix*/
    DSBarcodeFormatKIX = 1L << 57,
    /**Telepen*/
-   DSBarcodeFormatTelepen = 1L << 41,
+   DSBarcodeFormatTelepen = 1L << 37,
    /**Telepen Numeric. A variation of the Telepen format optimized for encoding numeric data only.*/
-   DSBarcodeFormatTelepenNumeric = 1L << 42,
+   DSBarcodeFormatTelepenNumeric = 1L << 38,
    /**Combined value of BF2_USPSINTELLIGENTMAIL, BF2_POSTNET, BF2_PLANET, BF2_AUSTRALIANPOST, BF2_RM4SCC, BF_KIX.*/
    DSBarcodeFormatPostalCode = 0x3F0000000000000
 };
 ```
 >
 ```swift
-public enum BarcodeFormat : Int
+public struct BarcodeFormat : OptionSet
 {
-   /**No barcode format in BarcodeFormat*/
-   Null = 0
+   public let rawValue: UInt
+   public init(rawValue: UInt)
+   // For no barcode format, use an empty option set: [].
    /**All supported formats in BarcodeFormat .*/
-   all = 0xFFFFFFFEFFFFFFFF
-   default = 0xFE3BFFFF
+   public static let all: BarcodeFormat  // 0xFFFFFFFEFFFFFFFF
+   public static let `default`: BarcodeFormat  // 0xFE3BFFFF
    /**Code 39*/
-   code39 = 1
+   public static let code39: BarcodeFormat  // 1
    /**Code 128*/
-   code128 = 1 << 1
+   public static let code128: BarcodeFormat  // 1 << 1
    /**Code 93*/
-   code93 = 1 << 2
+   public static let code93: BarcodeFormat  // 1 << 2
    /**Codabar*/
-   codabar = 1 << 3
+   public static let codabar: BarcodeFormat  // 1 << 3
    /**Interleaved 2 of 5*/
-   ITF = 1 << 4
+   public static let itf: BarcodeFormat  // 1 << 4
    /**EAN-13*/
-   EAN13 = 1 << 5
+   public static let ean13: BarcodeFormat  // 1 << 5
    /**EAN-8*/
-   EAN8 = 1 << 6
+   public static let ean8: BarcodeFormat  // 1 << 6
    /**UPC-A*/
-   UPCA = 1 << 7
+   public static let upca: BarcodeFormat  // 1 << 7
    /**UPC-E*/
-   UPCE = 1 << 8
+   public static let upce: BarcodeFormat  // 1 << 8
    /**Industrial 2 of 5*/
-   industrial25 = 1 << 9
+   public static let industrial25: BarcodeFormat  // 1 << 9
    /**CODE39 Extended*/
-   code39Extended = 1 << 10
+   public static let code39Extended: BarcodeFormat  // 1 << 10
    /**DataBar Omnidirectional*/
-   gs1DatabarOmnidirectional = 1 << 11
+   public static let gs1DatabarOmnidirectional: BarcodeFormat  // 1 << 11
    /**DataBar Truncated*/
-   gs1DatabarTruncated = 1 << 12
+   public static let gs1DatabarTruncated: BarcodeFormat  // 1 << 12
    /**DataBar Stacked*/
-   gs1DatabarStacked = 1 << 13
+   public static let gs1DatabarStacked: BarcodeFormat  // 1 << 13
    /**DataBar Stacked Omnidirectional*/
-   gs1DatabarStackedOmnidirectional = 1 << 14
+   public static let gs1DatabarStackedOmnidirectional: BarcodeFormat  // 1 << 14
    /**DataBar Expanded*/
-   gs1DatabarExpanded = 1 << 15
+   public static let gs1DatabarExpanded: BarcodeFormat  // 1 << 15
    /**DataBar Expaned Stacked*/
-   gs1DatabarExpandedStacked = 1 << 16
+   public static let gs1DatabarExpandedStacked: BarcodeFormat  // 1 << 16
    /**DataBar Limited*/
-   gs1DatabarLimited = 1 << 17
+   public static let gs1DatabarLimited: BarcodeFormat  // 1 << 17
    /**Patch code.*/
-   patchCode = 1 << 18
+   public static let patchCode: BarcodeFormat  // 1 << 18
    /**Micro PDF417*/
-   microPDF417 = 1 << 19
+   public static let microPDF417: BarcodeFormat  // 1 << 19
    /**MSI Code*/
-   msiCode = 1 << 20
+   public static let msiCode: BarcodeFormat  // 1 << 20
    /**CODE_11.*/
-   code11 = 1 << 21
+   public static let code11: BarcodeFormat  // 1 << 21
    /**Decode barcode with 2 digital addons.*/
-   twoDigitAddOn = 1 << 22
+   public static let twoDigitAddOn: BarcodeFormat  // 1 << 22
    /**Decode barcode with 5 digital addons.*/
-   fiveDigitAddOn = 1 << 23
+   public static let fiveDigitAddOn: BarcodeFormat  // 1 << 23
    /**Code 32*/
-   code32 =  1L << 24
+   public static let code32: BarcodeFormat  // 1 << 24
    /**PDF417*/
-   PDF417 = 1 << 25
+   public static let pdf417: BarcodeFormat  // 1 << 25
    /**QRCode*/
-   qrCode = 1 << 26
+   public static let qrCode: BarcodeFormat  // 1 << 26
    /**DataMatrix*/
-   dataMatrix = 1 << 27
+   public static let dataMatrix: BarcodeFormat  // 1 << 27
    /**AZTEC*/
-   aztec = 1 << 28
+   public static let aztec: BarcodeFormat  // 1 << 28
    /**MAXICODE*/
-   maxiCode = 1 << 29
+   public static let maxiCode: BarcodeFormat  // 1 << 29
    /**Micro QR Code*/
-   microQR = 1 << 30
+   public static let microQR: BarcodeFormat  // 1 << 30
    /**GS1 Composite Code*/
-   gs1Composite = 1 << 31
+   public static let gs1Composite: BarcodeFormat  // 1 << 31
    /**Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_Extended, BF_CODE_93, BF_EAN_13, BF_EAN_8, INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE*/
-   oneD = 0x3007FF
+   public static let oneD: BarcodeFormat  // 0x3007FF
    /**Combined value of BF_GS1_DATABAR_OMNIDIRECTIONAL, BF_GS1_DATABAR_TRUNCATED, BF_GS1_DATABAR_STACKED, BF_GS1_DATABAR_STACKED_OMNIDIRECTIONAL, BF_GS1_DATABAR_EXPANDED, BF_GS1_DATABAR_EXPANDED_STACKED, BF_GS1_DATABAR_LIMITED*/
-   gs1Databar = 0x3F800,
-   nonStandardBarcode = 1 << 32
+   public static let gs1Databar: BarcodeFormat  // 0x3F800
+   public static let nonStandardBarcode: BarcodeFormat  // 1 << 32
    /**DotCode Barcode.
    When you set this barcode format, the library will automatically add DSLocalizationModeStatisticsMarks to LocalizationMode if you don't set it,*/
-   dotCode = 1 << 33
+   public static let dotCode: BarcodeFormat  // 1 << 33
    /**PHARMACODE_ONE_TRACK*/
-   pharmaCodeOneTrack = 1 << 34
+   public static let pharmaCodeOneTrack: BarcodeFormat  // 1 << 34
    /**PHARMACODE_ONE_TRACK*/
-   pharmaCodeTwoTrack = 1 << 35
+   public static let pharmaCodeTwoTrack: BarcodeFormat  // 1 << 35
    /**Matrix25.*/
-   matrix25 = 1L << 36
+   public static let matrix25: BarcodeFormat  // 1 << 36
    /**PHARMACODE*/
-   pharmaCode = 0xC00000000
-   /**Combined value of DSBarcodeFormatUSPSIntelligentMail, DSBarcodeFormatPostnet, DSBarcodeFormatPlanet, DSBarcodeFormatAustralianPost, DSBarcodeFormatRM4SCC.
-   When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   postalCode = 0x1F0000000000000,
+   public static let pharmaCode: BarcodeFormat  // 0xC00000000
    /**USPS Intelligent Mail.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   uspsIntelligentMail = 1 << 52
+   public static let uspsIntelligentMail: BarcodeFormat  // 1 << 52
    /**Postnet.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   postnet = 1 << 53
+   public static let postnet: BarcodeFormat  // 1 << 53
    /**Planet.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   planet = 1 << 54
+   public static let planet: BarcodeFormat  // 1 << 54
    /**Australian Post.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   australianPost = 1 << 55
+   public static let australianPost: BarcodeFormat  // 1 << 55
    /**Royal Mail 4-State Customer Barcode.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   RM4SCC = 1 << 56
+   public static let rm4scc: BarcodeFormat  // 1 << 56
    /**Kix*/
-   kix = 1L << 57
+   public static let kix: BarcodeFormat  // 1 << 57
    /**Telepen*/
-   telepen = 1L << 41
+   public static let telepen: BarcodeFormat  // 1 << 37
    /**Telepen Numeric. A variation of the Telepen format optimized for encoding numeric data only.*/
-   telepenNumeric = 1L << 42
+   public static let telepenNumeric: BarcodeFormat  // 1 << 38
    /**Combined value of BF2_USPSINTELLIGENTMAIL, BF2_POSTNET, BF2_PLANET, BF2_AUSTRALIANPOST, BF2_RM4SCC, BF_KIX.*/
-   postalCode = 0x3F0000000000000
+   public static let postalCode: BarcodeFormat  // 0x3F0000000000000
 }
 ```

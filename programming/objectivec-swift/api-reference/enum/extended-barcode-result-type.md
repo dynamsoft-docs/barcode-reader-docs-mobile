@@ -35,10 +35,10 @@ typedef NS_ENUM(NSInteger, DSExtendedBarcodeResultType)
 public enum ExtendedBarcodeResultType : Int
 {
    /**Specifies the standard text. This means the barcode value. */
-   standardResult = 0
+   case standardResult = 0
    /**Specifies all the candidate text. This means all the standard text results decoded from the barcode. */
-   candidateResult = 1
+   case candidateResult = 1
    /**Specifies the partial text. This means part of the text result decoded from the barcode. */
-   partialResult = 2
+   case partialResult = 2
 }
 ```

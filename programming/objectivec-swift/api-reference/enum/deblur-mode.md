@@ -101,9 +101,13 @@ typedef NS_ENUM(NSInteger , DSDeblurMode)
    /**Performs deblur process using the sharpening and smoothing algorithm.*/
    DSDeblurModeSharpeningSmoothing = 0x100,
    /**Reserved setting for deblur mode.*/
-   DSDeblurModeRev = -2147483648,
+   DSDeblurModeRev = NSIntegerMin,
    /**Skips the deblur process.*/
-   DSDeblurModeSkip = 0x00
+   DSDeblurModeSkip = 0x00,
+   /**Performs deblur process using a neural network model.*/
+   DSDeblurModeNeuralNetwork = 0x200,
+   /**Placeholder value with no functional meaning.*/
+   DSDeblurModeEnd = -1
 };
 ```
 >
@@ -111,27 +115,31 @@ typedef NS_ENUM(NSInteger , DSDeblurMode)
 public enum DeblurMode : Int
 {
    /**Performs deblur process using the direct binarization algorithm.*/
-   directBinarization = 0x01
+   case directBinarization = 0x01
    /**Performs deblur process using the threshold binarization algorithm.*/
-   thresholdBinarization = 0x02
+   case thresholdBinarization = 0x02
    /**Performs deblur process using the gray equalization algorithm.*/
-   grayEqualization = 0x04
+   case grayEqualization = 0x04
    /**Performs deblur process using the smoothing algorithm.*/
-   smoothing = 0x08
+   case smoothing = 0x08
    /**Performs deblur process using the morphing algorithm.*/
-   morphing = 0x10
+   case morphing = 0x10
    /**Performs deblur process using the deep analysis algorithm.*/
-   deepAnalysis = 0x20
+   case deepAnalysis = 0x20
    /**Performs deblur process using the sharpening algorithm.*/
-   sharpening = 0x40
+   case sharpening = 0x40
    /**Performs deblur process based on the binary image from the localization process.*/
-   basedOnLocBin = 0x80
+   case basedOnLocBin = 0x80
    /**Performs deblur process using the sharpening and smoothing algorithm.*/
-   sharpeningSmoothing = 0x100
+   case sharpeningSmoothing = 0x100
    /**Reserved setting for deblur mode.*/
-   rev = -2147483648
+   case rev = Int.min
    /**Skips the deblur process.*/
-   skip = 0x00
+   case skip = 0x00
+   /**Performs deblur process using a neural network model.*/
+   case neuralNetwork = 0x200
+   /**Placeholder value with no functional meaning.*/
+   case end = -1
 }
 ```
 >
