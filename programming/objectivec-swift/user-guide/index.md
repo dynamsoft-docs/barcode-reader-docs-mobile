@@ -60,6 +60,6 @@ Choose one of the two guides below based on your development goal.
 These links will help you develop on other platforms.
 
 - [Getting Started with Android](https://www.dynamsoft.com/barcode-reader/docs/mobile/programming/android/?ver=latest){:target="_blank"}
-- [Getting Started with MAUI](https://www.dynamsoft.com/capture-vision/docs/programming/maui/?ver=latest){:target="_blank"}
+- [Getting Started with MAUI](https://www.dynamsoft.com/barcode-reader/docs/mobile/programming/maui/?ver=latest){:target="_blank"}
 - [Getting Started with React Native](https://www.dynamsoft.com/capture-vision/docs/programming/react-native/?ver=latest){:target="_blank"}
 - [Getting Started with Flutter](https://www.dynamsoft.com/capture-vision/docs/programming/flutter/?ver=latest){:target="_blank"}
