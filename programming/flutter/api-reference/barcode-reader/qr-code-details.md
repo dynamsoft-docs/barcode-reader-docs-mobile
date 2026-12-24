@@ -31,7 +31,7 @@ class QRCodeDetails
 | [`columns`](#columns) | *int* | Represents the number of columns that make up the QR Code. |
 | [`errorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | Represents the error correction level of the QR Code as an [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md). |
 | [`version`](#version) | *int* | Represents the version of the QR Code. |
-| [`model`](#model) | *int* | Represents the number of models of the QR Code. |
+| [`model`](#model) | *int* | Represents the model number of the QR Code. |
 | [`mode`](#mode) | *int* | Identifies the first data encoding mode of the QR Code. |
 | [`page`](#page) | *int* | Identifies the position of the particular symbol (as in this specific QR Code) in the Structured Append format of the overall QR Code. |
 | [`totalPage`](#totalpage) | *int* | The total number of symbols to be concatenated into the Structured Append format of the QR Code. |
@@ -77,7 +77,7 @@ int version;
 
 ### model
 
-Represents the number of models of the QR Code.
+Represents the model number of the QR Code.
 
 ```dart
 int model;

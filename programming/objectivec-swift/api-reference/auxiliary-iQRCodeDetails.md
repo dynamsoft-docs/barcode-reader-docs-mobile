@@ -38,7 +38,7 @@ class QRCodeDetails : BarcodeDetails
 | [`columns`](#columns) | *NSInteger* | The number of columns in the QR Code. |
 | [`errorCorrectionLevel`](#errorcorrectionlevel) | *DSQRCodeErrorCorrectionLevel* | The error correction level of the QR Code. |
 | [`version`](#version) | *NSInteger* | The version of the QR Code. |
-| [`model`](#model) | *NSInteger* | The number of models of the QR Code. |
+| [`model`](#model) | *NSInteger* | The model number of the QR Code. |
 | [`mode`](#mode) | *NSInteger* | Identifies the first data encoding mode of the QR Code. |
 | [`page`](#page) | *NSInteger* | Identifies the position of the particular symbol in the structured append format of the QR Code. |
 | [`totalPage`](#totalpage) | *NSInteger* | The total number of symbols to be concatenated into the Structured Append format of the QR Code. |
@@ -116,7 +116,7 @@ var version: Int { get }
 
 ### model
 
-The number of models of the QR Code.
+The model number of the QR Code.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

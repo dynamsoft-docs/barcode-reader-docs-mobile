@@ -31,7 +31,7 @@ interface QRCodeDetails
 | [`columns`](#columns) | *number* | Represents the number of columns that make up the QR Code. |
 | [`errorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | Represents the error correction level of the QR Code as a [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md). |
 | [`version`](#version) | *number* | Represents the version of the QR Code. |
-| [`model`](#model) | *number* | Represents the number of models of the QR Code. |
+| [`model`](#model) | *number* | Represents the model number of the QR Code. |
 | [`mode`](#mode) | *number* | Identifies the first data encoding mode of the QR Code. |
 | [`page`](#page) | *number* | Identifies the position of the particular symbol (as in this specific QR Code) in the Structured Append format of the overall QR Code. |
 | [`totalPage`](#totalpage) | *number* | The total number of symbols to be concatenated into the Structured Append format of the QR Code. |
@@ -77,7 +77,7 @@ version: number;
 
 ### model
 
-Represents the number of models of the QR Code.
+Represents the model number of the QR Code.
 
 ```tsx
 model: number;

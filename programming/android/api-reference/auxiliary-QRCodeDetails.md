@@ -30,7 +30,7 @@ class QRCodeDetails extends BarcodeDetails
 | [`getColumns`](#getcolumns) | Returns the number of columns in the QR Code. |
 | [`getErrorCorrectionLevel`](#geterrorcorrectionlevel) | Returns the error correction level of the QR Code.|
 | [`getVersion`](#getversion) | Returns the version of the QR Code.|
-| [`getModel`](#getmodel) | Returns the number of models of the QR Code.|
+| [`getModel`](#getmodel) | Returns the model number of the QR Code.|
 | [`getMode`](#getmode) | Returns the first data encoding mode of the QR Code.|
 | [`getPage`](#getpage) | Returns the position of the particular symbol in the structured append format of the QR Code.|
 | [`getTotalPage`](#gettotalpage) | Returns the total number of symbols to be concatenated into the structured append format of the QR Code.|
@@ -88,7 +88,7 @@ An integer representing the version of the QR Code.
 
 ### getModel
 
-Returns the number of models of the QR Code.
+Returns the model number of the QR Code.
 
 ```java
 int getModel()
@@ -96,7 +96,7 @@ int getModel()
 
 **Return Value**
 
-An integer representing the number of models of the QR Code.
+An integer representing the model number of the QR Code.
 
 ### getMode
 

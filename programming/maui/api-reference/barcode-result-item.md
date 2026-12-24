@@ -118,7 +118,7 @@ int ModuleSize { get; }
 
 ### IsDPM
 
-Tells you whether the barcode is a DPM barcode, which is a unique type of Datamatrix code.
+Tells you whether the barcode is a DPM barcode.
 
 ```csharp
 bool IsDPM { get; }

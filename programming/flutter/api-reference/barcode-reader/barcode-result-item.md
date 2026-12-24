@@ -32,7 +32,7 @@ class BarcodeResultItem extends CapturedResultItem
 | [`confidence`](#confidence) | *int* | The confidence of the barcode result. |
 | [`angle`](#angle) | *int* | The angle at which the barcode is detected if it's not aligned in the image/frame. |
 | [`moduleSize`](#modulesize) | *int* | The size of the smallest module (dot or line) of the barcode. |
-| [`isDPM`](#isdpm) | *bool* | Indicates whether the barcode is a Direct Part Marking (DPM). |
+| [`isDPM`](#isdpm) | *bool* | Indicates whether the barcode is a Direct Part Marking (DPM) code. |
 | [`isMirrored`](#ismirrored) | *bool* | Indicates whether the barcode image is mirrored. |
 | [`isInverted`](#isinverted) | *bool* | Indicates whether the barcode image has light bars on a dark background. |
 | [`pdf417Details`](#pdf417details) | *[PDF417Details](pdf417-details.md)?* | Represents extended info that is specific to PDF417 codes, if the decoded barcode is a PDF417 code. |
@@ -108,7 +108,7 @@ int moduleSize;
 
 ### isDPM
 
-Indicates whether the barcode is a Direct Part Marking (DPM) code, which is a unique type of DataMatrix code.
+Indicates whether the barcode is a Direct Part Marking (DPM) code.
 
 ```dart
 bool isDPM;

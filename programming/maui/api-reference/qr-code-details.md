@@ -30,7 +30,7 @@ class QRCodeDetails
 | [`Columns`](#columns) | *int* | The number of columns in the QR Code. |
 | [`ErrorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | The error correction level of the QR Code.|
 | [`Version`](#version) | *int* | The version of the QR Code.|
-| [`Model`](#model) | *int* | The number of models of the QR Code.|
+| [`Model`](#model) | *int* | The model number of the QR Code.|
 | [`Mode`](#mode) | *int* | The first data encoding mode of the QR Code.|
 | [`Page`](#page) | *int* | The position of the particular symbol in the structured append format of the QR Code.|
 | [`TotalPage`](#totalpage) | *int* | The total number of symbols to be concatenated into the structured append format of the QR Code.|
@@ -72,7 +72,7 @@ int Version { get; }
 
 ### Model
 
-The number of models of the QR Code.
+The model number of the QR Code.
 
 ```csharp
 int Model { get; }

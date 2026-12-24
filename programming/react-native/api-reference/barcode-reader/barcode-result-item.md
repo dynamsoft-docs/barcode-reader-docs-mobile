@@ -32,7 +32,7 @@ interface BarcodeResultItem extends CapturedResultItem
 | [`confidence`](#confidence) | *number* | The confidence of the barcode result. |
 | [`angle`](#angle) | *number* | The angle at which the barcode is detected if it's not aligned in the image/frame. |
 | [`moduleSize`](#modulesize) | *number* | The size of the smallest module (dot or line) of the barcode. |
-| [`isDPM`](#isdpm) | *boolean* | Indicates whether the barcode is a Direct Part Marking (DPM). |
+| [`isDPM`](#isdpm) | *boolean* | Indicates whether the barcode is a Direct Part Marking (DPM) code. |
 | [`isMirrored`](#ismirrored) | *boolean* | Indicates whether the barcode image is mirrored. |
 | [`isInverted`](#isinverted) | *boolean* | Indicates whether the barcode image has light bars on a dark background. |
 | [`pdf417Details`](#pdf417details) | *[PDF417Details](pdf417-details.md)* | Represents extended info that is specific to PDF417 codes, if the decoded barcode is a PDF417 code. |
@@ -108,7 +108,7 @@ moduleSize: number;
 
 ### isDPM
 
-Indicates whether the barcode is a Direct Part Marking (DPM) code, which is a unique type of DataMatrix code.
+Indicates whether the barcode is a Direct Part Marking (DPM) code.
 
 ```tsx
 isDPM: boolean;
