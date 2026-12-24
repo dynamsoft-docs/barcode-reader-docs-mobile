@@ -79,7 +79,6 @@ var onScannedResult: ((BarcodeScanResult) -> Void)?
 >1. 
 ```objc
 #import "ViewController.h"
-#import <DynamsoftLicense/DynamsoftLicense.h>
 #import <DynamsoftBarcodeReaderBundle/DynamsoftBarcodeReaderBundle.h>
 #import <DynamsoftBarcodeReaderBundle/DynamsoftBarcodeReaderBundle-Swift.h>
 @interface ViewController ()
@@ -91,6 +90,17 @@ var onScannedResult: ((BarcodeScanResult) -> Void)?
    [super viewDidLoad];
    [self setup];
 }
+- (void)setup {
+   self.button = [UIButton buttonWithType:UIButtonTypeSystem];
+   self.button.frame = self.view.bounds;
+   [self.button setTitle:@"Scan a Barcode" forState:UIControlStateNormal];
+   [self.button addTarget:self action:@selector(buttonTapped) forControlEvents:UIControlEventTouchUpInside];
+   [self.view addSubview:self.button];
+
+   self.label = [[UILabel alloc] init];
+   [self.view addSubview:self.label];
+}
+
 // Config a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
 - (void)buttonTapped {
    DSBarcodeScannerViewController *vc = [[DSBarcodeScannerViewController alloc] init];
@@ -130,7 +140,6 @@ var onScannedResult: ((BarcodeScanResult) -> Void)?
 2. 
 ```swift
 import UIKit
-import DynamsoftLicense
 import DynamsoftBarcodeReaderBundle
 class ViewController: UIViewController {
    let button = UIButton()
@@ -139,6 +148,14 @@ class ViewController: UIViewController {
           super.viewDidLoad()
           setup()
    }
+   func setup() {
+      button.frame = view.bounds
+      button.setTitle("Scan a Barcode", for: .normal)
+      button.addTarget(self, action: #selector(buttonTapped), for: .touchUpInside)
+      view.addSubview(button)
+      view.addSubview(label)
+   }
+
    // Config a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
    @objc func buttonTapped() {
           let vc = BarcodeScannerViewController()
