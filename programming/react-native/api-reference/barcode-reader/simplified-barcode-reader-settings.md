@@ -13,7 +13,7 @@ breadcrumbText: SimplifiedBarcodeReaderSettings
 The `SimplifiedBarcodeReaderSettings` interface comes from the [`SimplifiedCaptureVisionSettings`]({{ site.dcv_react_native_api }}capture-vision-router/simplified-capture-vision-settings.html) interface and contains a limited subset of the parameters that influence the Barcode Reader's performance. If you would like to get familiar with the full parameters available to the Barcode Reader, please visit the [main parameters page]({{ site.dcvb_parameters }}file/index.html).
 
 > [!TIP]
-> If you visit the main parameters page, the majority of the settings related to the Barcode Reader will be in `BarcodeReaderTaskSetting`, `ImageParameter`, and `BarcodeFormatSpecification`. In order to use any of the settings that are not available in `SimplifiedBarcodeReaderSettings`, you will need to use a Capture Vision JSON template. Please see this [section](../../foundational-user-guide.md#using-a-json-template) of the user guide on how to use JSON templates.
+> If you visit the main parameters page, the majority of the settings related to the Barcode Reader will be in `BarcodeReaderTaskSetting`, `ImageParameter`, and `BarcodeFormatSpecification`. In order to use any of the settings that are not available in `SimplifiedBarcodeReaderSettings`, you will need to use a Capture Vision JSON template.
 
 ## Definition
 
@@ -41,7 +41,7 @@ interface SimplifiedBarcodeReaderSettings
 
 ### barcodeFormatIds
 
-Specifies which barcode format(s) (as [`EnumBarcodeFormat`]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html)) the Barcode Reader will target. To learn more on how to set the barcode formats, please refer to the [Foundational Guide](../../foundational-user-guide.md#specify-barcode-formats-and-count).
+Specifies which barcode format(s) (as [`EnumBarcodeFormat`]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html)) the Barcode Reader will target.
 
 ```tsx
 barcodeFormatIds?: EnumBarcodeFormat | bigint;
