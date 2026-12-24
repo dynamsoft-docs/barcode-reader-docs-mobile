@@ -37,7 +37,7 @@ layer.visible = NO;
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Set the visible property to true or false to control the visibility.
 layer?.visible = false
 ```
@@ -52,7 +52,14 @@ layer?.visible = false
 ```objc
 DSDrawingLayer *barcodeLayer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 NSMutableArray<DSDrawingItem *> *drawingItemArrayList = [NSMutableArray array];
-DSQuadDrawingItem *quadDrawingItem = [[DSQuadDrawingItem alloc] initWithQuad:nil];
+NSArray<NSValue *> *points = @[
+   [NSValue valueWithCGPoint:CGPointMake(100, 100)],
+   [NSValue valueWithCGPoint:CGPointMake(300, 100)],
+   [NSValue valueWithCGPoint:CGPointMake(300, 300)],
+   [NSValue valueWithCGPoint:CGPointMake(100, 300)]
+];
+DSQuadrilateral *quad = [[DSQuadrilateral alloc] initWithPointArray:points];
+DSQuadDrawingItem *quadDrawingItem = [[DSQuadDrawingItem alloc] initWithQuadrilateral:quad];
 [drawingItemArrayList addObject:quadDrawingItem];
 [barcodeLayer setDrawingItems:drawingItemArrayList];
 // You can also use the append logic if you don't want to clear the previous items.
@@ -60,11 +67,18 @@ DSQuadDrawingItem *quadDrawingItem = [[DSQuadDrawingItem alloc] initWithQuad:nil
 ```
 2. 
 ```swift
-let barcodeLayer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let barcodeLayer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 var drawingItemArrayList: [DrawingItem] = []
-let quadDrawingItem = QuadDrawingItem(quad: nil)
+let points = [
+   CGPoint(x: 100, y: 100),
+   CGPoint(x: 300, y: 100),
+   CGPoint(x: 300, y: 300),
+   CGPoint(x: 100, y: 300)
+].map { $0 as NSValue }
+let quad = Quadrilateral(pointArray: points)
+let quadDrawingItem = QuadDrawingItem(quadrilateral: quad)
 drawingItemArrayList.append(quadDrawingItem)
-barcodeLayer?.setDrawingItems(drawingItemArrayList)
+barcodeLayer?.drawingItems = drawingItemArrayList
 // You can also use the append logic if you don't want to clear the previous items.
 // barcodeLayer?.addDrawingItems(drawingItemArrayList)
 ```
@@ -89,7 +103,7 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Change the style of the layer.
 layer?.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
@@ -116,11 +130,11 @@ NSInteger style = [DSDrawingStyleManager createDrawingStyle:tealColor strokeWidt
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
 let tealColor = UIColor.init(red: 3/255.0, green: 218/255.0, blue: 197/255.0, alpha: 1)
 let tealColorTransparent = UIColor.init(red: 3/255.0, green: 218/255.0, blue: 197/255.0, alpha: 0.13)
-let style = DrawingStyleManager.createDrawingStyle(UIColor.systemTeal, strokeWidth: 1.0, fill: UIColor.systemTeal.withAlphaComponent(0.12), textColor: UIColor.systemTeal, font: UIFont.preferredFont(forTextStyle: .body))
+let style = DrawingStyleManager.createDrawingStyle(tealColor, strokeWidth: 1.0, fill: tealColorTransparent, textColor: tealColor, font: UIFont.preferredFont(forTextStyle: .body))
 // Set the newly created DrawingStyle to the layer.
 layer?.setDefaultStyle(style)
 ```

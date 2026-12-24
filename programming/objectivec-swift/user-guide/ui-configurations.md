@@ -19,7 +19,7 @@ In this article, you will learn:
 
 ## Introduction
 
-UI configuration APIs are included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html) class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](../user-guide.md).
+UI configuration APIs are included in the [CameraView]({{site.dce_ios}}auxiliary-api/dcecameraview.html) class. All the UI configurations are implemented via the CameraView instance. You can use the following steps to get prepared for UI configurations. These steps are also mentioned in the [Getting started](../foundational-guide.md).
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -27,11 +27,11 @@ UI configuration APIs are included in the [CameraView]({{site.dce_ios}}auxiliary
 >
 >1. 
 ```objc
-#import <DynamsoftCameraEnhancer/DynamsoftCameraEnhancer.h>
+#import <DynamsoftCaptureVisionBundle/DynamsoftCaptureVisionBundle.h>
 ```
 2. 
 ```swift
-import DynamsoftCameraEnhancer
+import DynamsoftCaptureVisionBundle
 ```
 
 ## How to Highlight Decoded Barcodes
@@ -52,7 +52,7 @@ layer.visible = false;
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Set the visible property to true or false to control the visibility.
 layer?.visible = false
 ```
@@ -73,7 +73,7 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Change the style of the layer.
 layer?.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
@@ -96,9 +96,9 @@ NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.b
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
-let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 255, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
+let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 1, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
 // Set the newly created DrawingStyle to the layer.
 layer?.setDefaultStyle(styleID)
 ```
