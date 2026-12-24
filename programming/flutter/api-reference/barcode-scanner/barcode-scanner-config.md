@@ -24,20 +24,21 @@ class BarcodeScannerConfig
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`license`](#license) | *string* | Represents the Barcode Reader license string. |
-| [`templateFile`](#templatefile) | *string* | Specifies the template configuration with a file path or a JSON string. |
-| [`isTorchButtonVisible`](#istorchbuttonvisible) | *bool* | Determines the visibility status of the torch (flashlight) button of the UI. |
-| [`isBeepEnabled`](#isbeepenabled) | *bool* |  Establishes whether a beep sound is played when a barcode is successfully detected. |
-| [`isVibrateEnabled`](#isvibrateenabled) | *bool* |  Determines if the phone will vibrate once a barcode is successfully detected. |
-| [`isCloseButtonVisible`](#isclosebuttonvisible) | *bool* | Toggles the visibility of the close button. |
-| [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *bool* | Determines the visibility status of the camera toggle button that is used to switch between the rear and front cameras.  |
+| [`license`](#license) | *String* | Represents the Barcode Reader license string. |
+| [`templateFile`](#templatefile) | *String?* | Specifies the template configuration with a file path or a JSON string. |
+| [`isTorchButtonVisible`](#istorchbuttonvisible) | *bool?* | Determines the visibility status of the torch (flashlight) button of the UI. |
+| [`isBeepEnabled`](#isbeepenabled) | *bool?* |  Establishes whether a beep sound is played when a barcode is successfully detected. |
+| [`isVibrateEnabled`](#isvibrateenabled) | *bool?* |  Determines if the phone will vibrate once a barcode is successfully detected. |
+| [`isCloseButtonVisible`](#isclosebuttonvisible) | *bool?* | Toggles the visibility of the close button. |
+| [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *bool?* | Determines the visibility status of the camera toggle button that is used to switch between the rear and front cameras.  |
 | [`scanRegion`](#scanregion) | *DSRect?* | Specifies the region that the scanner will focus on and decode barcodes from. |
-| [`isScanLaserVisible`](#isscanlaservisible) | *bool* | Enables/Disables the visibility status of the scan laser. |
-| [`isAutoZoomEnabled`](#isautozoomenabled) | *bool* | Enables/Disables the auto zoom feature of the camera. |
+| [`isScanLaserVisible`](#isscanlaservisible) | *bool?* | Enables/Disables the visibility status of the scan laser. |
+| [`isAutoZoomEnabled`](#isautozoomenabled) | *bool?* | Enables/Disables the auto zoom feature of the camera. |
 | [`barcodeFormats`](#barcodeformats) | *BigInt?* | Defines the barcode format(s) that the BarcodeScanner instance will be able to read. |
-| [`scanningMode`](#scanningmode) | *EnumScanningMode* | Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode. |
-| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int* | Specifies the maximum number of consecutive stable frames to process before finishing the scan process. |
-| [`expectedBarcodesCount`](#expectedbarcodescount) | *int* | Defines the expected number of barcodes to be scanned in a single frame or image. |
+| [`scanningMode`](#scanningmode) | *EnumScanningMode?* | Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode. |
+| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int?* | Specifies the maximum number of consecutive stable frames to process before finishing the scan process. |
+| [`expectedBarcodesCount`](#expectedbarcodescount) | *int?* | Defines the expected number of barcodes to be scanned in a single frame or image. |
+| [`resolution`](#resolution) | *EnumResolution?* | Specifies the camera resolution for the barcode scanner. |
 
 > [!NOTE]
 > Please note that all of the properties above are Getter/Setter pairs.
@@ -67,7 +68,7 @@ If you are choosing to use a JSON string directly, please note that it will need
 Determines the visibility status of the torch (flashlight) button of the UI. If set to `true`, the torch button will be displayed - enabling users to turn the flashlight on/off. Default is `true`.
 
 ```dart
-bool isTorchButtonVisible;
+bool? isTorchButtonVisible;
 ```
 
 ### isBeepEnabled
@@ -75,7 +76,7 @@ bool isTorchButtonVisible;
 Establishes whether a beep sound is played when a barcode is successfully detected. If set to `true`, a beep will be played once a barcode is successfully detected. Default is `false`.
 
 ```dart
-bool isBeepEnabled;
+bool? isBeepEnabled;
 ```
 
 ### isVibrateEnabled
@@ -83,7 +84,7 @@ bool isBeepEnabled;
 Determines if the phone will provide haptic feedback once a barcode is successfully detected. If set to `true`, the phone will give off a small vibration to indicate that a barcode was successfully recognized. Default is `false`.
 
 ```dart
-bool isVibrateEnabled;
+bool? isVibrateEnabled;
 ```
 
 ### isCloseButtonVisible
@@ -91,7 +92,7 @@ bool isVibrateEnabled;
 Toggles the visibility of the close button. If set to `true`, a close button will appear on the top-right corner of the UI to allow the user to close the camera view. If the scanner is closed before a scan is finished, the `status` of the [`BarcodeScanResult`](barcode-scan-result.md) will be `EnumResultStatus.canceled`. Default is `true`.
 
 ```dart
-bool isCloseButtonVisible;
+bool? isCloseButtonVisible;
 ```
 
 ### isCameraToggleButtonVisible
@@ -99,7 +100,7 @@ bool isCloseButtonVisible;
 Determines the visibility status of the camera toggle button that is used to switch between the rear and front cameras. If set to `true`, a button will show up on the bottom-right to allow the user to switch to the front camera (since the default is the rear camera). Default is `false`.
 
 ```dart
-bool isCameraToggleButtonVisible;
+bool? isCameraToggleButtonVisible;
 ```
 
 ### scanRegion
@@ -131,7 +132,7 @@ final scanRegion = DSRect(left: 0.1, top: 0.4, right: 0.9, bottom: 0.6, measured
 Enables/Disables the visibility status of the scan laser. The scan laser is just a visual light bar that moves up and down to indicate that the scan process is taking place - it does not affect the performance in any way. Default is `true`.
 
 ```dart
-bool isScanLaserVisible;
+bool? isScanLaserVisible;
 ```
 
 ### isAutoZoomEnabled
@@ -139,12 +140,12 @@ bool isScanLaserVisible;
 Enables/Disables the auto zoom feature of the camera. When enabled (true), the scanner will automatically zoom in when attempting to scan a barcode that it can vaguely localize, but not fully. Zooming in allows the library to more accurately detect the barcode. This is especially helpful in scenarios where there is some distance between the barcode and the camera. Default is `false`.
 
 ```dart
-bool isAutoZoomEnabled;
+bool? isAutoZoomEnabled;
 ```
 
 ### barcodeFormats
 
-Defines the barcode format(s) (represented as [`EnumBarcodeFormat`]({{ site.dcv_flutter_api }}core/enum/barcode-format.html)) that the BarcodeScanner instance will be able to read.
+Defines the barcode format(s) (represented as [`EnumBarcodeFormat`]({{ site.dcv_flutter_api }}core/enum/barcode-format.html)) that the BarcodeScanner instance will be able to read. Default is `EnumBarcodeFormat.defaultFormat`.
 
 ```dart
 BigInt? barcodeFormats;
@@ -159,7 +160,7 @@ In order to set multiple barcode formats, please use the `|` (OR) operator as su
 Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode (represented as a [`EnumScanningMode`](enum/scanning-mode.md)). `EnumScanningMode.single` means that the scanner can recognize only one barcode at a time. `EnumScanningMode.multiple` allows for continuous scanning and for the scanner to recognize multiple barcodes in a single frame. Default value is `EnumScanningMode.single`.
 
 ```dart
-EnumScanningMode scanningMode;
+EnumScanningMode? scanningMode;
 ```
 
 ### maxConsecutiveStableFramesToExit
@@ -167,7 +168,7 @@ EnumScanningMode scanningMode;
 Specifies the maximum number of consecutive stable frames to process before finishing the scan process. A *stable frame* is one where no new barcode is detected. Default value is 10.
 
 ```dart
-int maxConsecutiveStableFramesToExit;
+int? maxConsecutiveStableFramesToExit;
 ```
 
 ### expectedBarcodesCount
@@ -175,7 +176,7 @@ int maxConsecutiveStableFramesToExit;
 Defines the expected number of barcodes to be scanned in a single frame or image. Default value is 999.
 
 ```dart
-int expectedBarcodesCount;
+int? expectedBarcodesCount;
 ```
 
 #### Remarks
@@ -186,7 +187,7 @@ int expectedBarcodesCount;
 
 ### resolution
 
-Specifies the camera resolution for the barcode scanner. This value is defined by the [EnumResolution]({{ site.dcv_flutter_api }}core/enum/resolution.html) and affects the quality of the camera feed.
+Specifies the camera resolution for the barcode scanner. This value is defined by the [EnumResolution]({{ site.dcv_flutter_api }}core/enum/resolution.html) and affects the quality of the camera feed. Default is `EnumResolution.fhd1080p`.
 
 ```dart
 EnumResolution? resolution;

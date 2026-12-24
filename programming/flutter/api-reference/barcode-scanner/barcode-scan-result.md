@@ -14,7 +14,7 @@ breadcrumbText: BarcodeScanResult
 
 ## Definition   
 
-*Assembly:* dynamsoft-barcode-reader-bundle-flutter
+*Assembly:* dynamsoft_barcode_reader_bundle_flutter
 
 
 ```dart
@@ -25,10 +25,10 @@ class BarcodeScanResult
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`barcodes`](#barcodes) | *List\<BarcodeResultItem\>* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
+| [`barcodes`](#barcodes) | *List\<BarcodeResultItem\>?* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
 | [`status`](#status) | [*EnumResultStatus*](enum/result-status.md) | Represents the result status, which can be finished, canceled or exception. |
-| [`errorCode`](#errorcode) | *int* | Represents the error code should something go wrong during the barcode scanning process. |
-| [`errorMessage`](#errormessage) | *string* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
+| [`errorCode`](#errorcode) | *int?* | Represents the error code should something go wrong during the barcode scanning process. |
+| [`errorMessage`](#errormessage) | *String?* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
 
 ### barcodes
 

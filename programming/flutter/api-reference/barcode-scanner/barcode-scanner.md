@@ -30,7 +30,7 @@ BarcodeScanner.new()
 
 ### launch
 
-This function initiates the barcode scanning process by launching a new page (Activity on Android/ViewController on iOS) that displays the camera stream and any other associated UI elements that help with the scanning process. The launch method accepts an optional [`BarcodeScannerConfig`](barcode-scanner-config.md) configuration object that allows the developer to customize the scanner's behaviour and UI. 
+This function initiates the barcode scanning process by launching a new page (Activity on Android/ViewController on iOS) that displays the camera stream and any other associated UI elements that help with the scanning process. The launch method requires a [`BarcodeScannerConfig`](barcode-scanner-config.md) configuration object, which allows the developer to customize the scanner's behaviour and UI. 
 
 ```dart
 static Future<BarcodeScanResult> launch(BarcodeScannerConfig config)
