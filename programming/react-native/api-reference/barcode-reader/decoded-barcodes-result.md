@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: DecodedBarcodesResult Class - Dynamsoft Capture Vision React Native Edition
+title: DecodedBarcodesResult Interface - Dynamsoft Capture Vision React Native Edition
 description: "Learn what DecodedBarcodesResult does in Dynamsoft Barcode Reader React Native API, including its purpose, key data, and how it supports capture workflows."
 keywords: GetOriginalImageHashId, GetItemsCount, GetErrorCode, DecodedBarcodesResult, api reference, barcode result, capture
 needAutoGenerateSidebar: true
@@ -8,9 +8,9 @@ needGenerateH3Content: true
 breadcrumbText: DecodedBarcodesResult
 ---
 
-# DecodedBarcodesResult Class
+# DecodedBarcodesResult Interface
 
-The `DecodedBarcodesResult` class represents the result of a barcode reading process. It provides access to information about the decoded barcodes, the source image, and any errors that occurred during the barcode reading process.
+The `DecodedBarcodesResult` interface represents the result of a barcode reading process. It provides access to information about the decoded barcodes, the source image, and any errors that occurred during the barcode reading process.
 
 ## Definition
 

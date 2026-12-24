@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: QRCodeDetails Class - Dynamsoft Capture Vision React Native
-description: QRCodeDetails class of DCV React Native represents the extended info of a QR Code.
+title: QRCodeDetails Interface - Dynamsoft Capture Vision React Native
+description: QRCodeDetails interface of DCV React Native represents the extended info of a QR Code.
 keywords: qr code, details, result, barcode, extended
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # QRCodeDetails
 
-The `QRCodeDetails` class encapsulates all of the extended details of a QR Code that are not available in the regular barcode result, if the barcode is a QR Code. 
+The `QRCodeDetails` interface encapsulates all of the extended details of a QR Code that are not available in the regular barcode result, if the barcode is a QR Code. 
 
 > [!TIP]
 > If you would like to learn more about the QR Code format, please refer to this [page](https://www.dynamsoft.com/barcode-reader/barcode-types/qr-code/).

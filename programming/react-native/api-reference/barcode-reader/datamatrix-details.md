@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: DataMatrixDetails Class - Dynamsoft Capture Vision React Native
-description: DataMatrixDetails class of DCV React Native represents the extended info of a DataMatrix Code.
+title: DataMatrixDetails Interface - Dynamsoft Capture Vision React Native
+description: DataMatrixDetails interface of DCV React Native represents the extended info of a DataMatrix Code.
 keywords: datamatrix code, details, result, barcode, extended
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # DataMatrixDetails
 
-The `DataMatrixDetails` class encapsulates all of the extended details of a DataMatrix Code that is not available in the regular barcode result, if the barcode is a DataMatrix Code.
+The `DataMatrixDetails` interface encapsulates all of the extended details of a DataMatrix Code that is not available in the regular barcode result, if the barcode is a DataMatrix Code.
 
 > [!TIP]
 > If you would like to learn more about the DataMatrix format, please refer to this [page](https://www.dynamsoft.com/barcode-reader/barcode-types/dataMatrix/).

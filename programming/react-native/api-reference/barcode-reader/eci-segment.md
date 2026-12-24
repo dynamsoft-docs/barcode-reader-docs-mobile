@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: ECISegment Class – Dynamsoft Barcode Reader React Native
-description: ECISegment class of Dynamsoft Barcode Reader React Native represents the Extended Channel Interpretation (ECI) information within a barcode, specifying the character encoding used for a portion of the decoded bytes.
+title: ECISegment Interface – Dynamsoft Barcode Reader React Native
+description: ECISegment interface of Dynamsoft Barcode Reader React Native represents the Extended Channel Interpretation (ECI) information within a barcode, specifying the character encoding used for a portion of the decoded bytes.
 keywords: ECISegment, ECI, character encoding, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: ECISegment
 ---
 
-# ECISegment Class
+# ECISegment Interface
 
-`ECISegment` is a class that represents the Extended Channel Interpretation (ECI) information within a barcode. Each ECI segment specifies the character encoding used for a portion of the decoded bytes. The charset names follow the IANA character set registry (e.g. "UTF-8", "ISO-8859-1").
+`ECISegment` is an interface that represents the Extended Channel Interpretation (ECI) information within a barcode. Each ECI segment specifies the character encoding used for a portion of the decoded bytes. The charset names follow the IANA character set registry (e.g. "UTF-8", "ISO-8859-1").
 
 **Remarks**
 

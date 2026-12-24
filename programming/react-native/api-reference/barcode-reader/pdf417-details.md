@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: PDF417Details Class - Dynamsoft Capture Vision React Native
-description: PDF417Details class of DCV React Native represents the extended info of a PDF417 Code.
+title: PDF417Details Interface - Dynamsoft Capture Vision React Native
+description: PDF417Details interface of DCV React Native represents the extended info of a PDF417 Code.
 keywords: PDF417 code, details, result, barcode, extended
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # PDF417Details
 
-The `PDF417Details` class encapsulates all of the extended details of a PDF417 Code that are not available in the regular barcode result, if the barcode is a PDF417 Code.
+The `PDF417Details` interface encapsulates all of the extended details of a PDF417 Code that are not available in the regular barcode result, if the barcode is a PDF417 Code.
 
 > [!TIP]
 > If you would like to learn more about the PDF417 format, please refer to this [page](https://www.dynamsoft.com/barcode-reader/barcode-types/pdf417/).

@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: BarcodeResultItem Class - Dynamsoft Barcode Reader React Native Edition
-description: BarcodeResultItem class represents a barcode result item decoded by barcode reader engine. It is derived from CapturedResultItem.
+title: BarcodeResultItem Interface - Dynamsoft Barcode Reader React Native Edition
+description: BarcodeResultItem interface represents a barcode result item decoded by barcode reader engine. It is derived from CapturedResultItem.
 keywords: GetFormat, GetText, GetLocation, GetConfidence, GetModuleSize, BarcodeResultItem, api reference, barcode reader
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: BarcodeResultItem
 ---
 
-# BarcodeResultItem Class
+# BarcodeResultItem Interface
 
-The `BarcodeResultItem` class represents a single barcode result decoded by the barcode reader. It is part of the [`DecodedBarcodesResult`](decoded-barcodes-result.md), which is what the library outputs at the end of the barcode recognition process.
+The `BarcodeResultItem` interface represents a single barcode result decoded by the barcode reader. It is part of the [`DecodedBarcodesResult`](decoded-barcodes-result.md), which is what the library outputs at the end of the barcode recognition process.
 
 ## Definition
 
@@ -71,7 +71,7 @@ text: string;
 A base64 string representing the raw bytes of the barcode.
 
 ```tsx
-bytes?: string;
+bytes: string;
 ```
 
 ### location
