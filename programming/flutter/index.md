@@ -24,7 +24,7 @@ Furthermore, DBR provides a powerful parameter system in order to cope with vari
 
 #### Flutter
 
-- Latest [Flutter framework](https://flutter.dev/) (Flutter 3.35.7)
+- Latest [Flutter framework](https://flutter.dev/) (Flutter 3.44 or later to build for iOS)
 
 #### Android
 
@@ -37,7 +37,7 @@ Furthermore, DBR provides a powerful parameter system in order to cope with vari
 
 - Supported OS: iOS 13+
 - Supported ABI: arm64 and x86_64
-- Development Environment: Xcode 13+ (Xcode 14.1+ recommended)
+- Development Environment: Xcode 15 or later
 
 ### User Guide
 

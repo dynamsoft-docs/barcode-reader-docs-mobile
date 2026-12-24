@@ -152,7 +152,7 @@ var config = BarcodeScannerConfig(
   scanningMode: EnumScanningMode.single,
   ///Defines the barcode formats.
   ///For example: set the target barcode formats to OneD and QR.
-  /// You have to import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart' to use the EnumBarcodeFormat.
+  /// You have to import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart' to use EnumBarcodeFormat and DSRect.
   barcodeFormats: EnumBarcodeFormat.oned | EnumBarcodeFormat.qrCode,
   ///Defines the scanning area as a DSRect object where barcodes will be detected.
   ///Only the barcodes located within this defined region will be processed. 
