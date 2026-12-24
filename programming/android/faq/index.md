@@ -26,7 +26,7 @@ If you are using the CameraX, you can view [DecodeWithCameraX sample](https://gi
 
 If you are using a third-party camera module, what you have to do is:
 
-- Create a class that extends [ImageSourceAdapter]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html). In this class, you need to implement the video capture features and the [`getImage`]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html#getimage) method of [`ImageSourceAdapter`]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html).
+- Create a class that extends [ImageSourceAdapter]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html). In this class, you need to implement the video capture features and the [`hasNextImageToFetch`]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html#hasnextimagetofetch) method. Call [`addImageToBuffer`]({{ site.dcvb_android_api }}core/basic-structures/image-source-adapter.html#addimagetobuffer) to add each video frame to the buffer.
 - Create an instance of your camera class.
 - Create an instance of the [`CaptureVisionRouter`]({{ site.dcvb_android_api }}capture-vision-router/multiple-file-processing.html) class. Then trigger the [`setInput`]({{ site.dcvb_android_api }}capture-vision-router/multiple-file-processing.html#setinput) method with the instance of your camera class as the parameter.
 - Trigger the [`startCapturing`]({{ site.dcvb_android_api }}capture-vision-router/multiple-file-processing.html#startcapturing) method to start the barcode decoding.
@@ -90,7 +90,7 @@ Alternatively, here are the general troubleshooting steps:
 
 ## Can I extract the driver’s information from a PDF417 barcode?
 
-View the [DriversLicenseScanner sample](https://github.com/Dynamsoft/capture-vision-mobile-samples/tree/dcv_v2.6.1003/Android/DriversLicenseScanner){:target="_blank"} for how to decode the PDF417 barcode on the driver's license and parse the driver's information.
+View the [ReadDriversLicense sample](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/android/FoundationalAPISamples/ReadDriversLicense){:target="_blank"} for how to decode the PDF417 barcode on the driver's license and parse the driver's information.
 
 <div class="blockquote-note"></div>
 > Parsing the driver's information is an additional feature that requires a [DCV license](https://www.dynamsoft.com/customer/license/trialLicense/?product=cvs&utm_source=github&package=mobile){:target="_blank"}.
@@ -105,7 +105,7 @@ The third thing to do is to remove processor architecture support. If you won't 
 
 ## How to use Debug Mode in Barcode Scanner X?
 
-If you are experiencing app crashes in your own application or you’ve come across some barcode(s) that you can’t read and you have exhausted all of the other troubleshooting methods, Debug Mode of the [BarcodeScannerX](https://www.dynamsoft.com/barcode-reader/sdk-mobile/#appDemo) demo app can help offer one last effort to resolve these issues.
+If you are experiencing app crashes in your own application or you’ve come across some barcode(s) that you can’t read and you have exhausted all of the other troubleshooting methods, Debug Mode of the [BarcodeScannerX](https://www.dynamsoft.com/barcode-reader/sdk-mobile/#mobile-demo) demo app can help offer one last effort to resolve these issues.
 
 This next section will explain how to toggle on debug mode on the demo app, and will then dive into how to collect crash logs and/or image samples.
 
@@ -234,3 +234,4 @@ public class ProcessBarcodeResultUtil {
         return processedResult.toString();
     }
 }
+```
