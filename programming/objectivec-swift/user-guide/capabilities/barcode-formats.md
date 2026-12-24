@@ -17,12 +17,12 @@ There are two ways to configure barcode formats:
 
 ## Configure Formats in Your Code
 
-Specify barcode formats using a combined value of [`EnumBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html).
+Specify barcode formats using a combined value of [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html).
 
 - Use bitwise OR (`|`) to combine multiple formats.
-- `EnumBarcodeFormat.BF_DEFAULT` includes all common formats (`BF_ONED`, `BF_GS1_DATABAR`, `BF_PDF417`, `BF_QR_CODE`, `BF_DATAMATRIX`, `BF_AZTEC`, `BF_MAXICODE`, `BF_MICRO_QR`, `BF_MICRO_PDF417`, and `BF_GS1_COMPOSITE`).
-- Use `EnumBarcodeFormat.BF_ALL` to enable all supported formats.
-- Use group values like `EnumBarcodeFormat.BF_ONED` when appropriate.
+- `DSBarcodeFormatDefault` includes all common formats (`DSBarcodeFormatOneD`, `DSBarcodeFormatGS1Databar`, `DSBarcodeFormatPDF417`, `DSBarcodeFormatQRCode`, `DSBarcodeFormatDataMatrix`, `DSBarcodeFormatAztec`, `DSBarcodeFormatMaxiCode`, `DSBarcodeFormatMicroQR`, `DSBarcodeFormatMicroPDF417`, and `DSBarcodeFormatGS1Composite`).
+- Use `DSBarcodeFormatAll` to enable all supported formats.
+- Use group values like `DSBarcodeFormatOneD` when appropriate.
 
 - `SimplifiedCaptureVisionSettings.barcodeSettings.barcodeFormatIds`
 

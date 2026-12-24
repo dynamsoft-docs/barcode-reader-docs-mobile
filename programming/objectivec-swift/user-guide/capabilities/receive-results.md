@@ -21,12 +21,15 @@ If you only need barcode results, use `onDecodedBarcodesReceived`.
 >1. 
 ```objc
 @interface ViewController () <DSCapturedResultReceiver>
+@end
+@implementation ViewController
 - (void)setUpDCV {
     [self.cvr addResultReceiver:self];
 }
 - (void)onDecodedBarcodesReceived:(DSDecodedBarcodesResult *)result {
     // Add your code to use the DSDecodedBarcodesResult
 }
+@end
 ```
 2. 
 ```swift
@@ -86,7 +89,7 @@ for (DSBarcodeResultItem *barcodeResultItem in decodedBarcodesResult.items) {
 ```
 2. 
 ```swift
-let capturedResult = try cvr.captureFromFile("Your file path", templateName: PresetTemplate.readBarcodes.rawValue)
+let capturedResult = cvr.captureFromFile("Your file path", templateName: PresetTemplate.readBarcodes.rawValue)
 if let decodedBarcodesResult = capturedResult.decodedBarcodesResult,
    let barcodeResultItems = decodedBarcodesResult.items {
     for barcodeResultItem in barcodeResultItems {

@@ -88,7 +88,7 @@ Process the video streaming:
 | `BarcodeReader.startScanning` | `DSCaptureVisionRouter.startCapturing` |
 | `BarcodeReader.stopScanning` | `DSCaptureVisionRouter.stopCapturing` |
 | `BarcodeReader.setTextResultListener` | `DSCaptureVisionRouter.addResultReceiver` |
-| `BarcodeReader.setIntermediateResultListener` | `DSCaptureVisionRouter.IntermediateResultManager.addResultReceiver` |
+| `BarcodeReader.setIntermediateResultListener` | `DSCaptureVisionRouter.getIntermediateResultManager.addResultReceiver` |
 | `BarcodeReader.set/getMinImageReadingInterval` | `DSSimplifiedCaptureVisionSettings.minImageCaptureInterval` |
 | `BarcodeReader.enableResultVerification` | `DSMultiFrameResultCrossFilter.enableResultCrossVerification` |
 | `BarcodeReader.enableDuplicateFilter` | `DSMultiFrameResultCrossFilter.enableResultDeduplication` |
@@ -119,7 +119,7 @@ Template and Settings Management:
 | `PublicRuntimeSettings.barcodeFormatIds` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
 | `PublicRuntimeSettings.barcodeFormatIds_2` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
 | `PublicRuntimeSettings.deblurModes` | `DSSimplifiedBarcodeReaderSettings.deblurModes` |
-| `PublicRuntimeSettings.deblurLevel` | **Not available**, use `DSSimplifiedBarcodeReaderSettings.deblurLevel`. |
+| `PublicRuntimeSettings.deblurLevel` | **Not available**, use `DSSimplifiedBarcodeReaderSettings.deblurModes`. |
 | `PublicRuntimeSettings.maxAlgorithmThreadCount` | `DSSimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
 | `FurtherModes.grayscaleTransformationModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
 | `FurtherModes.imagePreprocessingModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |

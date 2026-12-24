@@ -85,11 +85,14 @@ Use `CapturedResultReceiver` to receive capture results. The callback is trigger
 >1. 
 ```objc
 @interface ViewController () <DSCapturedResultReceiver>
+@end
+@implementation ViewController
 - (void)setUpDCV {
    [self.cvr addResultReceiver:self];
 }
 - (void)onDecodedBarcodesReceived:(DSDecodedBarcodesResult *)result {
 }
+@end
 ```
 2. 
 ```swift

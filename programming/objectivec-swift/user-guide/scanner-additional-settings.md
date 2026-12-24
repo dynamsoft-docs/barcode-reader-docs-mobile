@@ -41,7 +41,7 @@ config.isAutoZoomEnabled = true
 
 **Related API**
 
-- [`autoZoomEnabled`]({{ site.dbr_ios_api }}barcode-scanner/barcode-scanner-config.html#isautozoomenabled)
+- [`isAutoZoomEnabled`]({{ site.dbr_ios_api }}barcode-scanner/barcode-scanner-config.html#isautozoomenabled)
 
 ### Beep
 

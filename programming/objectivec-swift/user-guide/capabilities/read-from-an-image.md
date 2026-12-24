@@ -53,11 +53,11 @@ When using a `capture` method, `templateName` is required. You can specify eithe
 ```objc
 @property (nonatomic, strong) DSCaptureVisionRouter *cvr;
 self.cvr = [[DSCaptureVisionRouter alloc] init];
-DSCapturedResult *capturedResult = [self.cvr captureFromFile:@"Your-file-path" templateName:DSPresetTemplateReadBarcodes];
+DSCapturedResult *capturedResult = [self.cvr captureFromFile:@"Your-file-path" templateName:DSPresetTemplateReadBarcodesReadRateFirst];
 ```
 2. 
 ```swift
-let capturedResult = try cvr.captureFromFile("Your-file-path", templateName: PresetTemplate.readBarcodes.rawValue)
+let capturedResult = cvr.captureFromFile("Your-file-path", templateName: PresetTemplate.readBarcodesReadRateFirst.rawValue)
 ```
 
 ### Use a Customized Template
@@ -82,7 +82,7 @@ for (DSBarcodeResultItem *barcodeResultItem in decodedBarcodesResult.items) {
 ```
 2. 
 ```swift
-let capturedResult = try cvr.captureFromFile("Your file path", templateName: PresetTemplate.readBarcodes.rawValue)
+let capturedResult = cvr.captureFromFile("Your file path", templateName: PresetTemplate.readBarcodes.rawValue)
 if let decodedBarcodesResult = capturedResult.decodedBarcodesResult {
    guard let barcodeResultItems = decodedBarcodesResult.items, barcodeResultItems.count>0 else
    {

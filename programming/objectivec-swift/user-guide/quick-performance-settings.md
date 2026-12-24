@@ -59,7 +59,7 @@ There are several reasons that may cause a barcode to be unrecognized.
 ```objc
 NSError *error;
 // Obtain current runtime settings. `cvr` is an instance of `CaptureVisionRouter`.
-// Here we use `EnumPresetTemplate.PT_READ_BARCODES` as an example. You can change it to your own template name or the name of other preset template.
+// Here we use `DSPresetTemplateReadBarcodes` as an example. You can change it to your own template name or the name of other preset template.
 DSSimplifiedCaptureVisionSettings *captureVisionSettings = [self.cvr getSimplifiedSettings:DSPresetTemplateReadBarcodes error:&error];
 captureVisionSettings.barcodeSettings.localizationModes = @[@(DSLocalizationModeConnectedBlocks),@(DSLocalizationModeStatistics),@(DSLocalizationModeLines)];
 // Update the settings. Remember to specify the same template name you used when getting the settings.
@@ -69,7 +69,7 @@ captureVisionSettings.barcodeSettings.localizationModes = @[@(DSLocalizationMode
 ```swift
 do{
    // Obtain current runtime settings. `cvr` is an instance of `CaptureVisionRouter`.
-   // Here we use `EnumPresetTemplate.PT_READ_BARCODES` as an example. You can change it to your own template name or the name of other preset template.
+   // Here we use `PresetTemplate.readBarcodes` as an example. You can change it to your own template name or the name of other preset template.
    let captureVisionSettings = try cvr.getSimplifiedSettings(PresetTemplate.readBarcodes.rawValue)
    captureVisionSettings.barcodeSettings?.localizationModes = [LocalizationMode.connectedBlocks.rawValue, LocalizationMode.statistics.rawValue, LocalizationMode.lines.rawValue]
    // Update the settings. Remember to specify the same template name you used when getting the settings.
@@ -114,7 +114,7 @@ Modify the `LocalizationModes` section of your template file and upload it with 
 * DM_BASED_ON_LOC_BIN
 * DM_SHARPENING_SMOOTHING
 
-To learn all about the above modes, please visit this page.
+To learn all about the above modes, see [DeblurModes]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/deblur-modes.html).
 
 #### Update DeblurModes via SimplifiedCaptureVisionSettings
 
@@ -126,7 +126,7 @@ To learn all about the above modes, please visit this page.
 ```objc
 NSError *error;
 // Obtain current runtime settings. `cvr` is an instance of `CaptureVisionRouter`.
-// Here we use `EnumPresetTemplate.PT_READ_BARCODES` as an example. You can change it to your own template name or the name of other preset template.
+// Here we use `DSPresetTemplateReadBarcodes` as an example. You can change it to your own template name or the name of other preset template.
 DSSimplifiedCaptureVisionSettings *captureVisionSettings = [self.cvr getSimplifiedSettings:DSPresetTemplateReadBarcodes error:&error];
 captureVisionSettings.barcodeSettings.deblurModes = @[@(DSDeblurModeThresholdBinarization),@(DSDeblurModeDirectBinarization),@(DSDeblurModeGrayEqualization),@(DSDeblurModeDeepAnalysis)];
 // Update the settings. Remember to specify the same template name you used when getting the settings.
@@ -136,7 +136,7 @@ captureVisionSettings.barcodeSettings.deblurModes = @[@(DSDeblurModeThresholdBin
 ```swift
 do{
    // Obtain current runtime settings. `cvr` is an instance of `CaptureVisionRouter`.
-   // Here we use `EnumPresetTemplate.PT_READ_BARCODES` as an example. You can change it to your own template name or the name of other preset template.
+   // Here we use `PresetTemplate.readBarcodes` as an example. You can change it to your own template name or the name of other preset template.
    let captureVisionSettings = try cvr.getSimplifiedSettings(PresetTemplate.readBarcodes.rawValue)
    captureVisionSettings.barcodeSettings?.deblurModes = [DeblurMode.thresholdBinarization.rawValue, DeblurMode.directBinarization.rawValue, DeblurMode.grayEqualization.rawValue, DeblurMode.deepAnalysis.rawValue]
    // Update the settings. Remember to specify the same template name you used when getting the settings.
@@ -212,7 +212,7 @@ dce.setZoomFactor(2.5)
 You can use the following attempts to speed up the barcode decoding:
 
 * Set a Region Of Interest (ROI). [Read more about how to set up ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=objc,swift).
-* Scale down the image. [Read more about how to scale down the image.]({{ site.features }}barcode-scan-region-mobile.html?lang=objc,swift).
+* Scale down the image. [Read more about `scaleDownThreshold`.]({{ site.dbr_ios_api }}simplified-barcode-reader-settings.html#scaledownthreshold)
 * Reduce the timeout. Configure the [timeout]({{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/simplified-capture-vision-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
 * Reduce the complexity of your barcode decoding template. For example reduce the `LocalizationModes` or the `DeblurModes`.
 

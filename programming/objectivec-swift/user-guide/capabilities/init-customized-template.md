@@ -43,7 +43,7 @@ do {
 
 ## Initialize with BarcodeScanner APIs
 
-Specify the template file with `setTemplateFile`.
+Specify the template file with the `templateFile` property.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -62,5 +62,5 @@ config.templateFile = "ReadQRCodes.json"
 
 **Related APIs**
 
-- [`setTemplateFile`]({{ site.dbr_ios_api }}barcode-scanner/barcode-scanner-config.html#settemplatefile)
+- [`templateFile`]({{ site.dbr_ios_api }}barcode-scanner/barcode-scanner-config.html#templatefile)
 - [`initSettingsFromFile`]({{ site.dcvb_ios_api }}capture-vision-router/settings.html#initsettingsfromfile)
