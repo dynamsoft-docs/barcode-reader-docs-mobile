@@ -16,7 +16,7 @@ breadcrumbText: QRCodeDetails
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class QRCodeDetails
@@ -107,7 +107,7 @@ int TotalPage { get; }
 The parity data which is obtained by XORing a byte with the ASCII/JIS values of all the original input data before division into symbol blocks.
 
 ```csharp
-byte ParityData { get; }
+int ParityData { get; }
 ```
 
 ### DataMaskPattern

@@ -22,6 +22,14 @@ breadcrumbText: BarcodeScannerConfig
 class BarcodeScannerConfig
 ```
 
+## Constructor
+
+Creates a configuration with a license string.
+
+```csharp
+BarcodeScannerConfig(string license);
+```
+
 ## Properties
 
 | Property | Type | Description |
@@ -30,6 +38,7 @@ class BarcodeScannerConfig
 | [`TemplateFile`](#templatefile) | *string* | Represents the template with a file path or a JSON string. |
 | [`IsTorchButtonVisible`](#istorchbuttonvisible) | *bool* | Represents the visibility status of the torch button. |
 | [`IsBeepEnabled`](#isbeepenabled) | *bool* | Represents the play status of the beep sound when a Barcode is scanned. |
+| [`IsVibrateEnabled`](#isvibrateenabled) | *bool* | Represents whether the device vibrates when a Barcode is scanned. |
 | [`IsCloseButtonVisible`](#isclosebuttonvisible) | *bool* | Represents the visibility status of the close button. |
 | [`IsCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *bool* | Represents the visibility status of the camera toggle button. |
 | [`ScanRegion`](#scanregion) | *DMRect?* | Represents the region to scan. |
@@ -71,6 +80,14 @@ Represents the play status of the beep sound when a Barcode is scanned.
 
 ```csharp
 bool IsBeepEnabled { get; set; }
+```
+
+### IsVibrateEnabled
+
+Represents whether the device vibrates when a Barcode is scanned. The default value is `false`.
+
+```csharp
+bool IsVibrateEnabled { get; set; }
 ```
 
 ### IsCloseButtonVisible

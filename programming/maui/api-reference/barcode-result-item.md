@@ -16,7 +16,7 @@ The `BarcodeResultItem` class represents a barcode result item decoded by the ba
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class BarcodeResultItem : CapturedResultItem
@@ -37,7 +37,12 @@ class BarcodeResultItem : CapturedResultItem
 | [`IsDPM`](#isdpm) | *bool* | Check whether the barcode is a DPM barcode. |
 | [`IsMirrored`](#ismirrored) | *bool* | Check whether the barcode is mirrored. |
 | [`IsInverted`](#isinverted) | *bool* | Indicates whether the barcode image has light bars on a dark background. |
-| [`ECISegments`](#ecisegments) | *ECISegment[]?* | The ECI segments of the decoded barcode. |
+| [`EciSegments`](#ecisegments) | *ECISegment[]?* | The ECI segments of the decoded barcode. |
+| [`QRCodeDetails`](#qrcodedetails) | *QRCodeDetails?* | The details of a QR Code. |
+| [`AztecDetails`](#aztecdetails) | *AztecDetails?* | The details of an Aztec code. |
+| [`PDF417Details`](#pdf417details) | *PDF417Details?* | The details of a PDF417 barcode. |
+| [`DataMatrixDetails`](#datamatrixdetails) | *DataMatrixDetails?* | The details of a Data Matrix code. |
+| [`OneDCodeDetails`](#onedcodedetails) | *OneDCodeDetails?* | The details of a 1D barcode. |
 
 The following properties are inherited from class [`CapturedResultItem`]({{ site.dcvb_maui_api }}core/captured-result-item.html).
 
@@ -139,7 +144,7 @@ bool IsInverted { get; }
 
 Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Reader Bundle 11.6.6000.
 
-### ECISegments
+### EciSegments
 
 The Extended Channel Interpretation (ECI) segments of the decoded barcode. Each ECI segment specifies the character encoding used for a portion of the decoded bytes.
 
@@ -150,3 +155,43 @@ ECISegment[]? EciSegments { get; }
 **Remarks**
 
 - Introduced in Dynamsoft Barcode Reader SDK version 11.4.1200 and Dynamsoft Capture Vision version 3.4.1200.
+
+### QRCodeDetails
+
+The details of a QR Code, as a [`QRCodeDetails`](qr-code-details.md) object.
+
+```csharp
+QRCodeDetails? QRCodeDetails { get; }
+```
+
+### AztecDetails
+
+The details of an Aztec code, as an [`AztecDetails`](aztec-details.md) object.
+
+```csharp
+AztecDetails? AztecDetails { get; }
+```
+
+### PDF417Details
+
+The details of a PDF417 barcode, as a [`PDF417Details`](pdf417-details.md) object.
+
+```csharp
+PDF417Details? PDF417Details { get; }
+```
+
+### DataMatrixDetails
+
+The details of a Data Matrix code, as a [`DataMatrixDetails`](datamatrix-details.md) object.
+
+```csharp
+DataMatrixDetails? DataMatrixDetails { get; }
+```
+
+### OneDCodeDetails
+
+The details of a 1D barcode, as a [`OneDCodeDetails`](oned-details.md) object.
+
+```csharp
+OneDCodeDetails? OneDCodeDetails { get; }
+```
