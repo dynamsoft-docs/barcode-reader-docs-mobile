@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: BarcodeScanConfig Class - Dynamsoft Barcode Reader React Native Edition
-description: BarcodeScanConfig of DynamsoftBarcodeReader React Native is the class that defines the configurations for Barcode scanning.
+title: BarcodeScanConfig Interface - Dynamsoft Barcode Reader React Native Edition
+description: BarcodeScanConfig of DynamsoftBarcodeReader React Native is the interface that defines the configurations for Barcode scanning.
 keywords: Barcode, scanner, config, react native
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: BarcodeScanConfig
 ---
 
-# BarcodeScanConfig Class
+# BarcodeScanConfig Interface
 
-`BarcodeScanConfig` is the class that defines the configurations for the Barcode Scanner.
+`BarcodeScanConfig` is the interface that defines the configurations for the Barcode Scanner.
 
 ## Definition
 
@@ -36,8 +36,8 @@ interface BarcodeScanConfig
 | [`isAutoZoomEnabled`](#isautozoomenabled) | *boolean* | Enables/Disables the auto zoom feature of the camera. |
 | [`barcodeFormats`](#barcodeformats) | *[EnumBarcodeFormat](../barcode-reader/enum/barcode-format.md)* | Defines the barcode format(s) that the BarcodeScanner instance will be able to read. |
 | [`scanningMode`](#scanningmode) | *[EnumScanningMode](enum/scanning-mode.md)* | Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode. |
-| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int* | Specifies the maximum number of consecutive stable frames to process before finishing the scan process. |
-| [`expectedBarcodesCount`](#expectedbarcodescount) | *int* | Defines the expected number of barcodes to be scanned in a single frame or image. |
+| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *number* | Specifies the maximum number of consecutive stable frames to process before finishing the scan process. |
+| [`expectedBarcodesCount`](#expectedbarcodescount) | *number* | Defines the expected number of barcodes to be scanned in a single frame or image. |
 | [`templateNodeRequire`](#templatenoderequire) | *NodeRequire* | Provides a Node.js 'require' function to load the template file when running in a Node environment. |
 | [`resolution`](#resolution) | *[EnumResolution]({{ site.dce_react_native_api }}enum/resolution.html)* | Specifies the camera resolution for the barcode scanner. |
 
@@ -87,7 +87,7 @@ isVibrateEnabled?: boolean;
 
 ### isCloseButtonVisible
 
-Toggles the visibility of the close button. If set to `true`, a close button will appear on the top-right corner of the UI to allow the user to close the camera view. If the scanner is closed before a scan is finished, the `status` of the [`BarcodeScanResult`](barcode-scan-result.md) will be `EnumResultStatus.canceled`. Default is `true`.
+Toggles the visibility of the close button. If set to `true`, a close button will appear on the top-right corner of the UI to allow the user to close the camera view. If the scanner is closed before a scan is finished, the `resultStatus` of the [`BarcodeScanResult`](barcode-scan-result.md) will be `EnumResultStatus.RS_CANCELED`. Default is `true`.
 
 ```tsx
 isCloseButtonVisible?: boolean;
@@ -148,7 +148,7 @@ In order to set multiple barcode formats, please use the `|` (OR) operator as su
 
 ### scanningMode
 
-Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode (represented as a [`EnumScanningMode`](enum/scanning-mode.md)). `EnumScanningMode.SM_SINGLE` means that the scanner can recognize only one barcode at a time. `EnumScanningMode.SM_MULTIPLE` allows for continuous scanning and for the scanner to recognize multiple barcodes in a single frame. Default value is `EnumScanningMode.single`.
+Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode (represented as a [`EnumScanningMode`](enum/scanning-mode.md)). `EnumScanningMode.SM_SINGLE` means that the scanner can recognize only one barcode at a time. `EnumScanningMode.SM_MULTIPLE` allows for continuous scanning and for the scanner to recognize multiple barcodes in a single frame. Default value is `EnumScanningMode.SM_SINGLE`.
 
 ```tsx
 scanningMode?: EnumScanningMode;

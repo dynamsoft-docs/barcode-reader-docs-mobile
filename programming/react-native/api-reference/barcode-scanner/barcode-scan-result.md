@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: BarcodeScanResult Class - Dynamsoft Barcode Reader React Native Edition
-description: BarcodeScanResult of Dynamsoft Barcode Reader React Native is a result class that contains all the decoded barcodes.
+title: BarcodeScanResult Interface - Dynamsoft Barcode Reader React Native Edition
+description: BarcodeScanResult of Dynamsoft Barcode Reader React Native is a result interface that contains all the decoded barcodes.
 keywords: barcode, scanner, scan result
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -10,7 +10,7 @@ breadcrumbText: BarcodeScanResult
 
 # BarcodeScanResult
 
-`BarcodeScanResult` is a result class that contains all the decoded barcodes and their associated info.
+`BarcodeScanResult` is a result interface that contains all the decoded barcodes and their associated info.
 
 ## Definition   
 
@@ -18,16 +18,16 @@ breadcrumbText: BarcodeScanResult
 
 
 ```tsx
-class BarcodeScanResult
+interface BarcodeScanResult
 ```
 
 ## Properties
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`barcodes`](#barcodes) | *List\<BarcodeResultItem\>* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
+| [`barcodes`](#barcodes) | *BarcodeResultItem[]* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
 | [`resultStatus`](#resultstatus) | [*EnumResultStatus*](enum/result-status.md) | Represents the result status, which can be finished, canceled or exception. |
-| [`errorCode`](#errorcode) | *int* | Represents the error code should something go wrong during the barcode scanning process. |
+| [`errorCode`](#errorcode) | *number* | Represents the error code should something go wrong during the barcode scanning process. |
 | [`errorString`](#errorstring) | *string* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
 
 ### barcodes
