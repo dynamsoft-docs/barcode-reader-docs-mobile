@@ -118,8 +118,8 @@ public @interface EnumBarcodeFormat {
    /**Kix.*/
    public static final long BF_KIX = 1L << 57;
    /**Telepen*/
-   public static final long BF_TELEPEN = 1L << 41;
+   public static final long BF_TELEPEN = 1L << 37;
    /**Telepen Numeric. A variation of the Telepen format optimized for encoding numeric data only.*/
-   public static final long BF_TELEPEN_NUMERIC = 1L << 42;
+   public static final long BF_TELEPEN_NUMERIC = 1L << 38;
 }
 ```
