@@ -69,4 +69,4 @@ config.IsBeepEnabled = true;
 
 **Related API**
 
-- [`IsBeepEnabled`]({{ site.maui_api }}barcode-scanner/barcode-scanner-config.html#setbeepenabled)
+- [`IsBeepEnabled`]({{ site.dbr_maui_api }}barcode-scanner/barcode-scanner-config.html#isbeepenabled)

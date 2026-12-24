@@ -10,7 +10,7 @@ breadcrumbText: BarcodeScannerConfig
 
 # BarcodeScannerConfig Class
 
-`BarcodeScannerConfig` is the class that defines the configurations for the Barcode Scanner. Please see the [code snippet](#code-snippet) section for the full usage of this class.
+`BarcodeScannerConfig` is the class that defines the configurations for the Barcode Scanner. Please see the [code snippet](#how-to-use-barcodescannerconfig) section for the full usage of this class.
 
 ## Definition
 
@@ -61,7 +61,7 @@ String? templateFile;
 
 **Remarks**
 
-If you are choosing to use a JSON string directly, please note that it will need to be in the proper format. Once you have the JSON template completed, you must remove all the white spaces and then stringify the content of the JSON template in order to get the JSON string. Please see this [section](../../foundational-user-guide.md#using-a-json-template) of the foundational user guide to see how the JSON string needs to look like in order to not throw any errors.
+If you are choosing to use a JSON string directly, please note that it will need to be in the proper format. Once you have the JSON template completed, you must remove all the white spaces and then stringify the content of the JSON template in order to get the JSON string. Please see this [section](../../foundational-user-guide.md#option-2-using-a-json-template) of the foundational user guide to see how the JSON string needs to look like in order to not throw any errors.
 
 ### isTorchButtonVisible
 

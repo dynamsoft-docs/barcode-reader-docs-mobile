@@ -13,7 +13,7 @@ One of the advantages of using the foundational edition of the Barcode Reader is
 
 ## Specifying a Scan Region
 
-Use the [`setScanRegion`]({{ site.dce_flutter_api }}camera-enhancer.html#setscanregion) method to limit the scan area:
+Use the [`setScanRegion`]({{ site.dce_react_native_api }}camera-enhancer.html#setscanregion) method to limit the scan area:
 
 ```js
 let scanRegion = {
@@ -26,7 +26,7 @@ let scanRegion = {
 camera.setScanRegion(scanRegion);
 ```
 
-The scan region is displayed with a mask by default. To hide it, set [`scanRegionMaskVisible`]({{ site.dce_flutter_api }}camera-view.html#scanregionmaskvisible) to `false`.
+The scan region is displayed with a mask by default. To hide it, set [`scanRegionMaskVisible`]({{ site.dce_react_native_api }}camera-view.html#scanregionmaskvisible) to `false`.
 
 ## Customizing the Camera View
 

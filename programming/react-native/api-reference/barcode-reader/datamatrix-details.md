@@ -29,7 +29,7 @@ interface DataMatrixDetails
 | -------- | ---- | ----------- |
 | [`rows`](#rows) | *number* | Represents the number of rows that make up the DataMatrix Code. |
 | [`columns`](#columns) | *number* | Represents the number of columns that make up the DataMatrix Code. |
-| [`dataRegionRows`](#layernumber) | *number* | Represents the number of rows in the data region of the DataMatrix code. |
+| [`dataRegionRows`](#dataregionrows) | *number* | Represents the number of rows in the data region of the DataMatrix code. |
 | [`dataRegionColumns`](#dataregioncolumns) | *number* | Represents the number of columns in the data region of the DataMatrix code. |
 | [`dataRegionNumber`](#dataregionnumber) | *number* | Represents the number of data regions in the DataMatrix code. |
 
