@@ -51,7 +51,7 @@ license?: string;
 
 ### templateFile
 
-Specifies the template configuration with a file path or a JSON string that defines the various Barcode Reader parameters. Please see this [page]({{ site.programming }}features/use-runtimesettings-or-templates.html?lang=objc,swift#json-template) for more info on how to create your own template.
+Specifies the template configuration with a file path or a JSON string that defines the various Barcode Reader parameters. Please see this [page]({{ site.programming }}features/use-runtimesettings-or-templates.html?lang=objc,swift#json-template) for more info on how to create your own template. If a template file is set, the scanner ignores `barcodeFormats`.
 
 ```tsx
 templateFile?: string;
@@ -59,7 +59,7 @@ templateFile?: string;
 
 **Remarks**
 
-If you are choosing to use a JSON string directly, please note that it will need to be in the proper format. Once you have the JSON template completed, you must remove all the white spaces and then stringify the content of the JSON template in order to get the JSON string. Please see this [section](../../foundational-user-guide.md#using-a-json-template) of the foundational user guide to see how the JSON string needs to look like in order to not throw any errors.
+If you are choosing to use a JSON string directly, please note that it will need to be in the proper format. Once you have the JSON template completed, you must remove all the white spaces and then stringify the content of the JSON template in order to get the JSON string.
 
 ### isTorchButtonVisible
 

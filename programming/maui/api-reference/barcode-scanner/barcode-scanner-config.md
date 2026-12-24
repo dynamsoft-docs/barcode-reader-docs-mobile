@@ -60,7 +60,7 @@ string License { get; set; }
 
 ### TemplateFile
 
-Represents the template with a file path or a JSON string.
+Represents the template with a file path or a JSON string. If a template file is set, the scanner ignores `BarcodeFormats`.
 
 ```csharp
 string? TemplateFile { get; set; }

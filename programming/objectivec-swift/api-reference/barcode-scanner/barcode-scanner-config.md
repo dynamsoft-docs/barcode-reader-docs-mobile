@@ -110,7 +110,7 @@ var license: String { get set }
 
 ### templateFile
 
-Sets or returns the template with a file path or a JSON string.
+Sets or returns the template with a file path or a JSON string. If a template file is set, the scanner ignores `barcodeFormats`.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

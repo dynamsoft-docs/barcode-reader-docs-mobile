@@ -86,7 +86,7 @@ void setScanningMode(@EnumScanningMode int scanningMode);
 
 ### setTemplateFile
 
-Sets the template with a file path or a JSON string.
+Sets the template with a file path or a JSON string. If a template file is set, the scanner ignores `setBarcodeFormats`.
 
 ```java
 void setTemplateFile(String templateFile);

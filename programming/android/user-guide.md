@@ -329,7 +329,7 @@ public class MainActivity extends AppCompatActivity {
           // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
           config.setBarcodeFormats(EnumBarcodeFormat.BF_ONED | EnumBarcodeFormat.BF_QR_CODE);
           // If you have a customized template file, please put it under "src\main\assets\Templates\" and call the following code.
-          config.setTemplateFile("ReadSingleBarcode.json");
+          // config.setTemplateFile("ReadSingleBarcode.json");
           // The following settings will display a scan region on the view. Only the barcode in the scan region can be decoded.
           config.setScanRegion(new DSRect(0.15f, 0.25f, 0.85f, 0.65f, true));
           // The following code enables the beep sound when a barcode is scanned.
@@ -356,7 +356,7 @@ class MainActivity : AppCompatActivity() {
              // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
              barcodeFormats = EnumBarcodeFormat.BF_ONED or EnumBarcodeFormat.BF_QR_CODE
              // If you have a customized template file, please put it under "src\main\assets\Templates\" and call the following code.
-             templateFile = "ReadSingleBarcode.json"
+             // templateFile = "ReadSingleBarcode.json"
              // The following settings will display a scan region on the view. Only the barcode in the scan region can be decoded.
              scanRegion = DSRect(0.15f, 0.3f, 0.85f, 0.7f, true)
              // Add the following line to disable the beep sound.
