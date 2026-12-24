@@ -46,12 +46,5 @@ public partial class CameraPage : ContentPage, ILicenseVerificationListener
             Console.WriteLine("License initialization failed: " + message);
         }
     }
-    public void OnFailure(int errorCode, string errorMessage)
-    {
-        MainThread.BeginInvokeOnMainThread(() =>
-        {
-            DisplayAlert("Error", errorMessage, "OK");
-        });
-    }
 }
 ```

@@ -37,7 +37,7 @@ public partial class App : Application, ILicenseVerificationListener
     {
         ...
         // Initialize the license of barcode reader module. Please note that the following license is a public trial.
-        barcodeReader.InitLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", this);
+        dbr.InitLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", this);
     }
 
     // Implement LicenseVerificationCallback to get message from the license server.
@@ -80,7 +80,7 @@ The APIs for decoding video frames have been adjusted as follows:
 | `BarcodeReader.SetCameraEnhancer` | `CaptureVisionRouter.SetInput` |
 | `BarcodeReader.StartScanning` | `CaptureVisionRouter.StartCapturing` |
 | `BarcodeReader.StopScanning` | `CaptureVisionRouter.StopCapturing` |
-| `BarcodeReader.AddResultReceiver` | `CaptureVisionRouter.addResultReceiver` |
+| `BarcodeReader.AddResultReceiver` | `CaptureVisionRouter.AddResultReceiver` |
 | `BarcodeReader.Set/GetMinImageReadingInterval` | `SimplifiedCaptureVisionSettings.MinImageCaptureInterval` |
 | `BarcodeReader.EnableResultVerification` | `MultiFrameResultCrossFilter.EnableResultCrossVerification` |
 | `BarcodeReader.EnableDuplicateFilter` | `MultiFrameResultCrossFilter.EnableResultDeduplication` |
@@ -96,7 +96,7 @@ The template-based APIs have been updated as follows:
 | Old APIs | New APIs |
 | :----------- | :------- |
 | `BarcodeReader.UpdateRuntimeSettings` | `CaptureVisionRouter.InitSettings` |
-| `BarcodeReader.ResetRuntimeSettings` | `CaptureVisionRouter.ResetRuntimeSettings` |
+| `BarcodeReader.ResetRuntimeSettings` | `CaptureVisionRouter.ResetSettings` |
 | `BarcodeReader.OutputRuntimeSettingsToString` | `CaptureVisionRouter.OutputSettings` |
 
 ## Migrate Your DBRPublicRuntimeSettings
