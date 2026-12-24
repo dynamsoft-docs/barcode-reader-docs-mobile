@@ -76,9 +76,9 @@ class ScannerPage extends StatefulWidget {
 
 class _ScannerPageState extends State<ScannerPage> with RouteAware {
   // Create the CaptureVisionRouter instance. The CaptureVisionRouter is the class for managing the barcode scanning process.
-  final CaptureVisionRouter _cvr = CaptureVisionRouter.instance;
+  final CaptureVisionRouter _cvr = CaptureVisionRouter();
   // Create the camera instance 
-  final CameraEnhancer _camera = CameraEnhancer.instance;
+  final CameraEnhancer _camera = CameraEnhancer();
   final String _templateName = "ReadDriversLicense";
   // Define the result receiver for receiving the captured results.
   late final CapturedResultReceiver _receiver = CapturedResultReceiver()
@@ -140,6 +140,8 @@ class _ScannerPageState extends State<ScannerPage> with RouteAware {
     _cvr.stopCapturing();
     _camera.close();
     _cvr.removeResultReceiver(_receiver);
+    _cvr.dispose();
+    _camera.dispose();
   }
 
   @override

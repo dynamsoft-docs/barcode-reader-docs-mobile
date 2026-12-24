@@ -18,7 +18,7 @@ You can limit the scan region of the SDK so that **it doesn't exhaust resources 
 ```dart
 import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart';
 
-final CameraEnhancer _camera = CameraEnhancer.instance;
+final CameraEnhancer _camera = CameraEnhancer();
 
 void initSdk() async {
   //......

@@ -77,9 +77,9 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   // Create the CaptureVisionRouter instance. The CaptureVisionRouter is the class for managing the barcode scanning process.
-  final CaptureVisionRouter _cvr = CaptureVisionRouter.instance;
+  final CaptureVisionRouter _cvr = CaptureVisionRouter();
   // Create the camera instance
-  final CameraEnhancer _camera = CameraEnhancer.instance;
+  final CameraEnhancer _camera = CameraEnhancer();
   final String _templateName = EnumPresetTemplate.readBarcodes;
   // Define the result receiver for receiving the captured results.
   late final CapturedResultReceiver _receiver = CapturedResultReceiver()
@@ -143,6 +143,8 @@ class _MyHomePageState extends State<MyHomePage> {
     _cvr.stopCapturing();
     _camera.close();
     _cvr.removeResultReceiver(_receiver);
+    _cvr.dispose();
+    _camera.dispose();
   }
 
   @override
@@ -191,7 +193,7 @@ void initSdk() async {
   // set the barcode formats to just oned and qrCode so that the library only picks up those two types
   settings.barcodeSettings!.barcodeFormatIds = EnumBarcodeFormat.oned |EnumBarcodeFormat.qrCode;
   
-  _cvr.updateSettings(settings, _templateName);
+  await _cvr.updateSettings(_templateName, settings);
   _cvr.startCapturing(_templateName);
   //...
 }
