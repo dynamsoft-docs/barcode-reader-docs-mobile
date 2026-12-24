@@ -77,7 +77,7 @@ void setLicense(String license);
 Sets the scanning mode.
 
 ```java
-void setScanningMode(EnumScanningMode scanningMode);
+void setScanningMode(@EnumScanningMode int scanningMode);
 ```
 
 **Parameter(s)**
@@ -273,7 +273,7 @@ The license key to be used for initialization.
 Returns the scanning mode.
 
 ```java
-EnumScanningMode getScanningMode();
+@EnumScanningMode int getScanningMode();
 ```
 
 **Return Value**

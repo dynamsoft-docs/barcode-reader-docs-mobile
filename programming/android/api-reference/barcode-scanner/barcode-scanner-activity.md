@@ -22,6 +22,12 @@ breadcrumbText: BarcodeScannerActivity
 class BarcodeScannerActivity extends AppCompatActivity
 ```
 
+## Constants
+
+| Constant | Type | Description |
+| -------- | ---- | ----------- |
+| `EXTRA_SCANNER_CONFIG` | `String` | The key of the intent extra that holds the `BarcodeScannerConfig`. Its value is `"scanner_config"`. |
+
 ## ResultContract
 
 A contract specifying that the activity `BarcodeScannerActivity` can be called with an input of type `BarcodeScannerConfig` and produce an output of type `BarcodeScanResult`.
