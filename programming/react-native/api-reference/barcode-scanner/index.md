@@ -25,12 +25,16 @@ The BarcodeScanner class is built on top of the Capture Vision Foundational API 
 
 ### BarcodeScanConfig
 
-[`BarcodeScanConfig`](barcode-scanner-config.md) is the class that defines the configurations for the Barcode Scanner. These configurations can be performance related or UI related. Even though the full set of parameters of the Barcode Reader is not exposed in this class, they can still be set via a JSON template - allowing the developer to fully customize the Barcode Reader's performance while still making use of the benefits of the Ready-To-Use API.
+[`BarcodeScanConfig`](barcode-scanner-config.md) is the interface that defines the configurations for the Barcode Scanner. These configurations can be performance related or UI related. Even though the full set of parameters of the Barcode Reader is not exposed in this interface, they can still be set via a JSON template - allowing the developer to fully customize the Barcode Reader's performance while still making use of the benefits of the Ready-To-Use API.
 
 > [!TIP]
-> To learn how to configure the BarcodeScanner instance using the BarcodeScanConfig class, please visit this [section of the Ready-To-Use Guide](../../user-guide.md#optional-configure-your-barcode-scanner).
+> To learn how to configure the BarcodeScanner instance using the BarcodeScanConfig interface, please visit this [section of the Ready-To-Use Guide](../../user-guide.md#optional-configure-your-barcode-scanner).
 
 ### BarcodeScanResult
 
-[`BarcodeScanResult`](barcode-scan-result.md) is a result class that contains all the decoded barcodes and their associated info. This class is dependent on the [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md) class which is part of the Capture Vision Foundational API.
+[`BarcodeScanResult`](barcode-scan-result.md) is a result interface that contains all the decoded barcodes and their associated info. This interface is dependent on the [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md) interface which is part of the Capture Vision Foundational API.
 
+### Enumerations
+
+- [`EnumScanningMode`](enum/scanning-mode.md): The scanning mode of the `BarcodeScanner`.
+- [`EnumResultStatus`](enum/result-status.md): The status of a `BarcodeScanResult`.

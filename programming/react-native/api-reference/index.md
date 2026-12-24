@@ -14,6 +14,10 @@ This page provides an overview of the various modules and highlights the most es
 
 ## API Overview
 
+### BarcodeScanner
+
+The [BarcodeScanner (Ready-To-Use) API](barcode-scanner/index.md) offers a ready-made scanning UI that is built on the Capture Vision foundational API.
+
 ### Capture Vision Router
 
 The Dynamsoft Capture Vision Router class is the cornerstone of the Dynamsoft Capture Vision (DCV) architecture. It focuses on coordinating batch image processing and provides APIs for setting up image sources and result receivers, configuring workflows with parameters, and controlling processes. Dynamsoft Capture Vision helps connect the functional products of Dynamsoft under the same umbrella - allowing for easier integration and interchangeable APIs to control them all.
