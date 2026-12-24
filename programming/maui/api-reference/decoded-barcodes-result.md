@@ -16,7 +16,7 @@ The `DecodedBarcodesResult` class represents the result of a barcode reading pro
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class DecodedBarcodesResult : CapturedResultBase

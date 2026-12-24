@@ -16,7 +16,7 @@ The `BarcodeReaderModule` class defines general methods of the barcode reader mo
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class BarcodeReaderModule

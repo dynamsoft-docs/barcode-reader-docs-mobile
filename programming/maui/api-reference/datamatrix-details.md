@@ -16,7 +16,7 @@ breadcrumbText: DataMatrixDetails
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class DataMatrixDetails
