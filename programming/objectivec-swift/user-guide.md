@@ -285,7 +285,7 @@ class ViewController: UIViewController {
 
 ### Step 5: Add Navigation Controller
 
-In **Main.storyboard**, add a **Navigation Controller** from the Object Library.
+In **Main.storyboard**, select the view controller, and choose **Editor > Embed In > Navigation Controller**. Make sure that the navigation controller is the initial view controller and that `ViewController` is its root view controller.
 
 ### Step 6: Configure the Barcode Scanner (optional)
 
@@ -308,6 +308,7 @@ region.left = 0.15;
 region.top = 0.3;
 region.right = 0.85;
 region.bottom = 0.7;
+region.measuredInPercentage = YES;
 config.scanRegion = region;
 // Add the following line to enable the beep sound when a barcode is scanned.
 config.isBeepEnabled = true;
@@ -333,6 +334,7 @@ region.left = 0.15
 region.top = 0.3
 region.right = 0.85
 region.bottom = 0.7
+region.measuredInPercentage = true
 config.scanRegion = region
 // Add the following line to enable the beep sound when a barcode is scanned.
 config.isBeepEnabled = true
@@ -357,12 +359,14 @@ To optimize memory usage with deep learning models (available since v11.2.1000),
 >1. 
 ```objc
 vc.onScannedResult = ^(DSBarcodeScanResult *result) {
+   // Handle the result as in Step 4, and then release the models.
    [DSCaptureVisionRouter clearDLModelBuffers];
 };
 ```
 2. 
 ```swift
 vc.onScannedResult = { [weak self] result in
+   // Handle the result as in Step 4, and then release the models.
    CaptureVisionRouter.clearDLModelBuffers()
 }
 ```

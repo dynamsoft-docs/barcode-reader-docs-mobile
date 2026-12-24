@@ -23,6 +23,7 @@ region.left = 0.15;
 region.top = 0.25;
 region.right = 0.85;
 region.bottom = 0.65;
+region.measuredInPercentage = YES;
 [self.dce setScanRegion:region error:nil];
 ```
 2. 
@@ -32,6 +33,7 @@ region.left = 0.15
 region.top = 0.25
 region.right = 0.85
 region.bottom = 0.65
+region.measuredInPercentage = true
 try? dce.setScanRegion(region)
 ```
 
@@ -69,8 +71,8 @@ captureVisionSettings.roiMeasuredInPercentage = YES;
 let captureVisionSettings = try cvr.getSimplifiedSettings(PresetTemplate.readBarcodes.rawValue)
 let point0 = CGPoint(x: 15, y: 30) as NSValue
 let point1 = CGPoint(x: 85, y: 30) as NSValue
-let point2 = CGPoint(x: 85, y: 55) as NSValue
-let point3 = CGPoint(x: 15, y: 55) as NSValue
+let point2 = CGPoint(x: 85, y: 70) as NSValue
+let point3 = CGPoint(x: 15, y: 70) as NSValue
 let roiQuad = Quadrilateral.init(pointArray: [point0,point1,point2,point3])
 captureVisionSettings.roi = roiQuad
 captureVisionSettings.roiMeasuredInPercentage = true
@@ -130,9 +132,9 @@ You can define multiple ROIs in `TargetROIDefOptions`. For each ROI, you can ass
             "Offset": {
                "MeasuredByPercentage" : 1,
                "FirstPoint" : [ 15, 20 ],
-               "SecondPoint" : [ 85, 40 ],
+               "SecondPoint" : [ 85, 20 ],
                "ThirdPoint" : [ 85, 40 ],
-               "FourthPoint" : [ 15, 20 ]
+               "FourthPoint" : [ 15, 40 ]
             }
          }
       },{
@@ -143,9 +145,9 @@ You can define multiple ROIs in `TargetROIDefOptions`. For each ROI, you can ass
             "Offset": {
                "MeasuredByPercentage" : 1,
                "FirstPoint" : [ 15, 60 ],
-               "SecondPoint" : [ 85, 80 ],
+               "SecondPoint" : [ 85, 60 ],
                "ThirdPoint" : [ 85, 80 ],
-               "FourthPoint" : [ 15, 60 ]
+               "FourthPoint" : [ 15, 80 ]
             }
          }
       }
