@@ -124,6 +124,7 @@
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/multiple-file-processing.html"  class="otherLinkColour">Multiple-File Processing</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/settings.html"  class="otherLinkColour">Settings</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/intermediate-result.html"  class="otherLinkColour">Intermediate Result</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/buffered-items.html"  class="otherLinkColour">Buffered Items</a></li>
                             </ul>
                         </li>
                         <li lang="objectivec-swift"><a class="otherLinkColour">Classes</a>
@@ -131,6 +132,7 @@
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/capture-vision-router-module.html" class="otherLinkColour">DSCaptureVisionRouterModule</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/captured-result-filter.html" class="otherLinkColour">DSCapturedResultFilter</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html" class="otherLinkColour">DSCapturedResultReceiver</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/buffered-items-manager.html" class="otherLinkColour">DSBufferedItemsManager</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/intermediate-result-manager.html" class="otherLinkColour">DSIntermediateResultManager</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/intermediate-result-receiver.html" class="otherLinkColour">DSIntermediateResultReceiver</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/simplified-capture-vision-settings.html"  class="otherLinkColour">DSSimplifiedCaptureVisionSettings</a></li>
@@ -174,11 +176,11 @@
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}eci-segment.html" class="otherLinkColour">DSECISegment</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}auxiliary-iExtendedResult.html" class="otherLinkColour">DSExtendedBarcodeResult</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}localized-barcodes-unit.html" class="otherLinkColour">DSLocalizedBarcodesUnit</a></li>
-                                <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}localized-barcode-element.html" class="otherLinkColour">DSLocalizedBarcodesElement</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}localized-barcode-element.html" class="otherLinkColour">DSLocalizedBarcodeElement</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}auxiliary-iOneDCodeDetails.html" class="otherLinkColour">DSOneDCodeDetails</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}auxiliary-iPDF417Details.html" class="otherLinkColour">DSPDF417Details</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}auxiliary-iQRCodeDetails.html" class="otherLinkColour">DSQRCodeDetails</a></li>
-                                <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}scaled-up-barcode-image-unit.html" class="otherLinkColour">DSScaledUpBarcodeImageUnit</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}scaled-up-barcode-image-unit.html" class="otherLinkColour">DSScaledBarcodeImageUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dbr_ios_api }}simplified-barcode-reader-settings.html"  class="otherLinkColour">DSSimplifiedBarcodeReaderSettings</a></li>
                             </ul>
                         </li>
@@ -310,8 +312,10 @@
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/predetected-regions-unit.html" class="otherLinkColour">DSPredetectedRegionsUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/basic-structures/quadrilateral.html" class="otherLinkColour">DSQuadrilateral</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/region-object-element.html" class="otherLinkColour">DSRegionObjectElement</a></li>
-                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/scaled-down-colour-image-unit.html" class="otherLinkColour">DSScaledDownColourImageUnit</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/scaled-down-colour-image-unit.html" class="otherLinkColour">DSScaledColourImageUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/text-removed-binary-image-unit.html" class="otherLinkColour">DSTextRemovedBinaryImageUnit</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/text-zone.html" class="otherLinkColour">DSTextZone</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/short-lines-unit.html" class="otherLinkColour">DSShortLinesUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/texture-detection-result-unit.html" class="otherLinkColour">DSTextureDetectionResultUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/texture-removed-binary-image-unit.html" class="otherLinkColour">DSTextureRemovedBinaryImageUnit</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/intermediate-results/texture-removed-grayscale-image-unit.html" class="otherLinkColour">DSTextureRemovedGrayscaleImageUnit</a></li>
@@ -343,6 +347,8 @@
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/image-tag-type.html"  class="otherLinkColour">DSImageTagType</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/intermediate-result-unit-type.html"  class="otherLinkColour">DSIntermediateResultUnitType</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/log-mode.html"  class="otherLinkColour">DSLogMode</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/pdf-reading-mode.html"  class="otherLinkColour">DSPDFReadingMode</a></li>
+                                <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/raster-data-source.html"  class="otherLinkColour">DSRasterDataSource</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/region-object-element-type.html"  class="otherLinkColour">DSRegionObjectElementType</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/section-type.html"  class="otherLinkColour">DSSectionType</a></li>
                                 <li lang="objectivec-swift"><a href="{{ site.dcvb_ios_api }}core/enum/transform-matrix-type.html"  class="otherLinkColour">DSTransformMatrixType</a></li>
