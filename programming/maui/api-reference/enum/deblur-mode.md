@@ -16,12 +16,12 @@ Enumeration `EnumDeblurMode` specifies the image processing algorithms applied t
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 namespace Dynamsoft.BarcodeReader.Maui
 {
-    public enum EnumDeblurMode : long
+    public enum EnumDeblurMode
     {
         /** Skips the process, no deblurring is applied. */
         DM_SKIP = 0,
@@ -46,7 +46,9 @@ namespace Dynamsoft.BarcodeReader.Maui
         /** Use the deep learning algorithm to recognize the barcodes. */
         DM_NEURAL_NETWORK = 0x200,
         /**Placeholder value with no functional meaning. */
-        DM_END=0xFFFFFFFF
+        DM_END = -1,
+        /** Reserved setting for deblur mode. */
+        DM_REV = int.MaxValue
     }
 }
 ```

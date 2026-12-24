@@ -16,12 +16,12 @@ Enumeration `EnumLocalizationMode` specifies the strategies used to identify the
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 namespace Dynamsoft.BarcodeReader.Maui
 {
-    public enum EnumLocalizationMode : long
+    public enum EnumLocalizationMode
     {
         /** Omits the localization process entirely. */
         LM_SKIP = 0,
@@ -46,7 +46,9 @@ namespace Dynamsoft.BarcodeReader.Maui
         /** Use the deep learning algorithm to localize the barcodes. */
         LM_NEURAL_NETWORK = 0x200,
         /**Placeholder value with no functional meaning. */
-        LM_END=0xFFFFFFFF
+        LM_END = -1,
+        /** Reserved setting for localization mode. */
+        LM_REV = int.MaxValue
     }
 }
 ```

@@ -16,17 +16,17 @@ Enumeration `EnumBarcodeFormat` defines the supported barcode formats.
 
 *Namespace:* Dynamsoft.BarcodeReader.Maui
 
-*Assembly:* Dynamsoft.BarcodeReader.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 namespace Dynamsoft.BarcodeReader.Maui
 {
-    public enum EnumBarcodeFormat : long
+    public enum EnumBarcodeFormat : ulong
     {
         /** No barcode format specified.*/
         BF_NULL = 0x00,
         /** Represents all supported barcode formats. Useful for scanning operations where any type of barcode is acceptable. */
-        BF_ALL = 0xFFFFFFFFFFFFFFFF,
+        BF_ALL = 0xFFFFFFFEFFFFFFFF,
         /** Default barcode formats that are commonly used. This is a subset of `BF_ALL` tailored for general use. */
         BF_DEFAULT = 0xFE3BFFFF,
         /** One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED and BF_MSI_CODE. */
