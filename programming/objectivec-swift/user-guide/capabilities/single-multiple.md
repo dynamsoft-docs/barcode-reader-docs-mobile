@@ -59,7 +59,7 @@ Use max overlapping feature of multi-frame cross filter to improve the stability
 ```objc
 DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
 // Default value of MaxOverlappingFrames is 5. Increase the number if you want to further improve the stability.
-[filter setMaxOverlappingFrames:DSCapturedResultItemTypeBarcode frames:10];
+[filter setMaxOverlappingFrames:DSCapturedResultItemTypeBarcode maxOverlappingFrames:10];
 [filter enableLatestOverlapping:DSCapturedResultItemTypeBarcode isEnabled:YES];
 [self.cvr addResultFilter:filter];
 ```
@@ -67,7 +67,7 @@ DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] i
 ```swift
 let filter = MultiFrameResultCrossFilter()
 // Default value of MaxOverlappingFrames is 5. Increase the number if you want to further improve the stability.
-filter.setMaxOverlappingFrames(.barcode, frames: 10)
+filter.setMaxOverlappingFrames(.barcode, maxOverlappingFrames: 10)
 filter.enableLatestOverlapping(.barcode, isEnabled: true)
 cvr.addResultFilter(filter)
 ```

@@ -60,6 +60,8 @@ DSCrossVerificationCriteria *criteria = [[DSCrossVerificationCriteria alloc] ini
 criteria.frameWindow = 5;
 criteria.minConsistentFrames = 3;
 [filter setResultCrossVerificationCriteria:criteria resultItemTypes:DSCapturedResultItemTypeBarcode];
+[filter enableResultCrossVerification:DSCapturedResultItemTypeBarcode isEnabled:YES];
+[self.cvr addResultFilter:filter];
 ```
 2. 
 ```swift
@@ -68,6 +70,8 @@ let criteria = CrossVerificationCriteria()
 criteria.frameWindow = 5
 criteria.minConsistentFrames = 3
 filter.setResultCrossVerificationCriteria(criteria, resultItemTypes: .barcode)
+filter.enableResultCrossVerification(.barcode, isEnabled: true)
+cvr.addResultFilter(filter)
 ```
 
 ## Overlapping
@@ -100,12 +104,16 @@ cvr.addResultFilter(filter)
 >1. 
 ```objc
 DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
+[filter enableLatestOverlapping:DSCapturedResultItemTypeBarcode isEnabled:YES];
 [filter setMaxOverlappingFrames:DSCapturedResultItemTypeBarcode maxOverlappingFrames:10];
+[self.cvr addResultFilter:filter];
 ```
 2. 
 ```swift
 let filter = MultiFrameResultCrossFilter()
+filter.enableLatestOverlapping(.barcode, isEnabled: true)
 filter.setMaxOverlappingFrames(.barcode, maxOverlappingFrames: 10)
+cvr.addResultFilter(filter)
 ```
 
 ## Deduplication
@@ -140,10 +148,12 @@ cvr.addResultFilter(filter)
 DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
 [filter setDuplicateForgetTime:DSCapturedResultItemTypeBarcode duplicateForgetTime:5000];
 [filter enableResultDeduplication:DSCapturedResultItemTypeBarcode isEnabled:true];
+[self.cvr addResultFilter:filter];
 ```
 2. 
 ```swift
 let filter = MultiFrameResultCrossFilter()
 filter.setDuplicateForgetTime(.barcode, duplicateForgetTime: 5000)
 filter.enableResultDeduplication(.barcode, isEnabled: true)
+cvr.addResultFilter(filter)
 ```
