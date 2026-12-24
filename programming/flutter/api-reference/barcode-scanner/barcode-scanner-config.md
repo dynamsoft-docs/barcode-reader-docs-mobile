@@ -117,7 +117,7 @@ DSRect? scanRegion;
 
 - `top` represents the distance between the x-axis and the top-most point of the Rect.
 - `bottom` represents the distance between the x-axis and the bottom-most point of the Rect.
-- `left` represents the distance between the y-axis the left-most point of the Rect.
+- `left` represents the distance between the y-axis and the left-most point of the Rect.
 - `right` represents the distance between the y-axis and the right-most point of the Rect.
 
 ```dart
@@ -183,7 +183,7 @@ int expectedBarcodesCount;
 
 - 0: detects at least one barcode.
 - N ( N > 0 ): detects N barcodes.
-- Dynamsoft Barcode Reader works as a loop trying different parameters to detect as many barcodes as possible till it reaches the nuumber specified by `expectedBarcodesCount`. If `expectedBarcodesCount` is 0, the loop stops after a cycle finishes and detects at least one barcode. If `expectedBarcodesCount` is N, the loop stops once N barcodes are detected.
+- Dynamsoft Barcode Reader works as a loop trying different parameters to detect as many barcodes as possible till it reaches the number specified by `expectedBarcodesCount`. If `expectedBarcodesCount` is 0, the loop stops after a cycle finishes and detects at least one barcode. If `expectedBarcodesCount` is N, the loop stops once N barcodes are detected.
 
 ### resolution
 

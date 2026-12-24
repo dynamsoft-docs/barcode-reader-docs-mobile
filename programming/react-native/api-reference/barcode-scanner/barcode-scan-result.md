@@ -14,7 +14,7 @@ breadcrumbText: BarcodeScanResult
 
 ## Definition   
 
-*Assembly:* dynamsoft-barcode-reader-bundle-flutter
+*Assembly:* dynamsoft-barcode-reader-bundle-react-native
 
 
 ```tsx

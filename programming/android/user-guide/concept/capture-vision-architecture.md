@@ -13,7 +13,7 @@ This page provides a high-level overview of the underlying architecture and data
 
 ## Capture Vision Architecture
 
-How CVR coordinate Works
+How CVR Coordinates the Work
 
 <div align="center">
     <p><img src="../../../assets/architecture-cvr.png" width="100%" alt="capture-vision-router"></p>

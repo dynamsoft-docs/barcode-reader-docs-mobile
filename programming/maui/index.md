@@ -21,7 +21,7 @@ Furthermore, DBR provides a powerful parameter system in order to cope with vari
 
 ### System Requirements
 
-#### .Net
+#### .NET
 
 - .NET 10.0 and above.
 

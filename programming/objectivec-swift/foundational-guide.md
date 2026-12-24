@@ -25,7 +25,7 @@ In this section, let's create a **HelloWorld** app for reading barcodes from cam
 
 <div class="blockquote-note"></div>
 >  
->- XCode 14.2 is used here in this guide.
+>- Xcode 14.2 is used here in this guide.
 >- You can download the complete Swift source code from [DecodeWithCameraEnhancer Sample](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/FoundationalAPISamples/DecodeWithCameraEnhancer){:target="_blank"}
 >- DCE is used for camera capture in this guide below. If you use the iOS AVFoundation framework for camera capture, check [DecodeWithAVCaptureSession sample](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/FoundationalAPISamples/DecodeWithAVCaptureSession){:target="_blank"} on how to add barcode scanning to your app.
 
@@ -172,7 +172,7 @@ func setUpCamera() {
 
 ### Step 5: Configure the Barcode Decoding Task via CaptureVisionRouter
 
-1. Initialize the `CaptureVisionRouter` and bind with the `CameraEnhancer` instance.
+1. Initialize the `CaptureVisionRouter` and bind it with the `CameraEnhancer` instance.
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
@@ -355,7 +355,7 @@ Add **Privacy - Camera Usage Description** to the `info.plist` of your project t
 
 ### Step 8: Additional Steps for iOS 12 or Lower Versions
 
-If your iOS version is less than 13, please add the following additional steps:
+If your iOS version is less than 13, please follow these additional steps:
 
 1. Remove the methods `application:didDiscardSceneSessions:` and `application:configurationForConnectingSceneSession:options:` from your `AppDelegate` file.
 2. Remove the `SceneDelegate.Swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
@@ -414,7 +414,7 @@ You can download the complete source code here:
 
 ## Next Steps
 
-From this page, you have learned how to create a simple video barcode decoding app. In the next steps, the following pages will help you on adding configurations to enhance your barcode reader.
+From this page, you have learned how to create a simple video barcode decoding app. In the next steps, the following pages will help you add configurations to enhance your barcode reader.
 
 ### Explore Features
 

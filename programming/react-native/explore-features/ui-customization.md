@@ -34,7 +34,7 @@ Customizable UI elements on the CameraView include:
 
 - `cameraToggleButton`: A button for switching between front and back facing cameras.
 - `scanLaser`: A vertical laser that moves within the scan region.
-- `scanRegionMask`: A mask covered outside the scan region.
+- `scanRegionMask`: A mask that covers the area outside the scan region.
 - `torchButton`: A button for switching on and off the torch.
 
 **Code Snippet**

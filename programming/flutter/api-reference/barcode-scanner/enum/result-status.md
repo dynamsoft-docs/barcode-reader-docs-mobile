@@ -10,7 +10,7 @@ breadcrumbText: EnumResultStatus
 
 # EnumResultStatus
 
-`EnumResultStatus` is a enumeration that defines the result status of the associated [`BarcodeScanResult`](../barcode-scan-result.md).
+`EnumResultStatus` is an enumeration that defines the result status of the associated [`BarcodeScanResult`](../barcode-scan-result.md).
 
 ## Definition
 

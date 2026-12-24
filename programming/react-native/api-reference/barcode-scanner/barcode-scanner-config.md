@@ -116,7 +116,7 @@ scanRegion?: DSRect;
 
 - `top` represents the distance between the x-axis and the top-most point of the Rect.
 - `bottom` represents the distance between the x-axis and the bottom-most point of the Rect.
-- `left` represents the distance between the y-axis the left-most point of the Rect.
+- `left` represents the distance between the y-axis and the left-most point of the Rect.
 - `right` represents the distance between the y-axis and the right-most point of the Rect.
 
 ### isScanLaserVisible

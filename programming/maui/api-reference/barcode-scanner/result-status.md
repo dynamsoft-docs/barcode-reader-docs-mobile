@@ -10,7 +10,7 @@ breadcrumbText: EnumResultStatus
 
 # EnumResultStatus
 
-`EnumResultStatus` is a enumeration class that defines the result status of the `BarcodeScanResult`.
+`EnumResultStatus` is an enumeration class that defines the result status of the `BarcodeScanResult`.
 
 ## Definition
 

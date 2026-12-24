@@ -73,7 +73,7 @@ For a continuous video scanning scenario, configure the [minImageCaptureInterval
 
 ## How to import the settings of Barcode Scanner X app into my app?
 
-In the Barcode Scanner X app, please go to the use case scenario that you are interested. On the right-bottom, tap on "Export Template".
+In the Barcode Scanner X app, please go to the use case scenario that you are interested in. On the right-bottom, tap on "Export Template".
 
 Once you get the templates, you can implement them using the [`initSettings`]({{ site.dcvb_android_api }}capture-vision-router/settings.html) or [`initSettingsFromFile`]({{ site.dcvb_android_api }}capture-vision-router/settings.html) methods, depending on which input method you prefer.
 
@@ -81,7 +81,7 @@ Once you get the templates, you can implement them using the [`initSettings`]({{
 
 If the barcode is not recognized by Dynamsoft Barcode Reader, please do not hesitate to contact <a href="https://www.dynamsoft.com/contact/?ver=latest" target="_blank">Dynamsoft support team</a>.
 
-Alternatively, here is the general troubleshooting steps:
+Alternatively, here are the general troubleshooting steps:
 
 1. Please ensure the lighting is not very bright or very dim.
 2. Please ensure the aiming barcode format has been checked on.(Advanced Scan -> settings -> Barcode Format -> check the barcode formats)
@@ -151,7 +151,7 @@ If you are having trouble reading barcodes, you should use the Image Cropper to 
 
 ## How to Enable QR Code Model 1 in Barcode Scanner X?
 
-Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only support QR code Model 2. If you want to test QR code Model 1 on BarcodeScannerX, here is what you can do: 
+Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only supports QR code Model 2. If you want to test QR code Model 1 on BarcodeScannerX, here is what you can do: 
 
 1. Visit Dynamsoft barcode reader <a href="https://demo.dynamsoft.com/barcode-reader/" target="_blank">online demo</a>.
 2. Click on Advanced Settings
@@ -174,7 +174,7 @@ Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only s
 
 ## How to Handle Non-printable Characters Like "\u{1D}" or "{GS}" from the Barcode Text?
 
-This page helps to you modify the barcode results when non-printable characters exists in the barcode text you decoded.
+This page helps you modify the barcode results when non-printable characters exist in the barcode text you decoded.
 
 You always get 2 values that stands for the barcode decoding result from the `CBarcodeResultItem` object:
 

@@ -14,7 +14,7 @@ This article will show you how to switch between the single barcode scanning mod
 
 ## How to Switch Scanning Modes
 
-You can use method `scanningMode` to switch between single-barcode and multi-barcode scanning modes.
+You can use the `scanningMode` property to switch between single-barcode and multi-barcode scanning modes.
 
 - `multiple`: Multi-barcode scanning mode.
 - `single`: (Default) Single-barcode scanning mode.
@@ -47,7 +47,7 @@ For multi-barcode scanning, there are two automatic stop conditions:
 - The number of successfully decoded barcodes reaches the `expectedBarcodesCount`.
 - There are no new decoding results for N consecutive frames. The value of N can be set using `maxConsecutiveStableFramesToExit`.
 
-For example. Here we apply the following settings:
+For example, here we apply the following settings:
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -75,7 +75,7 @@ If there are at least 10 barcodes decoded, it will stop scanning. Otherwise, it 
 
 ## Comparisons
 
-If you are looking for a solution to scan large batches of barcodes, please refer to the [`BatchBarcodeScanner`](https://www.dynamsoft.com/use-cases/batch-barcode-scanning/){:target="_blank"}. The `BatchBarcodeScanner` has much higher ability on scanning large number of barcodes. It also provides you a highly interactable UI for result previewing, editing, saving, reusing and sharing.
+If you are looking for a solution to scan large batches of barcodes, please refer to the [`BatchBarcodeScanner`](https://www.dynamsoft.com/use-cases/batch-barcode-scanning/){:target="_blank"}. The `BatchBarcodeScanner` has much higher ability to scan large numbers of barcodes. It also provides you a highly interactive UI for result previewing, editing, saving, reusing and sharing.
 
 <table style = "text-align:left">
     <thead>
@@ -94,20 +94,20 @@ If you are looking for a solution to scan large batches of barcodes, please refe
     </tr>
     <tr>
         <td style="vertical-align:text-top">Scan Ability</td>
-        <td style="vertical-align:text-top">Decodes at lease one barcode that available on the latest frame.</td>
-        <td style="vertical-align:text-top">Decodes all barcodes that available on the latest frame.</td>
-        <td style="vertical-align:text-top">Decodes all barcodes that available on the latest frame. (TTL Overlap Mode)<br>or<br>Decodes all barcodes that available on the first frame. (TTS Ovarlap Mode)<br>or<br>Decodes all barcodes that ever exists while capturing. (Panorama Mode)</td>
+        <td style="vertical-align:text-top">Decodes at least one barcode that is available on the latest frame.</td>
+        <td style="vertical-align:text-top">Decodes all barcodes that are available on the latest frame.</td>
+        <td style="vertical-align:text-top">Decodes all barcodes that are available on the latest frame. (TTL Overlap Mode)<br>or<br>Decodes all barcodes that are available on the first frame. (TTS Overlap Mode)<br>or<br>Decodes all barcodes that ever exist while capturing. (Panorama Mode)</td>
     </tr>
     <tr>
         <td style="vertical-align:text-top">Result</td>
-        <td style="vertical-align:text-top">Always returns one barcode result. If decoded more than one barcodes, users will be asked to select one.</td>
+        <td style="vertical-align:text-top">Always returns one barcode result. If decoded more than one barcode, users will be asked to select one.</td>
         <td style="vertical-align:text-top">All decoded barcodes</td>
-        <td style="vertical-align:text-top">All decoded barcodes as well as a PanoramicImage that highlighting all these barcodes on it.</td>
+        <td style="vertical-align:text-top">All decoded barcodes as well as a PanoramicImage that highlights all these barcodes on it.</td>
     </tr>
     <tr>
         <td style="vertical-align:text-top">Result Editor</td>
         <td style="vertical-align:text-top">Not available</td>
         <td style="vertical-align:text-top">Not available</td>
-        <td style="vertical-align:text-top">Supports the following operations<br>1. Extend the current result with all kinds of available image source.<br>2. Manual input new results or edit the existing results<br>3. Save as history<br>4. Export as file (.png, .csv, etc.)</td>
+        <td style="vertical-align:text-top">Supports the following operations<br>1. Extend the current result with all kinds of available image sources.<br>2. Manually input new results or edit the existing results<br>3. Save as history<br>4. Export as file (.png, .csv, etc.)</td>
     </tr>
 </table>

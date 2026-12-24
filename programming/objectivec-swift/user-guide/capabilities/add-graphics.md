@@ -13,7 +13,7 @@ noTitleIndex: true
 > [!Important]
 > Features on this page are only available for the **Foundational APIs**.
 
-`CameraView` allows you to define your own graphics diplaying rules with the `Drawing` APIs.
+`CameraView` allows you to define your own graphics displaying rules with the `Drawing` APIs.
 
 - `DrawingItem`: Graphics or other UI elements.
 - `DrawingLayer`: The layer for displaying the `DrawingItems`.
@@ -42,7 +42,7 @@ let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr)
 layer?.visible = false
 ```
 
-## Add User-Define DrawingItem(s)
+## Add User-Defined DrawingItem(s)
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

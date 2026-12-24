@@ -16,7 +16,7 @@ noTitleIndex: true
 - [MAUI User Guide for Barcode Reader Integration](#maui-user-guide-for-barcode-reader-integration)
   - [Table of Contents](#table-of-contents)
   - [System Requirements](#system-requirements)
-    - [.Net](#net)
+    - [.NET](#net)
     - [Android](#android)
     - [iOS](#ios)
   - [Installation](#installation)
@@ -35,7 +35,7 @@ noTitleIndex: true
 
 ## System Requirements
 
-### .Net
+### .NET
 
 - .NET 10.0.
 
@@ -86,7 +86,7 @@ You need to add the library via the project file and complete additional steps f
 
 <div class="blockquote-note"></div>
 >
-> - Windows system has a limitation of 260 characters in the path. If you don't use console to install the package, you will receive an error "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.4.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'"
+> - Windows system has a limitation of 260 characters in the path. If you don't use the console to install the package, you will receive an error "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.4.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'"
 > - The library only supports Android and iOS platforms. Be sure that you remove the other platforms like Windows, maccatalyst, etc.
 
 ## Build Your Barcode Scanner App
@@ -95,16 +95,16 @@ Now you will learn how to create a simple barcode scanner using Dynamsoft Barcod
 
 ### Set up Development Environment
 
-If you are a beginner with MAUI, please follow the guide on the <a href="https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation" target="_blank">.Net MAUI official website</a> to set up the development environment.
+If you are a beginner with MAUI, please follow the guide on the <a href="https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation" target="_blank">.NET MAUI official website</a> to set up the development environment.
 
 ### Initialize the Project
 
 #### Visual Studio
 
-1. Open the Visual Studio and select **Create a new project**.
-2. Select **.Net MAUI App** and click **Next**.
+1. Open Visual Studio and select **Create a new project**.
+2. Select **.NET MAUI App** and click **Next**.
 3. Name the project **ScanBarcodes**. Select a location for the project and click **Next**.
-4. Select **.Net 10.0** and click **Create**.
+4. Select **.NET 10.0** and click **Create**.
 
 #### VS Code for iOS
 

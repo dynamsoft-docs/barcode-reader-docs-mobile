@@ -102,7 +102,7 @@ Modify the `LocalizationModes` section of your template file and upload it with 
 
 ### Process Blurry Barcode Zone
 
-`DeblurModes` is the parameter that determines how to decode the localized barcode zone, which is the last stage of the barcode decoding algorithm. The more `DeblurModes` you enable, the higher the possibilty that the barcode zone is decoded although it could incur a higher time cost. The parameter can be set via both `SimplifiedCaptureVisionSettings` and the template file. The available `DeblurModes` are:
+`DeblurModes` is the parameter that determines how to decode the localized barcode zone, which is the last stage of the barcode decoding algorithm. The more `DeblurModes` you enable, the higher the possibility that the barcode zone is decoded although it could incur a higher time cost. The parameter can be set via both `SimplifiedCaptureVisionSettings` and the template file. The available `DeblurModes` are:
 
 * DM_DIRECT_BINARIZATION
 * DM_THRESHOLD_BINARIZATION
@@ -175,7 +175,7 @@ Modify the `DeblurModes` section of your template file and upload it with [`init
 
 ### Read Small Scaled Barcode
 
-Generally, it is suggested to zoom-in using the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to setup the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available or you are going to decode from a still image, please read about [how to use the `ScaleUpMode`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=objc,swift) to enlarge the barcode zone.
+Generally, it is suggested to zoom-in using the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to set up the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available or you are going to decode from a still image, please read about [how to use the `ScaleUpMode`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=objc,swift) to enlarge the barcode zone.
 
 #### Enable the auto-zoom feature of DCE
 
@@ -209,9 +209,9 @@ dce.setZoomFactor(2.5)
 
 ## How to Improve the Speed
 
-You use the following attempts to speed up the barcode decoding:
+You can use the following attempts to speed up the barcode decoding:
 
-* Set a Region Of Interest (ROI). [Read more about how to setup ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=objc,swift).
+* Set a Region Of Interest (ROI). [Read more about how to set up ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=objc,swift).
 * Scale down the image. [Read more about how to scale down the image.]({{ site.features }}barcode-scan-region-mobile.html?lang=objc,swift).
 * Reduce the timeout. Configure the [barcodeSettings.timeout]({{ site.dbr_ios_api }}simplified-barcode-reader-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
 * Reduce the complexity of your barcode decoding template. For example reduce the `LocalizationModes` or the `DeblurModes`.

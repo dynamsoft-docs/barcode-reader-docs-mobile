@@ -70,7 +70,7 @@ pageStartVer: 10.0
    ```
 
    <div class="blockquote-note"></div>
-   > Please view [user guide](user-guide.md#option-1-add-the-library-via-maven) for the correct version number.
+   > Please view the [user guide](user-guide.md#option-1-add-the-library-via-maven) for the correct version number.
 
 3. Click **Sync Now**. After the synchronization is complete, the SDK is added to the project.
 
@@ -119,8 +119,8 @@ pageStartVer: 10.0
 
 ### Update the Template File
 
-You can use the template converter to upgrade your template. View the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/)
+You can use the template converter to upgrade your template. View the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/).
 
 ## From version 9.x or earlier
 
-Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend you to follow the [User Guide](user-guide.md) and re-write your codes. This section highlights only the key changes and necessary actions for upgrading the SDK.
+Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend that you follow the [User Guide](user-guide.md) and rewrite your code. This section highlights only the key changes and necessary actions for upgrading the SDK.

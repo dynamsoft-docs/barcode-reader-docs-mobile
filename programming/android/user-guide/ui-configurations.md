@@ -43,7 +43,7 @@ DrawingLayer layer = cameraView.getDrawingLayer(DrawingLayer.DBR_LAYER_ID);
 layer.setDefaultStyle(DrawingStyleManager.STYLE_BLUE_STROKE);
 ```
 
-Set the style of the highlight overlays with a use defined style:
+Set the style of the highlight overlays with a user-defined style:
 
 1. Create colours in the **values/colours.xml** file.
 
@@ -76,7 +76,7 @@ To display the torch button on the UI:
 cameraView.setTorchButtonVisible(true);
 ```
 
-If you set the position or images to nil value, they will be set to the default value.
+If you set the position or images to null, they will be set to the default value.
 
 ```java
 // You can change the position, size, and displayed image of the button.

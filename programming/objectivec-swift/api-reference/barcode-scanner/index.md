@@ -13,7 +13,7 @@ keywords: BarcodeScanner, api reference, iOS
 
 | Class | Description |
 | ----- | ----------- |
-| [`DSBarcodeScannerViewController`](barcode-scanner-view-controller.md) | The main class of `BarcodeScanner`. It is an ViewController class that implements barcode decoding features. |
+| [`DSBarcodeScannerViewController`](barcode-scanner-view-controller.md) | The main class of `BarcodeScanner`. It is a ViewController class that implements barcode decoding features. |
 | [`DSBarcodeScannerConfig`](barcode-scanner-config.md) | The class that provides barcode scanning configurations. |
 | [`DSBarcodeScanResult`](barcode-scan-result.md) | The result class. |
 

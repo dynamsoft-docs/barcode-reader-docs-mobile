@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # Build Your Barcode Reading App (with Foundational APIs)
 
-This guide will help you develop a fully-customizable barcode scanning app with the Foundational APIs.
+This guide will help you develop a fully customizable barcode scanning app with the Foundational APIs.
 
 ## System Requirements
 
@@ -42,7 +42,7 @@ yarn add dynamsoft-capture-vision-react-native
 yarn add dynamsoft-barcode-reader-bundle-react-native
 ```
 
-Than run the command to install all dependencies:
+Then run the command to install all dependencies:
 
 ```bash
 # using npm
@@ -66,7 +66,7 @@ pod install
 
 For native iOS apps, we recommend [adding the SDK via Swift Package Manager (SPM)](../objectivec-swift/user-guide.md#add-the-sdk-via-swift-package-manager-recommended). The native Swift package does not include the React Native bridge and cannot replace the pods required by these React Native packages.
 
-## License Actication
+## License Activation
 
 License is configured when launching the `BarcodeScanner` via `BarcodeScanConfig`. For example:
 
@@ -218,7 +218,7 @@ yarn android
         <string></string>
     ```
 
-2. Open the workspace via the Xcode.
+2. Open the workspace via Xcode.
 
 3. Configure the *Provisioning* and *Signing* settings.
 

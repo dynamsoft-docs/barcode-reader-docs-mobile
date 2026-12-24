@@ -26,7 +26,8 @@ var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9"
 config.TemplateFile = "CustomizedTemplate.json";
 ```
 
-> [!NOTE] You can also use a JSON string as the template file.
+> [!NOTE]
+> You can also use a JSON string as the template file.
 
 **Related APIs**
 
@@ -59,7 +60,7 @@ config.ScanRegion = scanRegion;
 
 ### Beep
 
-Let the app to trigger a beep sound when Barcode is scanned successfully.
+Let the app trigger a beep sound when Barcode is scanned successfully.
 
 ```csharp
 var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");

@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # Customize Overlay with DrawingItems
 
-`CameraView` allows you to define your own graphics diplaying rules with the `Drawing` APIs.
+`CameraView` allows you to define your own graphics displaying rules with the `Drawing` APIs.
 
 - `DrawingItem`: Graphics or other UI elements.
 - `DrawingLayer`: The layer for displaying the `DrawingItems`.
@@ -39,7 +39,7 @@ val layer = cameraView.getDrawingLayer(DrawingLayer.DBR_LAYER_ID)
 layer.setVisible(false)
 ```
 
-## Add User-Define DrawingItem(s)
+## Add User-Defined DrawingItem(s)
 
 <div class="sample-code-prefix"></div>
 >- Java

@@ -303,7 +303,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
 > Do not access the same `CaptureVisionRouter` instance from multiple threads concurrently.  
 > Create a separate instance for each thread if concurrent processing is required.
 
-2. Create a `CapturedResultReceiver` and register with the `CaptureVisionRouter` instance to get recognized barcode results.
+2. Create a `CapturedResultReceiver` and register it with the `CaptureVisionRouter` instance to get recognized barcode results.
 
    <div class="sample-code-prefix"></div>
    >- Java
@@ -342,7 +342,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    }
    ```
 
-3. Override the `MainActivity.onResume` and `MainActivity.onPause` functions to start/stop video barcode scanning. After scanning starts, the sdk will automatically decode the video frames from the Camera Enhancer, then send the recognized barcode results to the callback.
+3. Override the `MainActivity.onResume` and `MainActivity.onPause` functions to start/stop video barcode scanning. After scanning starts, the SDK will automatically decode the video frames from the Camera Enhancer, then send the recognized barcode results to the callback.
 
    <div class="sample-code-prefix"></div>
    >- Java
@@ -520,7 +520,7 @@ You can also download the full source code of all the steps above:
 
 ## Next Steps
 
-From this page, you have learned how to create a simple video barcode decoding app. In the next steps, the following pages will help you on adding configurations to enhance your barcode reader.
+From this page, you have learned how to create a simple video barcode decoding app. In the next steps, the following pages will help you add configurations to enhance your barcode reader.
 
 ### Explore Features
 

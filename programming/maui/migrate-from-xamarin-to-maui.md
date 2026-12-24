@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # How to migrate from Xamarin Forms to MAUI
 
-Xamarin.Forms platform is no longer supported, you can update to MAUI instead. To upgrade to the latest MAUI package, we recommend you to follow the [User Guide](user-guide.md) to re-writing your code.
+Xamarin.Forms platform is no longer supported, you can update to MAUI instead. To upgrade to the latest MAUI package, we recommend that you follow the [User Guide](user-guide.md) to rewrite your code.
 
 ## Update the Project
 
@@ -73,7 +73,7 @@ public partial class MainPage : ContentPage, ILicenseVerificationListener
 
 ## Update Video Streaming Decoding APIs
 
-The APIs for decoding video frames has been adjusted as follows:
+The APIs for decoding video frames have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |
@@ -101,7 +101,7 @@ The template-based APIs have been updated as follows:
 
 ## Migrate Your DBRPublicRuntimeSettings
 
-The class `DBRPublicRuntimeSettings` has been refactored. The APIs for accessing and updating `DBRPublicRuntimeSettings` has been adjusted as follows:
+The class `DBRPublicRuntimeSettings` has been refactored. The APIs for accessing and updating `DBRPublicRuntimeSettings` have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |

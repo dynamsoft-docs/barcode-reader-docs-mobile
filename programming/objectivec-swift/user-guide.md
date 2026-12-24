@@ -10,14 +10,14 @@ noTitleIndex: true
 
 # BarcodeScanner iOS User Guide
 
-This user guide will walk through the [ScanSingleBarcode](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/BarcodeScannerAPISamples/) sample app. When creating your own project, please use this sample as a reference. This guide uses [`BarcodeScanner`](api-reference/barcode-scanner/index.md) API which aim to elevate the UI creation process with less code and offer a more pleasant and intuitive UI for your app.
+This user guide will walk through the [ScanSingleBarcode](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/BarcodeScannerAPISamples/) sample app. When creating your own project, please use this sample as a reference. This guide uses the [`BarcodeScanner`](api-reference/barcode-scanner/index.md) API, which aims to elevate the UI creation process with less code and offer a more pleasant and intuitive UI for your app.
 
 <div class="blockquote-note"></div>
 >
 > This guide aims at scanning a single barcode with the `BarcodeScanner` component.
 >
-> - If you have requirement for scanning multiple barcodes, you may refer to the [ScanMultipleBarcodes](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/BarcodeScannerAPISamples/ScanMultipleBarcodes/) sample or read [Enable Multiple Barcode Scanning](user-guide/scanner-multi-barcodes.md) article.
-> - If you have more complex customization requirements for the interface, you may refer to the [Foundational API Samples](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/FoundationalAPISamples) or [Build your APP with Foundational APIs]({{ site.oc }}foundational-guide.html) article.
+> - If you have a requirement for scanning multiple barcodes, you may refer to the [ScanMultipleBarcodes](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/BarcodeScannerAPISamples/ScanMultipleBarcodes/) sample or read the [Enable Multiple Barcode Scanning](user-guide/scanner-multi-barcodes.md) article.
+> - If you have more complex customization requirements for the interface, you may refer to the [Foundational API Samples](https://github.com/Dynamsoft/barcode-reader-mobile-samples/tree/main/ios/FoundationalAPISamples) or the [Build your APP with Foundational APIs]({{ site.oc }}foundational-guide.html) article.
 
 ## Requirements
 
@@ -32,7 +32,7 @@ This user guide will walk through the [ScanSingleBarcode](https://github.com/Dyn
 
 ### Step 1: Create a New Project
 
-The first thing that we are going to do is to create a fresh new project. Here are the steps on how to quickly do that
+The first thing that we are going to do is to create a fresh new project. Here are the steps on how to quickly do that:
 
 1. Open Xcode and select create a new project.
 

@@ -50,7 +50,7 @@ Another feature that the Capture Vision library offers is the ability to trigger
 
 The [`MultiFrameResultCrossFilter`]({{ site.dcv_flutter_api }}utility/multi-frame-cross-filter.html) class allows the user to increase the accuracy of the results that the library outputs. By comparing the same result over multiple frames, the `MultiFrameResultCrossFilter` is able to verify that the result is accurate. The number of frames that get compared is configurable, but by default it would be five frames if the result cross verification is enabled.
 
-`MultiFrameResultCrossFilter` also helps eliminate the issue of duplicated barcodes, eliminating any duplicated barcode scans to count against the scan quota of your license (kf you are on a per-scan license).
+`MultiFrameResultCrossFilter` also helps eliminate the issue of duplicated barcodes, eliminating any duplicated barcode scans to count against the scan quota of your license (if you are on a per-scan license).
 
 Please see the code snippet below on how to activate the different filters of the `MultiFrameResultCrossFilter`.
 

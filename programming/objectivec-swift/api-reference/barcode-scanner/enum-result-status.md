@@ -34,7 +34,7 @@ typedef NS_ENUM(NSInteger, DSResultStatus)
    DSResultStatusException = 2
 };
 ```
-1. 
+2. 
 ```swift
 @objc public enum ResultStatus: Int {
    /* The barcode scanning is finished. You can get at least one result from the BarcodeScanResult.*/

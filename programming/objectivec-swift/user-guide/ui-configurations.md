@@ -78,7 +78,7 @@ layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
 layer.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
 
-Set the style of the highlight overlays with a use defined style:
+Set the style of the highlight overlays with a user-defined style:
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -124,7 +124,7 @@ To display the torch button:
 cameraView.torchButtonVisible = true
 ```
 
-`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the position or images to nil value, they will be set to the default value.
+`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the position or images to nil, they will be set to the default value.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

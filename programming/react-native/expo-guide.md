@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # Barcode Reader Integration Guide for Expo
 
-This guide will help you develop a barcode scanning app with Expo project.
+This guide will help you develop a barcode scanning app with an Expo project.
 
 > [!Important]
 >

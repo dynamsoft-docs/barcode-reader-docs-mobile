@@ -26,8 +26,8 @@ BarcodeScanner provides a set of UI elements that can be easily customized.
 </div>
 
 - Close button: Stop barcode scanning and go back to the previous activity.
-- Scan Region: Set a region of interest so that the algorithm focus on this region only. It can sharpenly improve the processing speed. For some special barcode types like DotCode the scan region improves the read-rate as well.
-- Scan Laser: A line that moving up and down. Its moving area is limited in the scan region.
+- Scan Region: Set a region of interest so that the algorithm focuses on this region only. It can sharply improve the processing speed. For some special barcode types like DotCode the scan region improves the read-rate as well.
+- Scan Laser: A line that moves up and down. Its moving area is limited to the scan region.
 - Torch button: A clickable button that can turn on/off the torch.
 
 ## Scan Region & Scan Laser

@@ -17,7 +17,7 @@ The article will show you how to add additional settings for BarcodeScanner.
 Enable the camera to zoom-in automatically when:
 
 - The barcodes are too small.
-- The barcodes are farway from the camera.
+- The barcodes are far away from the camera.
 
 <div align="center">
     <p><img src="../../assets/auto-zoom.gif" width="30%" alt="auto-zoom"></p>
@@ -45,7 +45,7 @@ config.isAutoZoomEnabled = true
 
 ### Beep
 
-Let the app to trigger a beep sound when a barcode is decoded.
+Let the app trigger a beep sound when a barcode is decoded.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

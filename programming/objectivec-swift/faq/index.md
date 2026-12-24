@@ -136,17 +136,17 @@ If the error message persists, please make one of the following changes:
 
 ## How can I solve the "Undefined symbols for architecture armv7" error when building on iOS?
 
-DBR iOS is compatible with the arm64 and x86_64 architectures only. If you attempt to build an app that is targetting the armv7 architecture, you will be met with an error from the Barcode Reader framework saying
+DBR iOS is compatible with the arm64 and x86_64 architectures only. If you attempt to build an app that is targeting the armv7 architecture, you will be met with an error from the Barcode Reader framework saying
 
 > Undefined symbols for architecture armv7
 
 Please note that this will mostly occur with older versions of Xcode or iOS that are still compatible with the older iOS device models that used the armv7 architecture. For most devices that are able to run iOS 11 and higher, the architecture will be arm64.
 
-By default, when you set the *Architectures* in *Build Settings* to the "$(ARCHS_STANDARD) - Standard Architectures (arm64)", the armv7 architecture should automaticallt not be included. To ensure that your app ignores the armv7 architecture, you can add it to the *Excluded Architectures* field of the *Build Settings*.
+By default, when you set the *Architectures* in *Build Settings* to the "$(ARCHS_STANDARD) - Standard Architectures (arm64)", the armv7 architecture should automatically not be included. To ensure that your app ignores the armv7 architecture, you can add it to the *Excluded Architectures* field of the *Build Settings*.
 
 ## How to import the settings of Barcode Scanner X app into my app?
 
-In the Barcode Scanner X app, please go to the use case scenario that you are interested. On the right-bottom, tap on "Export Template". 
+In the Barcode Scanner X app, please go to the use case scenario that you are interested in. On the right-bottom, tap on "Export Template". 
 
 Once you get the templates, you can implement them using the [`initSettings`]({{ site.dcvb_ios_api }}capture-vision-router/settings.html) or [`initSettingsFromFile`]({{ site.dcvb_ios_api }}capture-vision-router/settings.html) methods, depending on which input method you prefer.
 
@@ -157,7 +157,7 @@ Once you get the templates, you can implement them using the [`initSettings`]({{
 
 If the barcode is not recognized by Dynamsoft Barcode Reader, please do not hesitate to contact <a href="https://www.dynamsoft.com/contact/?ver=latest" target="_blank">Dynamsoft support team</a>.
 
-Alternatively, here is the general troubleshooting steps:
+Alternatively, here are the general troubleshooting steps:
 
 1. Please ensure the lighting is not very bright or very dim.
 2. Please ensure the aiming barcode format has been checked on.(Advanced Scan -> settings -> Barcode Format -> check the barcode formats)
@@ -219,7 +219,7 @@ If you are having trouble reading barcodes, you should use the Image Cropper to 
 
 ## How to Enable QR Code Model 1 in BarcodeScannerX?
 
-Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only support QR code Model 2. If you want to test QR code Model 1 on BarcodeScannerX, here is what you can do: 
+Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only supports QR code Model 2. If you want to test QR code Model 1 on BarcodeScannerX, here is what you can do: 
 
 1. Visit Dynamsoft barcode reader <a href="https://demo.dynamsoft.com/barcode-reader/" target="_blank">online demo</a>.
 2. Click on Advanced Settings
@@ -240,11 +240,11 @@ Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only s
 7. Click **Import Template** in the Advanced Scan settings of BarcodeScannerX. Then input the link.
 8. Now you can scan QR code Model 1!
 
-## How to Handle Non-printable Characters Like "\u{1D}" or "{GS}" from the Barcode Text?]({{site.faq_general}}unprintable-character.html?lang=objc,swift)
+## How to Handle Non-printable Characters Like "\u{1D}" or "{GS}" from the Barcode Text?
 
-This page helps to you modify the barcode results when non-printable characters exists in the barcode text you decoded.
+This page helps you modify the barcode results when non-printable characters exist in the barcode text you decoded.
 
-You always get 2 values that stands for the barcode decoding result from the `BarcodeResultItem` object:
+You always get 2 values that stand for the barcode decoding result from the `BarcodeResultItem` object:
 
 - `barcodeBytes`
 - `barcodeText`

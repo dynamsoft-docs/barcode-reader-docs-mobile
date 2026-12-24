@@ -22,11 +22,11 @@ In this article, we will share some solutions to help you solve the above issues
 
 ## How to Decode the Unrecognized Barcodes
 
-There are several reasons that may cause a barcode unrecognized.
+There are several reasons that may cause a barcode to be unrecognized.
 
 * Failed to localize.
   * Small barcode in large image: Optimize the `RegionPredetectionModes` setting. [Read more about how to use `RegionPredetectionModes`]({{ site.features }}use-region-predetection.html?lang=android)
-  * The barcode is an inverted barcode: Enable `GTM_INVERTED` of `GrayscaleTransformationModes`. [Read moreabout how to use `GrayscaleTransformationModes`]({{ site.features }}read-inverted-barcodes.html?lang=android)
+  * The barcode is an inverted barcode: Enable `GTM_INVERTED` of `GrayscaleTransformationModes`. [Read more about how to use `GrayscaleTransformationModes`]({{ site.features }}read-inverted-barcodes.html?lang=android)
   * Barcode is not localized for some other reason: Enable more `LocalizationModes`. [See details below](#enhance-barcode-localization)
 * The barcode is located but the result cannot be decoded.
   * The barcode is blurry: Optimize the `DeblurModes` setting. [See details below](#process-blurry-barcode-zone)
@@ -36,7 +36,7 @@ There are several reasons that may cause a barcode unrecognized.
 
 ### Enhance Barcode Localization
 
-`LocalizationModes` is the parameter that determines how the library find a barcode zone from the image. If set multiple modes for the parameter, the library will continue to try other `LocalizationModes` until the barcode count reaches the expected count, or all modes have been run. The candidate modes are available as follow:
+`LocalizationModes` is the parameter that determines how the library finds a barcode zone from the image. If you set multiple modes for the parameter, the library will continue to try other `LocalizationModes` until the barcode count reaches the expected count, or all modes have been run. The candidate modes are available as follows:
 
 * LM_CONNECTED_BLOCKS
 * LM_STATISTICS
@@ -87,7 +87,7 @@ Modify the `LocalizationModes` section of your template file and upload it with 
 
 ### Process Blurry Barcode Zone
 
-`DeblurModes` is the parameter that determines how to decode the localized barcode zone, which is the last stage of the barcode decoding algorithm. The more `DeblurModes` you enable, the higher possibilty the barcode zone is decoded. The parameter is available for setting via both `SimplifiedCaptureVisionSettings` and the template file.
+`DeblurModes` is the parameter that determines how to decode the localized barcode zone, which is the last stage of the barcode decoding algorithm. The more `DeblurModes` you enable, the higher possibility the barcode zone is decoded. The parameter is available for setting via both `SimplifiedCaptureVisionSettings` and the template file.
 
 #### Update DeblurModes via SimplifiedCaptureVisionSettings
 
@@ -133,7 +133,7 @@ Modify the `DeblurModes` section of your template file and upload it with [`init
 
 ### Read Small Scaled Barcode
 
-Generally, it is suggested to zoom-in the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to setup the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available for use device or you are going to decode from a still image, please read about [how to use the `ScaleUpMode`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=android) to enlarge the barcode zone.
+Generally, it is suggested to zoom-in the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to set up the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available for your device or you are going to decode from a still image, please read about [how to use the `ScaleUpMode`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=android) to enlarge the barcode zone.
 
 Enable the auto-zoom feature of DCE:
 
@@ -157,9 +157,9 @@ try {
 
 ## How to Improve the Speed
 
-You use the following attempts to speed up the barcode decoding:
+You can use the following attempts to speed up the barcode decoding:
 
-* Set a Region Of Interest (ROI). [Read more about how to setup ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
+* Set a Region Of Interest (ROI). [Read more about how to set up ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
 * Scale down the image. [Read more about how to scale down the image.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
 * Reduce the timeout. Configure the [barcodeSettings.timeout]({{ site.dbr_android_api }}simplified-barcode-reader-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
 * Reduce the complexity of your barcode decoding template. For example reduce the `LocalizationModes` or the `DeblurModes`.
@@ -183,4 +183,4 @@ cvr.addResultFilter(filter);
 
 ## Further Improvements
 
-Feel free to <a href="https://www.dynamsoft.com/contact/" target="_blank">contact us</a> for further improvements on your performance . DBR has a lot of built-in parameters for image processing, localization supporting and barcode decoding. Please feedback your problems to us so that our technical support team will help you configure the parameters to match your requirements.
+Feel free to <a href="https://www.dynamsoft.com/contact/" target="_blank">contact us</a> for further improvements on your performance. DBR has a lot of built-in parameters for image processing, localization supporting and barcode decoding. Please feedback your problems to us so that our technical support team will help you configure the parameters to match your requirements.
