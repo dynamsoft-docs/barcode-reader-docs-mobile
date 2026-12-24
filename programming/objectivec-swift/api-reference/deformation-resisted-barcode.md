@@ -22,11 +22,11 @@ breadcrumbText: DSDeformationResistedBarcode
 >
 >1. 
 ```objc
-@interface DSDeformationResistedBarcode: NSobject
+@interface DSDeformationResistedBarcode: NSObject
 ```
 2. 
 ```swift
-class DeformationResistedBarcode: NSobject
+class DeformationResistedBarcode: NSObject
 ```
 
 ## Attributes

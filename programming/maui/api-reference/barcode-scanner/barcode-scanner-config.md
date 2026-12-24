@@ -19,7 +19,7 @@ breadcrumbText: BarcodeScannerConfig
 *Namespace:* Dynamsoft.BarcodeReaderBundle.Maui
 
 ```csharp
-final class BarcodeScannerConfig
+class BarcodeScannerConfig
 ```
 
 ## Properties
@@ -31,8 +31,7 @@ final class BarcodeScannerConfig
 | [`IsTorchButtonVisible`](#istorchbuttonvisible) | *bool* | Represents the visibility status of the torch button. |
 | [`IsBeepEnabled`](#isbeepenabled) | *bool* | Represents the play status of the beep sound when a Barcode is scanned. |
 | [`IsCloseButtonVisible`](#isclosebuttonvisible) | *bool* | Represents the visibility status of the close button. |
-| [`IsGuideFrameVisible`](#isguideframevisible) | *bool* | Represents the visibility status of the guide frame on the display. |
-| [`IsCameraToggleButtonVisible`](#Iscameratogglebuttonvisible) | *bool* | Represents the visibility status of the camera toggle button. |
+| [`IsCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *bool* | Represents the visibility status of the camera toggle button. |
 | [`ScanRegion`](#scanregion) | *DMRect?* | Represents the region to scan. |
 | [`IsScanLaserVisible`](#isscanlaservisible) | *bool* | Represents the visibility status of the scan laser. |
 | [`IsAutoZoomEnabled`](#isautozoomenabled) | *bool* | Represents the status of auto zoom. |
@@ -47,7 +46,7 @@ final class BarcodeScannerConfig
 Represents the license string.
 
 ```csharp
-string License { get; set; };
+string License { get; set; }
 ```
 
 ### TemplateFile
@@ -55,7 +54,7 @@ string License { get; set; };
 Represents the template with a file path or a JSON string.
 
 ```csharp
-string? TemplateFile { get; set; };
+string? TemplateFile { get; set; }
 ```
 
 ### IsTorchButtonVisible
@@ -63,7 +62,7 @@ string? TemplateFile { get; set; };
 Represents the visibility status of the torch button.
 
 ```csharp
-bool IsTorchButtonVisible { get; set; };
+bool IsTorchButtonVisible { get; set; }
 ```
 
 ### IsBeepEnabled
@@ -71,7 +70,7 @@ bool IsTorchButtonVisible { get; set; };
 Represents the play status of the beep sound when a Barcode is scanned.
 
 ```csharp
-bool IsBeepEnabled { get; set; };
+bool IsBeepEnabled { get; set; }
 ```
 
 ### IsCloseButtonVisible
@@ -79,7 +78,7 @@ bool IsBeepEnabled { get; set; };
 Represents the visibility status of the close button.
 
 ```csharp
-bool IsCloseButtonVisible { get; set; };
+bool IsCloseButtonVisible { get; set; }
 ```
 
 ### IsCameraToggleButtonVisible
@@ -87,7 +86,7 @@ bool IsCloseButtonVisible { get; set; };
 Represents the visibility status of the camera toggle button.
 
 ```csharp
-bool IsCameraToggleButtonVisible { get; set; };
+bool IsCameraToggleButtonVisible { get; set; }
 ```
 
 ### ScanRegion
@@ -95,7 +94,7 @@ bool IsCameraToggleButtonVisible { get; set; };
 Represents the region to scan.
 
 ```csharp
-DMRect? ScanRegion { get; set; };
+DMRect? ScanRegion { get; set; }
 ```
 
 ### IsScanLaserVisible
@@ -103,7 +102,7 @@ DMRect? ScanRegion { get; set; };
 Represents the visibility status of the scan laser.
 
 ```csharp
-bool IsScanLaserVisible { get; set; };
+bool IsScanLaserVisible { get; set; }
 ```
 
 ### IsAutoZoomEnabled
@@ -111,7 +110,7 @@ bool IsScanLaserVisible { get; set; };
 Represents the status of auto zoom.
 
 ```csharp
-bool IsAutoZoomEnabled { get; set; };
+bool IsAutoZoomEnabled { get; set; }
 ```
 
 ### BarcodeFormats
@@ -119,7 +118,7 @@ bool IsAutoZoomEnabled { get; set; };
 Represents the supported Barcode formats.
 
 ```csharp
-EnumBarcodeFormat BarcodeFormats { get; set; };
+EnumBarcodeFormat BarcodeFormats { get; set; }
 ```
 
 ### ScanningMode
@@ -127,7 +126,7 @@ EnumBarcodeFormat BarcodeFormats { get; set; };
 Represents the scanning mode.
 
 ```csharp
-EnumScanningMode ScanningMode { get; set; };
+EnumScanningMode ScanningMode { get; set; }
 ```
 
 ### MaxConsecutiveStableFramesToExit
@@ -135,7 +134,7 @@ EnumScanningMode ScanningMode { get; set; };
 Represents the maximum number of consecutive stable frames to exit.
 
 ```csharp
-int MaxConsecutiveStableFramesToExit { get; set; };
+int MaxConsecutiveStableFramesToExit { get; set; }
 ```
 
 ### ExpectedBarcodesCount
@@ -143,7 +142,7 @@ int MaxConsecutiveStableFramesToExit { get; set; };
 Represents the expected number of barcodes.
 
 ```csharp
-int ExpectedBarcodesCount { get; set; };
+int ExpectedBarcodesCount { get; set; }
 ```
 
 ### Resolution

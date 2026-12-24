@@ -68,7 +68,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
                        // Use barcode result
                     }else if (item.getType() == EnumCapturedResultItemType.CRIT_ORIGINAL_IMAGE)
                     {
-                       // USe original image
+                       // Use original image
                     }
              }
           }

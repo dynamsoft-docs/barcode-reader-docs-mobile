@@ -20,7 +20,7 @@ This guide will help you develop a barcode scanning app with an Expo project.
 ```bash
 npx expo prebuild
 npx expo install dynamsoft-capture-vision-react-native dynamsoft-barcode-reader-bundle-react-native
-npx expo run:android / ios
+npx expo run:android # or: npx expo run:ios
 ```
 
 ## System Requirements

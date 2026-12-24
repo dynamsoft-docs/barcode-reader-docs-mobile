@@ -176,12 +176,12 @@ Nowadays, most QR codes are QR code Model 2. BarcodeScannerX, by default, only s
 
 This page helps you modify the barcode results when non-printable characters exist in the barcode text you decoded.
 
-You always get 2 values that stands for the barcode decoding result from the `CBarcodeResultItem` object:
+You always get 2 values that stand for the barcode decoding result from the `BarcodeResultItem` object:
 
-- `barcodeBytes`
-- `barcodeText`
+- `bytes`
+- `text`
 
-Since `barcodeText` is a string value that generated from the `barcodeBytes`, is might be decoded into different characters based on different character encoding formats. When there exists a non-printable ASCII value (0 ~ 31 or 127) in the `barcodeBytes` array, the value is decoded into a messy code. Currently, the library doesn't provide methods to remove the non-printable characters nor convert them into printable characters, you have to add your own code to recognize the non-printable characters and replace or remove them. The following code snippet is an example for how to create a method for processing the `barcodeBytes` into a string you want.
+Since `text` is a string value that is generated from the `bytes`, it might be decoded into different characters based on different character encoding formats. When there exists a non-printable ASCII value (0 ~ 31 or 127) in the `bytes` array, the value is decoded into a messy code. Currently, the library doesn't provide methods to remove the non-printable characters nor convert them into printable characters, you have to add your own code to recognize the non-printable characters and replace or remove them. The following code snippet is an example for how to create a method for processing the `bytes` into a string you want.
 
 **Code Snippet**
 
@@ -192,11 +192,11 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
     // The method returns a DecodedBarcodesResult object that contains an array of BarcodeResultItems.
     // BarcodeResultItems is the basic unit from which you can get the basic info of the barcode like the barcode text and barcode format.
     public void onDecodedBarcodesReceived(DecodedBarcodesResult result) {
-        process = new ProcessBarcodeResultUtil();
+        ProcessBarcodeResultUtil process = new ProcessBarcodeResultUtil();
         if (result!=null && result.getItems().length!=0){
             for (int i=0; i< result.getItems().length; i++){
                 // The return value is the modified barcode text.
-                String processedResult = process.processBarcodeByte(result.getItems().getBytes(),ProcessBarcodeResultUtil.ProcessNonPrintingCharsMode.PNPCM_REMOVE,true);
+                String processedResult = process.processBarcodeByte(result.getItems()[i].getBytes(),ProcessBarcodeResultUtil.ProcessNonPrintingCharsMode.PNPCM_REMOVE,true);
                 Log.i("ProcessByte", "onDecodedBarcodesReceived: processedResult = "+processedResult);
             }
         }

@@ -48,11 +48,11 @@ An array of [`DSBarcodeResultItem`]({{ site.dbr_ios_api }}barcode-result-item.ht
 >
 >1. 
 ```objc
-@property (nonatomic, assign, readonly) NSArray<BarcodeResultItem*>* barcodes;
+@property (nonatomic, assign, readonly) NSArray<DSBarcodeResultItem*>* barcodes;
 ```
 2. 
 ```swift
-var barcodes: [BarcodeResultItem] {get}
+var barcodes: [BarcodeResultItem]? {get}
 ```
 
 ### resultStatus
@@ -76,9 +76,9 @@ var resultStatus: ResultStatus {get}
 
 The status of the barcode result, of type [DSResultStatus]({{ site.dbr_ios_api }}barcode-scanner/enum-result-status.html?lang=objc,swift).
 
-- `RS_FINISHED`: The barcode scanning is finished.
-- `RS_CANCELED`: The barcode scanning activity is closed before the process is finished.
-- `RS_EXCEPTION`: Failed to start barcode scanning or an error occurs when scanning the barcodes.
+- `DSResultStatusFinished`: The barcode scanning is finished.
+- `DSResultStatusCanceled`: The barcode scanning activity is closed before the process is finished.
+- `DSResultStatusException`: Failed to start barcode scanning or an error occurs when scanning the barcodes.
 
 ### errorCode
 
@@ -111,9 +111,9 @@ The error message associated with the error code should something go wrong durin
 >
 >1. 
 ```objc
-@property (nonatomic, assign, readonly) NSString * errorMessage;
+@property (nonatomic, assign, readonly) NSString * errorString;
 ```
 2. 
 ```swift
-var errorMessage: String? { get }
+var errorString: String? { get }
 ```

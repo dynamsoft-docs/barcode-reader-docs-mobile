@@ -45,9 +45,9 @@ class BarcodeScannerConfig : NSObject
 | [`isCloseButtonVisible`](#isclosebuttonvisible) | *BOOL* | Sets or returns whether or not the close button is visible. |
 | [`scanningMode`](#scanningmode) | *DSScanningMode* | Sets or returns the scanning mode. |
 | [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int* | Sets or returns how long the library will keep scanning when there is no more barcodes to decode. |
-| [`expectedBarcodesCount`](#expectedbarcodescount) | *NSIntger* | Sets or returns the expected number of barcodes. |
+| [`expectedBarcodesCount`](#expectedbarcodescount) | *NSInteger* | Sets or returns the expected number of barcodes. |
 | [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *BOOL* | Sets or returns whether or not the camera toggle button is visible. |
-| [`zoomFactor`](#zoomfactor) | *BOOL* | Sets or returns the zoom factor. |
+| [`zoomFactor`](#zoomfactor) | *CGFloat* | Sets or returns the zoom factor. |
 | [`resolution`](#resolution) | *DSResolution* | Sets or returns the resolution. |
 
 ### license
@@ -81,7 +81,7 @@ Sets or returns the template with a file path or a JSON string.
 ```
 2. 
 ```swift
-var templateFile: String { get set }
+var templateFile: String? { get set }
 ```
 
 ### barcodeFormats
@@ -119,7 +119,7 @@ Sets or returns the scan region where only the barcodes located in the scan regi
 ```
 2. 
 ```swift
-var scanRegion: DSRect { get set }
+var scanRegion: Rect? { get set }
 ```
 
 **See also**
@@ -238,7 +238,7 @@ Sets or returns the barcode scanning mode.
 >
 >1. 
 ```objc
-@property(nonatomic, assign) ScanningMode scanningMode;
+@property(nonatomic, assign) DSScanningMode scanningMode;
 ```
 2. 
 ```swift

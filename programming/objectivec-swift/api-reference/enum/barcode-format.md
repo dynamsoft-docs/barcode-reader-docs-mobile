@@ -50,13 +50,13 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    /**CODE39 Extended*/
    DSBarcodeFormatCode39Extended = 1 << 10,
     /**DataBar Omnidirectional*/
-   DSBarcodeFormatGS1DatabarOmniDirectional = 1 << 11,
+   DSBarcodeFormatGS1DatabarOmnidirectional = 1 << 11,
     /**DataBar Truncated*/
    DSBarcodeFormatGS1DatabarTruncated = 1 << 12,
     /**DataBar Stacked*/
    DSBarcodeFormatGS1DatabarStacked = 1 << 13,
     /**DataBar Stacked Omnidirectional*/
-   DSBarcodeFormatGS1DatabarStackedOmniDirectional = 1 << 14,
+   DSBarcodeFormatGS1DatabarStackedOmnidirectional = 1 << 14,
     /**DataBar Expanded*/
    DSBarcodeFormatGS1DatabarExpanded = 1 << 15,
     /**DataBar Expaned Stacked*/
@@ -107,7 +107,7 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    DSBarcodeFormatMatrix25 = 1L << 36,
    /**PHARMACODE*/
    DSBarcodeFormatPharmaCode = 0xC00000000,
-   /**Combined value of DSBarcodeFormatUSPSINTELLIGENTMAIL, DSBarcodeFormatPOSTNET, DSBarcodeFormatPLANET, DSBarcodeFormatAUSTRALIANPOST, DSBarcodeFormatRM4SCC.
+   /**Combined value of DSBarcodeFormatUSPSIntelligentMail, DSBarcodeFormatPostnet, DSBarcodeFormatPlanet, DSBarcodeFormatAustralianPost, DSBarcodeFormatRM4SCC.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
    DSBarcodeFormatPostalCode = 0x1F0000000000000,
    /**USPS Intelligent Mail.
@@ -118,7 +118,7 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    DSBarcodeFormatPostnet = 1 << 53,
    /**Planet.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
-   DSBarcodeFormatPlant = 1 << 54,
+   DSBarcodeFormatPlanet = 1 << 54,
    /**Australian Post.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
    DSBarcodeFormatAustralianPost = 1 << 55,
@@ -126,7 +126,7 @@ typedef NS_OPTIONS(NSUInteger , DSBarcodeFormat)
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
    DSBarcodeFormatRM4SCC = 1 << 56,
    /**Kix*/
-   DSBarcodeFormatKix = 1L << 57,
+   DSBarcodeFormatKIX = 1L << 57,
    /**Telepen*/
    DSBarcodeFormatTelepen = 1L << 41,
    /**Telepen Numeric. A variation of the Telepen format optimized for encoding numeric data only.*/
@@ -224,7 +224,7 @@ public enum BarcodeFormat : Int
    matrix25 = 1L << 36
    /**PHARMACODE*/
    pharmaCode = 0xC00000000
-   /**Combined value of DSBarcodeFormatUSPSINTELLIGENTMAIL, DSBarcodeFormatPOSTNET, DSBarcodeFormatPLANET, DSBarcodeFormatAUSTRALIANPOST, DSBarcodeFormatRM4SCC.
+   /**Combined value of DSBarcodeFormatUSPSIntelligentMail, DSBarcodeFormatPostnet, DSBarcodeFormatPlanet, DSBarcodeFormatAustralianPost, DSBarcodeFormatRM4SCC.
    When you set this barcode format, the library will automatically add LocalizationModeStatisticsPostalCode to LocalizationMode if you don't set it,*/
    postalCode = 0x1F0000000000000,
    /**USPS Intelligent Mail.

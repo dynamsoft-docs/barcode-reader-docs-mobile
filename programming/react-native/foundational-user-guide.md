@@ -68,7 +68,7 @@ For native iOS apps, we recommend [adding the SDK via Swift Package Manager (SPM
 
 ## License Activation
 
-License is configured when launching the `BarcodeScanner` via `BarcodeScanConfig`. For example:
+The license is initialized with `LicenseManager.initLicense`. For example:
 
 ```tsx
 const License = 'DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9';

@@ -34,7 +34,7 @@ keywords: BarcodeReader, api reference, iOS
     - [DSExtendedBarcodeResult]({{ site.dbr_ios_api }}auxiliary-iExtendedResult.html)
     - [DSLocalizedBarcodesElement]({{ site.dbr_ios_api }}localized-barcode-element.html)
     - [DSLocalizedBarcodesUnit]({{ site.dbr_ios_api }}localized-barcodes-unit.html)
-    - [DSScaledUpBarcodeImageUnit]({{ site.dbr_ios_api }}scaled-up-barcode-image-unit.html)
+    - [DSScaledBarcodeImageUnit]({{ site.dbr_ios_api }}scaled-up-barcode-image-unit.html)
 - Auxiliary Classes
   - [DSBarcodeReaderModule]({{ site.dbr_ios_api }}barcode-reader-module.html)
 - Enumerations

@@ -68,7 +68,7 @@ Barcode formats are specified in `BarcodeFormatIds` under `BarcodeReaderTaskSett
   "CaptureVisionTemplates": [
     {
       "ImageROIProcessingNameArray": [ "ROI_2D" ],
-      "Name": "ReadCommon2D",
+      "Name": "ReadCommon2D"
     }
   ],
   "TargetROIDefOptions": [

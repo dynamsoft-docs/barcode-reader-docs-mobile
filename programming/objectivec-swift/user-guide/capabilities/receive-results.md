@@ -77,8 +77,7 @@ The result is returned as a `CapturedResult` object when using `capture` methods
 >
 >1. 
 ```objc
-NSError *error = nil;
-DSCapturedResult *capturedResult = [self.cvr captureFromFile:@"Your file path" templateName:DSPresetTemplateReadBarcodes error:&error];
+DSCapturedResult *capturedResult = [self.cvr captureFromFile:@"Your file path" templateName:DSPresetTemplateReadBarcodes];
 DSDecodedBarcodesResult *decodedBarcodesResult = capturedResult.decodedBarcodesResult;
 for (DSBarcodeResultItem *barcodeResultItem in decodedBarcodesResult.items) {
    NSString *barcodeText = barcodeResultItem.text;

@@ -69,7 +69,7 @@ class MyApp extends StatelessWidget {
 class MyHomePage extends StatefulWidget {
   final String title;
 
-  const MyHomePage({super.key});
+  const MyHomePage({super.key, required this.title});
 
   @override
   State<MyHomePage> createState() => _MyHomePageState();
@@ -185,8 +185,8 @@ void initSdk() async {
   SimplifiedCaptureVisionSettings? settings =  await _cvr.getSimplifiedSettings(_templateName);
 
   // Set the expected barcode count to 0 when you are not sure how many barcodes you are scanning.
-  // Set the expected barcode count to 1 can maximize the barcode decoding speed.
-  settings.barcodeSettings!.expectedBarcodesCount = 0;
+  // Setting the expected barcode count to 1 can maximize the barcode decoding speed.
+  settings!.barcodeSettings!.expectedBarcodesCount = 0;
   
   // set the barcode formats to just oned and qrCode so that the library only picks up those two types
   settings.barcodeSettings!.barcodeFormatIds = EnumBarcodeFormat.oned |EnumBarcodeFormat.qrCode;

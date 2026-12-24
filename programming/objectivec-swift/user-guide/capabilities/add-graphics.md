@@ -37,7 +37,7 @@ layer.visible = NO;
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Set the visible property to true or false to control the visibility.
 layer?.visible = false
 ```
@@ -60,7 +60,7 @@ DSQuadDrawingItem *quadDrawingItem = [[DSQuadDrawingItem alloc] initWithQuad:nil
 ```
 2. 
 ```swift
-let barcodeLayer = cameraView.getDrawingLayer(DrawingLayerId.dbr)
+let barcodeLayer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 var drawingItemArrayList: [DrawingItem] = []
 let quadDrawingItem = QuadDrawingItem(quad: nil)
 drawingItemArrayList.append(quadDrawingItem)
@@ -89,9 +89,9 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Change the style of the layer.
-layer?.setDefaultStyle(DrawingStyleId.blueStroke)
+layer?.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
 
 ### Use User Defined Styles
@@ -109,14 +109,14 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 // Create a new DrawingStyle via the DrawingStyleManager.
 UIColor *tealColor = [[UIColor alloc] initWithRed:3/255.0 green:218/255.0 blue:197/255.0 alpha:1];
 UIColor *tealColorTransparent = [[UIColor alloc] initWithRed:3/255.0 green:218/255.0 blue:197/255.0 alpha:0.13];
-NSInteger style = [DSDrawingStyleManager createDrawingStyle:tealColor strokeWidth:1.0 fillColor:tealColorTransparent textColor:tealColor font:UIFontTextStyleBody];
+NSInteger style = [DSDrawingStyleManager createDrawingStyle:tealColor strokeWidth:1.0 fillColor:tealColorTransparent textColor:tealColor font:[UIFont preferredFontForTextStyle:UIFontTextStyleBody]];
 // Set the newly created DrawingStyle to the layer.
 [layer setDefaultStyle:style];
 ```
 2. 
 ```swift
 // Get the layer first.
-let layer = cameraView.getDrawingLayer(DrawingLayerId.DBR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
 let tealColor = UIColor.init(red: 3/255.0, green: 218/255.0, blue: 197/255.0, alpha: 1)
 let tealColorTransparent = UIColor.init(red: 3/255.0, green: 218/255.0, blue: 197/255.0, alpha: 0.13)

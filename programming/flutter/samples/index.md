@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # Demo and Samples
 
-All of the samples that have been created for the Dynamsoft Barcode Reader Flutter Edition are hosted in this Github repo. Feel free to use these samples as reference when building your own Flutter app.
+All of the samples that have been created for the Dynamsoft Barcode Reader Flutter Edition are hosted in this GitHub repo. Feel free to use these samples as reference when building your own Flutter app.
 
 ## Barcode Reader Samples
 

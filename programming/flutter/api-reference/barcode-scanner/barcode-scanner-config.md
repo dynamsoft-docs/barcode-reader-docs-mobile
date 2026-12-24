@@ -30,12 +30,11 @@ class BarcodeScannerConfig
 | [`isBeepEnabled`](#isbeepenabled) | *bool* |  Establishes whether a beep sound is played when a barcode is successfully detected. |
 | [`isVibrateEnabled`](#isvibrateenabled) | *bool* |  Determines if the phone will vibrate once a barcode is successfully detected. |
 | [`isCloseButtonVisible`](#isclosebuttonvisible) | *bool* | Toggles the visibility of the close button. |
-| [`isGuideFrameVisible`](#isguideframevisible) | *bool* | Indicates the visibility status of the guide frame on the display. |
 | [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *bool* | Determines the visibility status of the camera toggle button that is used to switch between the rear and front cameras.  |
-| [`scanRegion`](#scanregion) | *DMRect?* | Specifies the region that the scanner will focus on and decode barcodes from. |
+| [`scanRegion`](#scanregion) | *DSRect?* | Specifies the region that the scanner will focus on and decode barcodes from. |
 | [`isScanLaserVisible`](#isscanlaservisible) | *bool* | Enables/Disables the visibility status of the scan laser. |
 | [`isAutoZoomEnabled`](#isautozoomenabled) | *bool* | Enables/Disables the auto zoom feature of the camera. |
-| [`barcodeFormats`](#barcodeformats) | *EnumBarcodeFormat* | Defines the barcode format(s) that the BarcodeScanner instance will be able to read. |
+| [`barcodeFormats`](#barcodeformats) | *BigInt?* | Defines the barcode format(s) that the BarcodeScanner instance will be able to read. |
 | [`scanningMode`](#scanningmode) | *EnumScanningMode* | Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode. |
 | [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int* | Specifies the maximum number of consecutive stable frames to process before finishing the scan process. |
 | [`expectedBarcodesCount`](#expectedbarcodescount) | *int* | Defines the expected number of barcodes to be scanned in a single frame or image. |
@@ -132,7 +131,7 @@ final scanRegion = DSRect(left: 0.1, top: 0.4, right: 0.9, bottom: 0.6, measured
 Enables/Disables the visibility status of the scan laser. The scan laser is just a visual light bar that moves up and down to indicate that the scan process is taking place - it does not affect the performance in any way. Default is `true`.
 
 ```dart
-bool IsScanLaserVisible;
+bool isScanLaserVisible;
 ```
 
 ### isAutoZoomEnabled
@@ -140,7 +139,7 @@ bool IsScanLaserVisible;
 Enables/Disables the auto zoom feature of the camera. When enabled (true), the scanner will automatically zoom in when attempting to scan a barcode that it can vaguely localize, but not fully. Zooming in allows the library to more accurately detect the barcode. This is especially helpful in scenarios where there is some distance between the barcode and the camera. Default is `false`.
 
 ```dart
-bool IsAutoZoomEnabled;
+bool isAutoZoomEnabled;
 ```
 
 ### barcodeFormats
@@ -148,12 +147,12 @@ bool IsAutoZoomEnabled;
 Defines the barcode format(s) (represented as [`EnumBarcodeFormat`]({{ site.dcv_flutter_api }}core/enum/barcode-format.html)) that the BarcodeScanner instance will be able to read.
 
 ```dart
-EnumBarcodeFormat barcodeFormats;
+BigInt? barcodeFormats;
 ```
 
 #### Remarks
 
-In order to set multiple barcode formats, please use the `|` (OR) operator as such `barcodeFormats: EnumBarcodeFormat.BF_QR_CODE | EnumBarcodeFormat.BF_ONED,`
+In order to set multiple barcode formats, please use the `|` (OR) operator as such `barcodeFormats: EnumBarcodeFormat.qrCode | EnumBarcodeFormat.oned,`
 
 ### scanningMode
 
@@ -196,7 +195,7 @@ EnumResolution? resolution;
 ## How to use BarcodeScannerConfig
 
 ```dart
-const config = BarcodeScannerConfig(
+final config = BarcodeScannerConfig(
   
   ///The license key required to initialize the BarcodeScanner.
   license: "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", //The license string here grants a time-limited free trial which requires network connection to work.

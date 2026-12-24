@@ -34,7 +34,7 @@ keywords: BarcodeReader, api reference, Android
     - [ExtendedBarcodeResult]({{ site.dbr_android_api }}auxiliary-ExtendedResult.html)
     - [LocalizedBarcodesElement]({{ site.dbr_android_api }}localized-barcode-element.html)
     - [LocalizedBarcodesUnit]({{ site.dbr_android_api }}localized-barcodes-unit.html)
-    - [ScaledUpBarcodeImageUnit]({{ site.dbr_android_api }}scaled-up-barcode-image-unit.html)
+    - [ScaledBarcodeImageUnit]({{ site.dbr_android_api }}scaled-up-barcode-image-unit.html)
 - Auxiliary Classes
   - [BarcodeReaderModule]({{ site.dbr_android_api }}barcode-reader-module.html)
 - Enumerations

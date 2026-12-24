@@ -22,7 +22,7 @@ breadcrumbText: BarcodeScannerViewController
 >
 >1. 
 ```objc
-@interface BarcodeScannerViewController: UIViewController
+@interface DSBarcodeScannerViewController: UIViewController
 ```
 2. 
 ```swift
@@ -34,7 +34,7 @@ class BarcodeScannerViewController: UIViewController
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`config`](#config) | *DSBarcodeScannerConfig \** | Sets or returns the barcode scanner configurations. |
-| [`onScannedResult`](#onscannedresult) | *void (^)(DSBarcodeScannerConfig *)* | A property that holds a Block. The block is a callback that takes a single parameter of type `DSBarcodeScanResult` and returns no value. |
+| [`onScannedResult`](#onscannedresult) | *void (^)(DSBarcodeScanResult *)* | A property that holds a Block. The block is a callback that takes a single parameter of type `DSBarcodeScanResult` and returns no value. |
 
 ### config
 
@@ -46,7 +46,7 @@ Sets or returns the barcode scanner configurations of type [`DSBarcodeScannerCon
 >
 >1. 
 ```objc
-@property (nonatomic, strong, readwrite) DSBarcodeScannerConfig * config
+@property (nonatomic, strong, readwrite) DSBarcodeScannerConfig * config;
 ```
 2. 
 ```swift
@@ -63,7 +63,7 @@ A property that holds a Block. The block is a callback that takes a single param
 >
 >1. 
 ```objc
-@property (nonatomic, copy, readwrite) void (^)(DSBarcodeScanResult *) onScannedResult
+@property (nonatomic, copy, readwrite) void (^onScannedResult)(DSBarcodeScanResult *);
 ```
 2. 
 ```swift
@@ -103,12 +103,15 @@ var onScannedResult: ((BarcodeScanResult) -> Void)?
           switch (result.resultStatus) {
              case DSResultStatusFinished: {
                     // Add your code to do when the result status is finished.
+                    break;
              }
              case DSResultStatusCanceled: {
                     // Add your code to do when the result status is canceled.
+                    break;
              }
              case DSResultStatusException: {
                     // Add your code to do when the result status is exception.
+                    break;
              }
              default:
                     break;
@@ -150,10 +153,13 @@ class ViewController: UIViewController {
              switch result.resultStatus {
              case .finished:
                     // Add your code to do when the result status is finished.
+                    break
              case .canceled:
                     // Add your code to do when the result status is canceled.
+                    break
              case .exception:
                     // Add your code to do when the result status is exception.
+                    break
              @unknown default:
                     break
              }

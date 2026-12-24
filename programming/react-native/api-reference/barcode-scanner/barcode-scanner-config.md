@@ -30,7 +30,6 @@ interface BarcodeScanConfig
 | [`isBeepEnabled`](#isbeepenabled) | *boolean* |  Establishes whether a beep sound is played when a barcode is successfully detected. |
 | [`isVibrateEnabled`](#isvibrateenabled) | *boolean* |  Determines if the phone will vibrate once a barcode is successfully detected. |
 | [`isCloseButtonVisible`](#isclosebuttonvisible) | *boolean* | Toggles the visibility of the close button. |
-| [`isGuideFrameVisible`](#isguideframevisible) | *boolean* | Indicates the visibility status of the guide frame on the display. |
 | [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *boolean* | Determines the visibility status of the camera toggle button that is used to switch between the rear and front cameras.  |
 | [`scanRegion`](#scanregion) | *DSRect* | Specifies the region that the scanner will focus on and decode barcodes from. |
 | [`isScanLaserVisible`](#isscanlaservisible) | *boolean* | Enables/Disables the visibility status of the scan laser. |
@@ -149,7 +148,7 @@ In order to set multiple barcode formats, please use the `|` (OR) operator as su
 
 ### scanningMode
 
-Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode (represented as a [`EnumScanningMode`](enum/scanning-mode.md)). `EnumScanningMode.single` means that the scanner can recognize only one barcode at a time. `EnumScanningMode.multiple` allows for continuous scanning and for the scanner to recognize multiple barcodes in a single frame. Default value is `EnumScanningMode.single`.
+Determines whether the Barcode Scanner will be operating in single-scan or multiple-scan mode (represented as a [`EnumScanningMode`](enum/scanning-mode.md)). `EnumScanningMode.SM_SINGLE` means that the scanner can recognize only one barcode at a time. `EnumScanningMode.SM_MULTIPLE` allows for continuous scanning and for the scanner to recognize multiple barcodes in a single frame. Default value is `EnumScanningMode.single`.
 
 ```tsx
 scanningMode?: EnumScanningMode;

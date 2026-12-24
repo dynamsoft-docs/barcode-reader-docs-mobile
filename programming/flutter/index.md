@@ -47,7 +47,7 @@ Furthermore, DBR provides a powerful parameter system in order to cope with vari
 
 ### Samples
 
-* [Github Samples Repo](https://github.com/dynamsoft/barcode-reader-flutter-samples){:target="_blank"}
+* [GitHub Samples Repo](https://github.com/dynamsoft/barcode-reader-flutter-samples){:target="_blank"}
 
 ### API Reference
 

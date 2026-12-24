@@ -35,7 +35,7 @@ In this section, let's create a **HelloWorld** app for reading barcodes from cam
 
 2. Select **iOS > App** for your application.
 
-3. Input your product name (DBRHelloworld), interface (StoryBoard) and select the language (Objective-C/Swift).
+3. Input your product name (DBRHelloworld), interface (Storyboard) and select the language (Objective-C/Swift).
 
 4. Click on the **Next** button and select the location to save the project.
 
@@ -89,10 +89,10 @@ Dynamsoft Barcode Reader needs a valid license to work.
    2. 
    ```swift
    import DynamsoftCaptureVisionBundle
-   class ViewController: UIViewController, LicenseVerificationListener
+   class ViewController: UIViewController, LicenseVerificationListener {}
    ```
 
-2. Add the following code to initialize the license in method `application:didFinishLaunchingWithOptions:` and receive the callback message :
+2. Add the following code to initialize the license in a `setLicense` method and receive the callback message:
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
@@ -351,16 +351,16 @@ override func viewWillDisappear(_ animated: Bool) {
 
 ### Step 7: Configure Camera Permissions
 
-Add **Privacy - Camera Usage Description** to the `info.plist` of your project to request camera permission. An easy way to do this is to access your project settings, go to *Info* and then add this Privacy property to the iOS target properties list.
+Add **Privacy - Camera Usage Description** to the `Info.plist` of your project to request camera permission. An easy way to do this is to access your project settings, go to *Info* and then add this Privacy property to the iOS target properties list.
 
 ### Step 8: Additional Steps for iOS 12 or Lower Versions
 
 If your iOS version is less than 13, please follow these additional steps:
 
 1. Remove the methods `application:didDiscardSceneSessions:` and `application:configurationForConnectingSceneSession:options:` from your `AppDelegate` file.
-2. Remove the `SceneDelegate.Swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
-3. Remove the `Application Scene Manifest` from your info.plist file.
-4. Declare the window in your `AppDelegate.Swift` file (`AppDelegate.h` for Objective-C).
+2. Remove the `SceneDelegate.swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
+3. Remove the `Application Scene Manifest` from your Info.plist file.
+4. Declare the window in your `AppDelegate.swift` file (`AppDelegate.h` for Objective-C).
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
@@ -405,7 +405,7 @@ deinit
 
 ### Step 10: Run the Project
 
-1. Select the device that you want to run your app on. **Please note that you will require a physical device to run the application on.** If you run the app on a simulator, you will experience some errors at runtime as a physical camera component is required. *If you have an M1 Macbook (or a later model) you can run the app on your Macbook directly as it has the same architecture as your iPhone/iPad.*
+1. Select the device that you want to run your app on. **Please note that you will require a physical device to run the application on.** If you run the app on a simulator, you will experience some errors at runtime as a physical camera component is required. *If you have an M1 MacBook (or a later model) you can run the app on your MacBook directly as it has the same architecture as your iPhone/iPad.*
 2. Run the project, then your app will be installed on your device.
 
 You can download the complete source code here:

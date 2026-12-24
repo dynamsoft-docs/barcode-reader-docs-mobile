@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: ScaledUpBarcodeImageUnit Class - Dynamsoft Barcode Reader Android Edition
-description: ScaledUpBarcodeImageUnit class of Dynamsoft Barcode Reader Android represents a unit that contains scaled up barcode image. It inherits from the IntermediateResultUnit class.
-keywords: GetImageData, ScaledUpBarcodeImageUnit, api reference
+title: ScaledBarcodeImageUnit Class - Dynamsoft Barcode Reader Android Edition
+description: ScaledBarcodeImageUnit class of Dynamsoft Barcode Reader Android represents a unit that contains scaled up barcode image. It inherits from the IntermediateResultUnit class.
+keywords: GetImageData, ScaledBarcodeImageUnit, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
-breadcrumbText: ScaledUpBarcodeImageUnit
+breadcrumbText: ScaledBarcodeImageUnit
 ---
 
-# ScaledUpBarcodeImageUnit Class
+# ScaledBarcodeImageUnit Class
 
-`ScaledUpBarcodeImageUnit` extends the [`IntermediateResultUnit`]({{ site.dcvb_android_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains a scaled-up barcode image.
+`ScaledBarcodeImageUnit` extends the [`IntermediateResultUnit`]({{ site.dcvb_android_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains a scaled-up barcode image.
 
 ## Definition
 
@@ -19,7 +19,7 @@ breadcrumbText: ScaledUpBarcodeImageUnit
 *Namespace:* com.dynamsoft.dbr.intermediate_results
 
 ```java
-class ScaledUpBarcodeImageUnit extends IntermediateResultUnit
+class ScaledBarcodeImageUnit extends IntermediateResultUnit
 ```
 
 ## Methods

@@ -70,7 +70,7 @@ int ErrorCorrectionLevel { get; }
 Indicates whether the left row indicator of the PDF417 code exists. If the value is `true`, the PDF417 barcode has the left row indicator. Otherwise, it does not have the left row indicator. The left row indicator is used to denote the start of a new row in the barcode.
 
 ```csharp
-bool hasLeftRowIndicator { get; }
+bool HasLeftRowIndicator { get; }
 ```
 
 ### HasRightRowIndicator
@@ -78,5 +78,5 @@ bool hasLeftRowIndicator { get; }
 Indicates whether the right row indicator of the PDF417 code exists. If the value is `true`, the PDF417 barcode has the right row indicator. Otherwise, it does not have the right row indicator. The right row indicator is used to denote the end of a row in the barcode.
 
 ```csharp
-bool hasRightRowIndicator { get; }
+bool HasRightRowIndicator { get; }
 ```

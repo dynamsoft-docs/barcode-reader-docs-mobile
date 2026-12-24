@@ -103,7 +103,7 @@ Define a single ROI:
                "FirstPoint" : [ 15, 30 ],
                "SecondPoint" : [ 85, 30 ],
                "ThirdPoint" : [ 85, 70 ],
-               "FourthPoint" : [ 15, 70 ],
+               "FourthPoint" : [ 15, 70 ]
             }
          }
       }

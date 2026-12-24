@@ -178,10 +178,10 @@ View the [installation section](#installation) on how to add the library.
            <Label
                Grid.Row="1"
                x:Name="label"
-               Text="Click button to Scan a Barcode"
+               Text="Click the button to scan a barcode"
                Style="{StaticResource SubHeadline}"
                SemanticProperties.HeadingLevel="Level2"
-               SemanticProperties.Description="Click button to Scan a Barcode"
+               SemanticProperties.Description="Click the button to scan a barcode"
                HorizontalOptions="Center"
                VerticalOptions="Center" />
    
@@ -189,7 +189,7 @@ View the [installation section](#installation) on how to add the library.
                Grid.Row="2"
                x:Name="ScanBtn"
                Text="Scan a Barcode"
-               SemanticProperties.Hint="Click button to Scan a Barcode"
+               SemanticProperties.Hint="Click the button to scan a barcode"
                Clicked="OnScanBarcode"
                HorizontalOptions="Center"
                VerticalOptions="Start"

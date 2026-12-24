@@ -192,7 +192,7 @@ enum EnumResultStatus {
 class DriverLicenseScanResult {
   // Represents whether the result was produced successfully, if the scan operation was cancelled, or if an error occurred during the scanning process.
   EnumResultStatus resultStatus;
-  // When the resultStatus is "exception". You will receive the error message here. 
+  // When the resultStatus is "error", you will receive the error message here. 
   String? errorString = "";
   // A DriverLicenseData object that represents the parsed information as different string fields. Created from a ParsedResultItem.
   DriverLicenseData? data;
@@ -260,7 +260,7 @@ class DriverLicenseData {
     var data = DriverLicenseData(documentType: codeType);
     if(codeType == 'AAMVA_DL_ID') {
       data.name = parsedFields['fullName']?.value ??
-          "${parsedFields['givenName']?.value ?? parsedFields['givenName']?.value ??""} ${parsedFields['lastName']?.value ?? ''}";
+          "${parsedFields['givenName']?.value ?? parsedFields['firstName']?.value ??""} ${parsedFields['lastName']?.value ?? ''}";
       data.city = parsedFields['city']?.value;
       data.state = parsedFields['jurisdictionCode']?.value;
       data.address = "${parsedFields['street_1']?.value??""} ${parsedFields['street_2']?.value??""}";

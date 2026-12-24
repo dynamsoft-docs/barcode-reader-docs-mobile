@@ -26,7 +26,7 @@ class BarcodeScanResult
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`barcodes`](#barcodes) | *List\<BarcodeResultItem\>* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
-| [`status`](#status) | [*EnumResultStatus*](enum/result-status.md) | Represents the result status, which can be finished, canceled or exception. |
+| [`resultStatus`](#resultstatus) | [*EnumResultStatus*](enum/result-status.md) | Represents the result status, which can be finished, canceled or exception. |
 | [`errorCode`](#errorcode) | *int* | Represents the error code should something go wrong during the barcode scanning process. |
 | [`errorString`](#errorstring) | *string* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
 
@@ -42,7 +42,7 @@ barcodes?: BarcodeResultItem[]
 
 Each individual decoded barcode comes out as a [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md), which is part of the Foundational Capture Vision API.
 
-### status
+### resultStatus
 
 Represents the status of the result, which can be finished, canceled or exception.
 

@@ -48,7 +48,7 @@ BarcodeResultItem[]? Barcodes {get; set;}
 Represents the status of the result, which can be finished, canceled or exception.
 
 ```csharp
-EnumResultStatus ResultStatus {get; set;};
+EnumResultStatus ResultStatus {get; set;}
 ```
 
 - `Finished`: The barcode scanning is finished.
@@ -60,7 +60,7 @@ EnumResultStatus ResultStatus {get; set;};
 Represents the error code should something go wrong during the barcode scanning process.
 
 ```csharp
-int ErrorCode {get; set;};
+int ErrorCode {get; set;}
 ```
 
 ### ErrorString
@@ -68,5 +68,5 @@ int ErrorCode {get; set;};
 Represents the error message associated with the error code should something go wrong during the barcode scanning process.
 
 ```csharp
-string? ErrorString {get; set;};
+string? ErrorString {get; set;}
 ```

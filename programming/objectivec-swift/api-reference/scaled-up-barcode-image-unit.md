@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: DSScaledUpBarcodeImageUnit Class - Dynamsoft Barcode Reader iOS Edition
-description: DSScaledUpBarcodeImageUnit class of Dynamsoft Barcode Reader iOS represents a unit that contains scaled up barcode image. It inherits from the DSIntermediateResultUnit class.
-keywords: GetImageData, DSScaledUpBarcodeImageUnit, api reference
+title: DSScaledBarcodeImageUnit Class - Dynamsoft Barcode Reader iOS Edition
+description: DSScaledBarcodeImageUnit class of Dynamsoft Barcode Reader iOS represents a unit that contains scaled up barcode image. It inherits from the DSIntermediateResultUnit class.
+keywords: GetImageData, DSScaledBarcodeImageUnit, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
-breadcrumbText: DSScaledUpBarcodeImageUnit
+breadcrumbText: DSScaledBarcodeImageUnit
 ---
 
-# DSScaledUpBarcodeImageUnit Class
+# DSScaledBarcodeImageUnit Class
 
-`DSScaledUpBarcodeImageUnit` extends the [`DSIntermediateResultUnit`]({{ site.dcvb_ios_api }}core/intermediate-results/intermediate-result-unit.html) that represents a unit which contains a scaled-up barcode image.
+`DSScaledBarcodeImageUnit` extends the [`DSIntermediateResultUnit`]({{ site.dcvb_ios_api }}core/intermediate-results/intermediate-result-unit.html) that represents a unit which contains a scaled-up barcode image.
 
 ## Definition
 
@@ -22,11 +22,11 @@ breadcrumbText: DSScaledUpBarcodeImageUnit
 >
 >1. 
 ```objc
-@interface DSScaledUpBarcodeImageUnit: DSIntermediateResultUnit
+@interface DSScaledBarcodeImageUnit: DSIntermediateResultUnit
 ```
 2. 
 ```swift
-class ScaledUpBarcodeImageUnit: DSIntermediateResultUnit
+class ScaledBarcodeImageUnit: DSIntermediateResultUnit
 ```
 
 ## Methods

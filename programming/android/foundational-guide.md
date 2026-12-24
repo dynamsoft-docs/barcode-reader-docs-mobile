@@ -381,7 +381,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    ```kotlin
    import com.dynamsoft.cvr.EnumPresetTemplate
    import com.dynamsoft.dce.CameraEnhancerException
-   public class MainActivity extends AppCompatActivity {
+   class MainActivityKt : AppCompatActivity() {
       ...
       public override fun onResume() {
              // Start video barcode reading

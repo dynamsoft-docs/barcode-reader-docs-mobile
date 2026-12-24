@@ -19,7 +19,7 @@ breadcrumbText: BarcodeScanner
 *Namespace:* Dynamsoft.BarcodeReaderBundle.Maui
 
 ```csharp
-class BarcodeScanner extends AppCompat
+class BarcodeScanner
 ```
 
 ## Start

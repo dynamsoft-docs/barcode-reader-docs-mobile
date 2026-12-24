@@ -29,7 +29,7 @@ try {
 2. 
 ```kotlin
 val cameraView = findViewById<CameraView>(R.id.camera_view)
-val mCamera = CameraEnhancer(this)
+val mCamera = CameraEnhancer(cameraView, this)
 mCamera.scanRegion = DSRect(0.15f, 0.25f, 0.85f, 0.65f, true)
 ```
 
@@ -66,7 +66,7 @@ try {
 ```
 2. 
 ```kotlin
-val mRouter: CaptureVisionRouter? = CaptureVisionRouter()
+val mRouter = CaptureVisionRouter()
 try {
    val captureVisionSettings = mRouter.getSimplifiedSettings(EnumPresetTemplate.PT_READ_BARCODES)
    val roiQuad = Quadrilateral()
@@ -105,7 +105,7 @@ Define a single ROI:
                "FirstPoint" : [ 15, 30 ],
                "SecondPoint" : [ 85, 30 ],
                "ThirdPoint" : [ 85, 70 ],
-               "FourthPoint" : [ 15, 70 ],
+               "FourthPoint" : [ 15, 70 ]
             }
          }
       }

@@ -22,7 +22,7 @@ Here is an implementation of the [`onDecodedBarcodesReceived`]({{ site.dcv_flutt
 ```dart
 ..onDecodedBarcodesReceived = (DecodedBarcodesResult result) async {
       if (result.items?.isNotEmpty ?? false) {
-        final intManager = CaptureVisionRouter.getIntermediateResultManager();
+        final intManager = _cvr.getIntermediateResultManager();
         final originalImage = await intManager.getOriginalImage(result.originalImageHashId);
         if (originalImage != null){
           print(originalImage.format); // verify that it is output in colour

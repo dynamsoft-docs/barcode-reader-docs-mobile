@@ -246,10 +246,10 @@ This page helps you modify the barcode results when non-printable characters exi
 
 You always get 2 values that stand for the barcode decoding result from the `BarcodeResultItem` object:
 
-- `barcodeBytes`
-- `barcodeText`
+- `bytes`
+- `text`
 
-Since `barcodeText` is a string value that generated from the `barcodeBytes`, is might be decoded into different characters based on different character encoding formats. When there exists a non-printable ASCII value (0 ~ 31 or 127) in the `barcodeBytes` array, the value is decoded into a messy code. Currently, the library doesn't provide methods to remove the non-printable characters nor convert them into printable characters, you have to add your own code to recognize the non-printable characters and replace or remove them. The following code snippet is an example for how to create a method for processing the `barcodeBytes` into a string you want.
+Since `text` is a string value that is generated from the `bytes`, it might be decoded into different characters based on different character encoding formats. When there exists a non-printable ASCII value (0 ~ 31 or 127) in the `bytes` array, the value is decoded into a messy code. Currently, the library doesn't provide methods to remove the non-printable characters nor convert them into printable characters, you have to add your own code to recognize the non-printable characters and replace or remove them. The following code snippet is an example for how to create a method for processing the `bytes` into a string you want.
 
 **Code Snippet**
 
@@ -269,7 +269,7 @@ typedef NS_ENUM(NSInteger,EnumResultProcessMode)
 - (void)onDecodedBarcodesReceived:(DSDecodedBarcodesResult *)result {
     if (result.items.count > 0) {
         for (DSBarcodeResultItem *item in result.items) {
-            NSString *modifiedBarcodeText = [self processResult:item.bytes mode:RPM_CONVERT isBreaklineKept:NO];
+            NSString *modifiedBarcodeText = [self processBarcodeBytes:item.bytes mode:RPM_CONVERT isBreaklineKept:NO];
             msgText = [msgText stringByAppendingString:[NSString stringWithFormat:@"\nFormat: %@\nText: %@\n", item.formatString, modifiedBarcodeText]];
         }
     }
@@ -292,7 +292,7 @@ typedef NS_ENUM(NSInteger,EnumResultProcessMode)
         }
         else if (mode == RPM_CONVERT){
             NSNumber *keyValue = [[NSNumber alloc] initWithInt:(int)barcodeByteChar[i]];
-            NSString *nextString = [_charValueToStringDict objectForKey:@2];
+            NSString *nextString = [_charValueToStringDict objectForKey:keyValue];
             processedText = [processedText stringByAppendingString:nextString];
         }
     }
@@ -310,7 +310,7 @@ func onDecodedBarcodesReceived(_ result: DecodedBarcodesResult) {
     if let items = result.items, items.count > 0 {
         for item in items {
             let processedBarcodeText = processBarcodeBytes(byte: item.bytes, processMode: EnumResultProcessMode.convert, isKeep: true)
-            item.barcodeText = processedBarcodeText
+            print(processedBarcodeText)
         }
     }
 }

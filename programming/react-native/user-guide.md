@@ -189,9 +189,9 @@ You can configure the `BarcodeScanner` by setting the following properties in th
     scanRegion: {top: 0.35, bottom: 0.65, left: 0.15, right: 0.85, measuredInPercentage: true}, 
     /** Set to true to display the torch button, enabling users to turn the flashlight on/off. Default is true.*/
     isTorchButtonVisible: true,
-    /** Enable the beep sound, or false to disable it. Default is false. */
+    /** Set to true to enable the beep sound, or false to disable it. Default is false. */
     isBeepEnabled: false,
-    /** Enable the vibration, or false to disable it. Default is false. */
+    /** Set to true to enable vibration, or false to disable it. Default is false. */
     isVibrateEnabled: false,
     /** Automatically zoom in to improve barcode detection. Default is false. */
     isAutoZoomEnabled: false,

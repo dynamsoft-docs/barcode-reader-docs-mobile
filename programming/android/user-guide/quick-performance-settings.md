@@ -148,11 +148,7 @@ try {
 Use DCE to set the zoom factor:
 
 ```java
-try {
-   dce.setZoomFactor(2.5f);
-} catch (CameraEnhancerException e) {
-   e.printStackTrace();
-}
+dce.setZoomFactor(2.5f);
 ```
 
 ## How to Improve the Speed
@@ -161,7 +157,7 @@ You can use the following attempts to speed up the barcode decoding:
 
 * Set a Region Of Interest (ROI). [Read more about how to set up ROI.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
 * Scale down the image. [Read more about how to scale down the image.]({{ site.features }}barcode-scan-region-mobile.html?lang=android).
-* Reduce the timeout. Configure the [barcodeSettings.timeout]({{ site.dbr_android_api }}simplified-barcode-reader-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
+* Reduce the timeout. Configure the [timeout]({{ site.dcvb_android_api }}capture-vision-router/auxiliary-classes/simplified-capture-vision-settings.html) parameter of `SimplifiedCaptureVisionSettings` or update it via the template.
 * Reduce the complexity of your barcode decoding template. For example reduce the `LocalizationModes` or the `DeblurModes`.
 
 > How to use the `SimplifiedCaptureVisionSettings` and the template is introduced above in the [Enhance Barcode Localization](#enhance-barcode-localization) section. Please reference the above documents.

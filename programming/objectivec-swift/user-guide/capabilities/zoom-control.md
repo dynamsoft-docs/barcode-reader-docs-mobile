@@ -30,11 +30,11 @@ Enable auto-zoom so the camera can zoom in automatically.
 >
 >1. 
 ```objc
-[self.dce enableEnhancedFeatures:DSEnhancedFeaturesAutoZoom];
+[self.dce enableEnhancedFeatures:DSEnhancedFeatureAutoZoom];
 ```
 2. 
 ```swift
-dce.enableEnhancedFeatures(EnhancedFeatures.autoZoom)
+dce.enableEnhancedFeatures(EnhancedFeature.autoZoom)
 ```
 
 **Related API**

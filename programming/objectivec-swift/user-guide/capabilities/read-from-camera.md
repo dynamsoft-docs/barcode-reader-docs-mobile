@@ -71,7 +71,7 @@ Follow these three steps to read barcodes from the camera:
 To use another camera source, complete the following steps so the library can process the input:
 
 1. Receive the camera input.
-2. Convert the raw camera input to a `com.dynamsoft.core.basic_structures.ImageData` object.
+2. Convert the raw camera input to a `DSImageData` object.
 3. Use `addImageToBuffer` to add the `ImageData` object to the buffer. 
 
 ## Result Receiver

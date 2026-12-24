@@ -76,13 +76,13 @@ There are two ways in which you can include the `dynamsoftbarcodereaderbundle` l
    >1. 
    ```groovy
    dependencies {
-      implementation 'com.dynamsoft:barcodereaderbundle:11.6.5000'
+      implementation 'com.dynamsoft:barcodereaderbundle:11.6.6000'
    }
    ```
    2. 
    ```kotlin
    dependencies {
-      implementation("com.dynamsoft:barcodereaderbundle:11.6.5000")
+      implementation("com.dynamsoft:barcodereaderbundle:11.6.6000")
    }
    ```
 
@@ -265,7 +265,7 @@ public class MainActivity extends AppCompatActivity {
    private ActivityResultLauncher<BarcodeScannerConfig> launcher;
           @Override
           protected void onCreate(@Nullable Bundle savedInstanceState) {
-          /* <CONTINUATION OF THE CODE FROM STEP 3> */
+          /* <CONTINUATION OF THE CODE FROM STEP 4> */
           launcher = registerForActivityResult(new BarcodeScannerActivity.ResultContract(), result -> {
              if (result.getResultStatus() == BarcodeScanResult.EnumResultStatus.RS_FINISHED && result.getBarcodes() != null) {
                 String content = "Result: format: " + result.getBarcodes()[0].getFormatString() + "\n" + "content: "
@@ -318,12 +318,12 @@ This next step, although optional, is highly recommended to help achieve a more 
 >
 >1. 
 ```java
-import com.dynamsoft.dbr.EnumBarcodeFormat
+import com.dynamsoft.dbr.EnumBarcodeFormat;
 public class MainActivity extends AppCompatActivity {
    private ActivityResultLauncher<BarcodeScannerConfig> launcher;
    @Override
    protected void onCreate(@Nullable Bundle savedInstanceState) {
-          /* CONTINUATION OF THE CODE FROM STEP 3 */
+          /* CONTINUATION OF THE CODE FROM STEP 4 */
           BarcodeScannerConfig config = new BarcodeScannerConfig();
           config.setLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
           // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
@@ -340,7 +340,7 @@ public class MainActivity extends AppCompatActivity {
           config.setCloseButtonVisible(true);
           // The following code controls whether to display the scan laser.
           config.setScanLaserVisible(true);
-          /* CONTINUATION OF THE CODE FROM STEP 4 */
+          /* CONTINUATION OF THE CODE FROM STEP 5 */
    }
 }
 ```
@@ -350,7 +350,7 @@ import com.dynamsoft.dbr.EnumBarcodeFormat
 class MainActivity : AppCompatActivity() {
    private lateinit var launcher: ActivityResultLauncher<BarcodeScannerConfig>
    override fun onCreate(savedInstanceState: Bundle?) {
-          /* CONTINUATION OF THE CODE FROM STEP 3 */
+          /* CONTINUATION OF THE CODE FROM STEP 4 */
           val config = BarcodeScannerConfig().apply {
              license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
              // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
@@ -370,7 +370,7 @@ class MainActivity : AppCompatActivity() {
              // Add the following line if you want the camera to auto-zoom when the barcode is far away.
              isAutoZoomEnabled = true
           }
-          /* CONTINUATION OF THE CODE FROM STEP 4 */
+          /* CONTINUATION OF THE CODE FROM STEP 5 */
    }
 }
 ```

@@ -23,7 +23,7 @@ noTitleIndex: true
          "AAMVA_DL_ID_WITH_MAG_STRIPE",
          "SOUTH_AFRICA_DL"
        ]
-     },
+     }
    ]
    ```
 
@@ -41,7 +41,7 @@ noTitleIndex: true
        "TaskSettingNameArray": [
          "parse-drivers-license"
        ]
-     },
+     }
    ]
    ```
 

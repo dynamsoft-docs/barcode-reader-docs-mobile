@@ -19,10 +19,10 @@ needAutoGenerateSidebar: true
 The `capture` methods of the `CaptureVisionRouter` class are designed to process a single image.
 
 ```objc
-- (DSCapturedResult *)captureFromFile:(NSString *)filePath templateName:(NSString *)templateName error:(NSError **)error;
-- (DSCapturedResult *)captureFromFileBytes:(NSData *)fileBytes templateName:(NSString *)templateName error:(NSError **)error;
-- (DSCapturedResult *)captureFromImage:(UIImage *)image templateName:(NSString *)templateName error:(NSError **)error;
-- (DSCapturedResult *)captureFromBuffer:(NSData *)buffer width:(NSInteger)width height:(NSInteger)height stride:(NSInteger)stride format:(DSImagePixelFormat)format orientation:(NSInteger)orientation templateName:(NSString *)templateName error:(NSError **)error;
+- (DSCapturedResult *)captureFromFile:(NSString *)file templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromFileBytes:(NSData *)fileBytes templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromImage:(UIImage *)image templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromBuffer:(DSImageData *)buffer templateName:(NSString *)templateName;
 ```
 
 ## Supported Image Types
@@ -32,7 +32,7 @@ The following image input types are supported:
 1. An image specified by file path.
 2. An image in memory (file bytes).
 3. `UIImage`
-4. [com.dynamsoft.core.basic_structures.ImageData]({{ site.dcvb_ios_api }}core/basic-structures/image-data.html)
+4. [`DSImageData`]({{ site.dcvb_ios_api }}core/basic-structures/image-data.html)
 
 > [!Note]
 > When decoding with a file path, provide the full file path, including the extension. Supported extensions are ".bmp", ".jpg", ".png", ".gif", and single-page ".tiff".
@@ -43,7 +43,7 @@ When using a `capture` method, `templateName` is required. You can specify eithe
 
 ### Use a Preset Template
 
-`EnumPresetTemplate.PT_READ_BARCODES_READ_RATE_FIRST` is recommended when processing an image.
+`DSPresetTemplateReadBarcodesReadRateFirst` is recommended when processing an image.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

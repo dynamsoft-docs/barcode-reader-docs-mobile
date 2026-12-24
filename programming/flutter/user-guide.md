@@ -87,18 +87,16 @@ class _MyHomePageState extends State<MyHomePage> {
     );
     BarcodeScanResult result = await BarcodeScanner.launch(config);
 
-    if(result.status == EnumResultStatus.finished){
-      setState(() {
-        if (result.status == EnumResultStatus.canceled) {
-          _displayString = "Scan canceled";
-        } else if (result.status == EnumResultStatus.exception) {
-          _displayString = "ErrorCode: ${result.errorCode}\n\nErrorString: ${result.errorMessage}";
-        } else {
-          var barcode = result.barcodes![0];
-          _displayString = "Format: ${barcode!.formatString}\nText: ${barcode.text}";
-        }
-      });
-    }
+    setState(() {
+      if (result.status == EnumResultStatus.canceled) {
+        _displayString = "Scan canceled";
+      } else if (result.status == EnumResultStatus.exception) {
+        _displayString = "ErrorCode: ${result.errorCode}\n\nErrorString: ${result.errorMessage}";
+      } else {
+        var barcode = result.barcodes![0];
+        _displayString = "Format: ${barcode.formatString}\nText: ${barcode.text}";
+      }
+    });
   }
 
   @override
@@ -136,12 +134,12 @@ class _MyHomePageState extends State<MyHomePage> {
 Also see it in the [BarcodeScanResult](api-reference/barcode-scanner/barcode-scan-result.md) section of API References.
 
 `BarcodeScanResult` structure:
-- resultStatus: The status of the barcode result, of type `EnumResultStatus`.
+- status: The status of the barcode result, of type `EnumResultStatus`.
   - finished: The barcode scan was successful.
   - canceled: The barcode scanning activity is closed before the process is finished.
   - exception: Failed to start barcode scanning or an error occurs when scanning the barcodes.
 - errorCode: The error code indicates if something went wrong during the barcode scanning process (0 means no error).
-- errorString: The error message associated with the error code if an error occurs during barcode scanning process.
+- errorMessage: The error message associated with the error code if an error occurs during barcode scanning process.
 - barcodes: An array of `BarcodeResultItem`.
 
 ### Configuring the BarcodeScanner (Optional)
@@ -154,7 +152,7 @@ var config = BarcodeScannerConfig(
   scanningMode: EnumScanningMode.single,
   ///Defines the barcode formats.
   ///For example: set the target barcode formats to OneD and QR.
-  /// You have to 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart' to use the EnumBarcodeFormat.
+  /// You have to import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart' to use the EnumBarcodeFormat.
   barcodeFormats: EnumBarcodeFormat.oned | EnumBarcodeFormat.qrCode,
   ///Defines the scanning area as a DSRect object where barcodes will be detected.
   ///Only the barcodes located within this defined region will be processed. 

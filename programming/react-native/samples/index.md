@@ -9,7 +9,7 @@ noTitleIndex: true
 
 # Demo and Samples
 
-All of the samples that have been created for the Dynamsoft Barcode Reader React Native Edition are hosted in this Github repo. Feel free to use these samples as reference when building your own React Native app.
+All of the samples that have been created for the Dynamsoft Barcode Reader React Native Edition are hosted in this GitHub repo. Feel free to use these samples as reference when building your own React Native app.
 
 ## Barcode Reader Samples
 

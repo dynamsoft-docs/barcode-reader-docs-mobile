@@ -28,7 +28,7 @@ class BarcodeScanResult
 | [`barcodes`](#barcodes) | *List\<BarcodeResultItem\>* | Represents all the decoded barcodes in a list of [`BarcodeResultItem`](../barcode-reader/barcode-result-item.md). |
 | [`status`](#status) | [*EnumResultStatus*](enum/result-status.md) | Represents the result status, which can be finished, canceled or exception. |
 | [`errorCode`](#errorcode) | *int* | Represents the error code should something go wrong during the barcode scanning process. |
-| [`errorString`](#errorstring) | *string* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
+| [`errorMessage`](#errormessage) | *string* | Represents the error message associated with the error code should something go wrong during the barcode scanning process. |
 
 ### barcodes
 
@@ -47,7 +47,7 @@ Each individual decoded barcode comes out as a [`BarcodeResultItem`](../barcode-
 Represents the status of the result, which can be finished, canceled or exception.
 
 ```dart
-EnumResultStatus resultStatus;
+EnumResultStatus status;
 ```
 
 **Remarks**
@@ -64,10 +64,10 @@ Represents the error code should something go wrong during the barcode scanning 
 int? errorCode;
 ```
 
-### errorString
+### errorMessage
 
 Represents the error message associated with the error code should something go wrong during the barcode scanning process. In this case, the result status is `EnumResultStatus.exception`.
 
 ```dart
-String? errorString;
+String? errorMessage;
 ```

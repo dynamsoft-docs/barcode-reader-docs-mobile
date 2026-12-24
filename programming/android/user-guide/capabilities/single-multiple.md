@@ -41,7 +41,7 @@ val mRouter: CaptureVisionRouter? = CaptureVisionRouter()
 try {
    val simplifiedCaptureVisionSettings = mRouter?.getSimplifiedSettings(EnumPresetTemplate.PT_READ_BARCODES)
    val simplifiedBarcodeReaderSettings = simplifiedCaptureVisionSettings?.barcodeSettings
-   simplifiedBarcodeReaderSettings.expectedBarcodesCount = 1
+   simplifiedBarcodeReaderSettings!!.expectedBarcodesCount = 1
    mRouter?.updateSettings(EnumPresetTemplate.PT_READ_BARCODES, simplifiedCaptureVisionSettings)
 } catch (e: CaptureVisionRouterException) {
    throw RuntimeException(e)
@@ -65,7 +65,7 @@ Use max overlapping feature of multi-frame cross filter to improve the stability
 ```java
 CaptureVisionRouter mRouter = new CaptureVisionRouter();
 MultiFrameResultCrossFilter filter = new MultiFrameResultCrossFilter();
-// Default value of MaxOverlapingFrames is 5. Increase the number if you want to further improve the stability.
+// Default value of MaxOverlappingFrames is 5. Increase the number if you want to further improve the stability.
 filter.setMaxOverlappingFrames(EnumCapturedResultItemType.CRIT_BARCODE, 10);
 filter.enableLatestOverlapping(EnumCapturedResultItemType.CRIT_BARCODE, true);
 mRouter.addResultFilter(filter);
@@ -74,7 +74,7 @@ mRouter.addResultFilter(filter);
 ```kotlin
 val mRouter: CaptureVisionRouter? = CaptureVisionRouter()
 val filter: MultiFrameResultCrossFilter = MultiFrameResultCrossFilter()
-// Default value of MaxOverlapingFrames is 5. Increase the number if you want to further improve the stability.
+// Default value of MaxOverlappingFrames is 5. Increase the number if you want to further improve the stability.
 filter.setMaxOverlappingFrames(EnumCapturedResultItemType.CRIT_BARCODE, 10)
 filter.enableLatestOverlapping(EnumCapturedResultItemType.CRIT_BARCODE, true)
 mRouter?.addResultFilter(filter)

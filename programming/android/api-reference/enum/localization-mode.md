@@ -37,8 +37,6 @@ public @interface EnumLocalizationMode {
    public static final int LM_ONED_FAST_SCAN = 256;
    /**Skips localization. */
    public static final int LM_SKIP = 0;
-   /**Reserved setting for localization mode. */
-   public static final int LM_REV = 2147483648;
    /**Localizes barcodes with deep neural network algorithm. */
    public static final int LM_NEURAL_NETWORK = 0x200;
    /**Placeholder value with no functional meaning.*/

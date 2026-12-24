@@ -217,7 +217,7 @@ Template and Settings Management:
 | `PublicRuntimeSettings.barcodeFormatIds` | `SimplifiedBarcodeReaderSettings.barcodeFormatIds` |
 | `PublicRuntimeSettings.barcodeFormatIds_2` | `SimplifiedBarcodeReaderSettings.barcodeFormatIds` |
 | `PublicRuntimeSettings.deblurModes` | `SimplifiedBarcodeReaderSettings.deblurModes` |
-| `PublicRuntimeSettings.deblurLevel` | **Not available**, use `SimplifiedBarcodeReaderSettings.deblurLevel`. |
+| `PublicRuntimeSettings.deblurLevel` | **Not available**, use `SimplifiedBarcodeReaderSettings.deblurModes`. |
 | `PublicRuntimeSettings.maxAlgorithmThreadCount` | `SimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
 | `FurtherModes.grayscaleTransformationModes` | `SimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
 | `FurtherModes.imagePreprocessingModes` | `SimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |

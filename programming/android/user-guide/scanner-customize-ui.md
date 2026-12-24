@@ -41,7 +41,7 @@ BarcodeScanner provides a set of UI elements that can be easily customized.
 >1. 
 ```java
 BarcodeScannerConfig config = new BarcodeScannerConfig();
-// Margin left 15%, margin top 30%, margin right 85%, margin bottom 70%
+// Margin left 15%, margin top 25%, margin right 85%, margin bottom 65%
 config.setScanRegion(new DSRect(0.15f, 0.25f, 0.85f, 0.65f, true));
 config.setScanLaserVisible(true);
 ```
@@ -50,7 +50,7 @@ config.setScanLaserVisible(true);
 val config = BarcodeScannerConfig().apply {
    // Margin left 15%, margin top 30%, margin right 85%, margin bottom 70%
    scanRegion = DSRect(0.15f, 0.3f, 0.85f, 0.7f, true)
-   scanLaserVisible = true
+   isScanLaserVisible = true
 }
 ```
 
@@ -110,9 +110,9 @@ config.setCameraToggleButtonVisible(true);
 2. 
 ```kotlin
 val config = BarcodeScannerConfig().apply {
-   torchButtonVisible = true
-   closeButtonVisible = true
-   cameraToggleButtonVisible = true
+   isTorchButtonVisible = true
+   isCloseButtonVisible = true
+   isCameraToggleButtonVisible = true
 }
 ```
 

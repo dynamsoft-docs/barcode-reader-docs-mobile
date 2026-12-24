@@ -46,7 +46,6 @@ config.TemplateFile = "CustomizedTemplate.json";
 ```csharp
 var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 config.IsTorchButtonVisible = true;
-config.IsGuideFrameVisible = true;
 config.IsCloseButtonVisible = true;
 var scanRegion = new DMRect(0.15f, 0.35f, 0.85f, 0.55f, true);
 config.ScanRegion = scanRegion;
@@ -55,7 +54,6 @@ config.ScanRegion = scanRegion;
 **Related APIs**
 
 - [`IsTorchButtonVisible`]({{ site.dbr_maui_api }}barcode-scanner/barcode-scanner-config.html#istorchbuttonvisible)
-- [`IsGuideFrameVisible`]({{ site.dbr_maui_api }}barcode-scanner/barcode-scanner-config.html#isguideframevisible)
 - [`IsCloseButtonVisible`]({{ site.dbr_maui_api }}barcode-scanner/barcode-scanner-config.html#isclosebuttonvisible)
 
 ### Beep

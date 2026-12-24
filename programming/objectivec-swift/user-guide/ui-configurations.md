@@ -52,9 +52,9 @@ layer.visible = false;
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Set the visible property to true or false to control the visibility.
-layer.visible = false
+layer?.visible = false
 ```
 
 Set the style of the highlight overlays with a preset style:
@@ -73,9 +73,9 @@ DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Change the style of the layer.
-layer.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
+layer?.setDefaultStyle(DrawingStyleId.blueStroke.rawValue)
 ```
 
 Set the style of the highlight overlays with a user-defined style:
@@ -89,18 +89,18 @@ Set the style of the highlight overlays with a user-defined style:
 // Get the layer first.
 DSDrawingLayer *layer = [self.cameraView getDrawingLayer:DSDrawingLayerIdDBR];
 // Create a new DrawingStyle via the DrawingStyleManager.
-NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.blueColor strokeWidth:2 fillColor:UIColor.blueColor textColor:UIColor.blueColor font:UIFontTextStyleTitle1];
+NSInteger userDefinedStyle = [DSDrawingStyleManager createDrawingStyle:UIColor.blueColor strokeWidth:2 fillColor:UIColor.blueColor textColor:UIColor.blueColor font:[UIFont preferredFontForTextStyle:UIFontTextStyleTitle1]];
 // Set the newly created DrawingStyle to the layer.
 [layer setDefaultStyle:userDefinedStyle];
 ```
 2. 
 ```swift
 // Get the layer first.
-layer = cameraView.getDrawingLayer(DrawingLayerId.DLR.rawValue)
+let layer = cameraView.getDrawingLayer(DrawingLayerId.dbr.rawValue)
 // Create a new DrawingStyle via the DrawingStyleManager.
 let styleID = DrawingStyleManager.createDrawingStyle(UIColor.red, strokeWidth: 1, fill: UIColor.init(red: 255, green: 0, blue: 0, alpha: 0.1), textColor: UIColor.red, font:UIFont.systemFont(ofSize: 1) )
 // Set the newly created DrawingStyle to the layer.
-layer.setDefaultStyle(styleID)
+layer?.setDefaultStyle(styleID)
 ```
 
 ## How to add a clickable Torchlight Button
@@ -138,5 +138,5 @@ cameraView.torchButtonVisible = true
 2. 
 ```swift
 // You can change the position, size, and displayed image of the button.
-cameraView.setTorchButton(CGRect(x:50, y:50, width:50, height:50), torchOn:nil, torchOffImage:nil)
+cameraView.setTorchButton(frame: CGRect(x:50, y:50, width:50, height:50), torchOnImage:nil, torchOffImage:nil)
 ```

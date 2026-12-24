@@ -38,7 +38,7 @@ The first thing that we are going to do is to create a fresh new project. Here a
 
 2. Select **iOS > App** for your application.
 
-3. Input your product name (ScanSingleBarcode), interface (StoryBoard) and select the language (Objective-C/Swift).
+3. Input your product name (ScanSingleBarcode), interface (Storyboard) and select the language (Objective-C/Swift).
 
 4. Click on the **Next** button and select the location to save the project.
 

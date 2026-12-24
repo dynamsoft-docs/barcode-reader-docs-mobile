@@ -10,7 +10,7 @@ breadcrumbText: EnumScanningMode
 
 # EnumScanningMode
 
-`EnumScanningMode` is a enumeration class that defines the result status of the `BarcodeScanResult`.
+`EnumScanningMode` is an enumeration class that defines the scanning mode of the `BarcodeScanner`.
 
 ## Definition
 
