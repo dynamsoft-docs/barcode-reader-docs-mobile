@@ -18,7 +18,7 @@ keywords: BarcodeReader, api reference, iOS
   - Barcode Details
     - [DSAztecDetails]({{ site.dbr_ios_api }}auxiliary-iAztecDetails.html)
     - [DSBarcodeDetails]({{ site.dbr_ios_api }}barcode-details.html)
-    - [DSDataMatrixDetails]({{ site.dbr_ios_api }}auxiliary-iDatamatrixDetails.html)
+    - [DSDataMatrixDetails]({{ site.dbr_ios_api }}auxiliary-iDataMatrixDetails.html)
     - [DSOneDCodeDetails]({{ site.dbr_ios_api }}auxiliary-iOneDCodeDetails.html)
     - [DSPDF417Details]({{ site.dbr_ios_api }}auxiliary-iPDF417Details.html)
     - [DSQRCodeDetails]({{ site.dbr_ios_api }}auxiliary-iQRCodeDetails.html)
@@ -32,7 +32,7 @@ keywords: BarcodeReader, api reference, iOS
     - [DSDeformationResistedBarcode]({{ site.dbr_ios_api }}deformation-resisted-barcode.html)
     - [DSECISegment]({{ site.dbr_ios_api }}eci-segment.html)
     - [DSExtendedBarcodeResult]({{ site.dbr_ios_api }}auxiliary-iExtendedResult.html)
-    - [DSLocalizedBarcodesElement]({{ site.dbr_ios_api }}localized-barcode-element.html)
+    - [DSLocalizedBarcodeElement]({{ site.dbr_ios_api }}localized-barcode-element.html)
     - [DSLocalizedBarcodesUnit]({{ site.dbr_ios_api }}localized-barcodes-unit.html)
     - [DSScaledBarcodeImageUnit]({{ site.dbr_ios_api }}scaled-up-barcode-image-unit.html)
 - Auxiliary Classes
