@@ -226,7 +226,7 @@ The codewords of the QR Code.
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, copy, nullable) NSData *codewords;
+@property (nonatomic, readonly, nullable) NSData *codewords;
 ```
 2. 
 ```swift

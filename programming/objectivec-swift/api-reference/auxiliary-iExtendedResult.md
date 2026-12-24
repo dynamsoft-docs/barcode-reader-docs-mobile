@@ -83,7 +83,7 @@ Returns the type of the extended barcode result as a [`DSExtendedBarcodeResultTy
 ```
 2. 
 ```swift
-func getExtendedBarcodeResultType() -> ExtendedBarcodeResultType
+func getType() -> ExtendedBarcodeResultType
 ```
 
 **Return Value**

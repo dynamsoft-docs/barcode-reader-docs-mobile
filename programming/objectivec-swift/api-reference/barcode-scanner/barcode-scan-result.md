@@ -48,7 +48,7 @@ An array of [`DSBarcodeResultItem`]({{ site.dbr_ios_api }}barcode-result-item.ht
 >
 >1. 
 ```objc
-@property (nonatomic, assign, readonly) NSArray<DSBarcodeResultItem*>* barcodes;
+@property (nonatomic, copy, readonly, nullable) NSArray<DSBarcodeResultItem*>* barcodes;
 ```
 2. 
 ```swift
@@ -111,7 +111,7 @@ The error message associated with the error code should something go wrong durin
 >
 >1. 
 ```objc
-@property (nonatomic, assign, readonly) NSString * errorString;
+@property (nonatomic, copy, readonly, nullable) NSString * errorString;
 ```
 2. 
 ```swift

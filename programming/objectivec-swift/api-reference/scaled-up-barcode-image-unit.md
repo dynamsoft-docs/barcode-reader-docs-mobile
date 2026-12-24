@@ -26,7 +26,7 @@ breadcrumbText: DSScaledBarcodeImageUnit
 ```
 2. 
 ```swift
-class ScaledBarcodeImageUnit: DSIntermediateResultUnit
+class ScaledBarcodeImageUnit: IntermediateResultUnit
 ```
 
 ## Methods
@@ -54,7 +54,7 @@ Returns the [`DSImageData`]({{ site.dcvb_ios_api }}core/basic-structures/image-d
 ```
 2. 
 ```swift
-func getImageData() -> DSImageData?
+func getImageData() -> ImageData?
 ```
 
 **Return value**
@@ -75,7 +75,7 @@ Sets the scaled-up barcode image of the unit.
 ```
 2. 
 ```swift
-func setImageData(_ imageData: DSImageData) -> Int
+func setImageData(_ imageData: ImageData) -> Int
 ```
 
 **Parameters**

@@ -38,9 +38,9 @@ class BarcodeResultItem : CapturedResultItem
 | [`text`](#text) | *NSString \** | The decoded text of the barcode. |
 | [`bytes`](#bytes) | *NSData \** | The decoded bytes of the barcode. |
 | [`location`](#location) | *DSQuadrilateral \** | The location of the barcode. |
-| [`confidence`](#confidence) | *NSInteger* | The confidence of the decoding result. |
+| [`confidence`](#confidence) | *NSUInteger* | The confidence of the decoding result. |
 | [`angle`](#angle) | *NSInteger* | The rotation angle of the barcode. |
-| [`moduleSize`](#modulesize) | *NSInteger* | The module size of the barcode. |
+| [`moduleSize`](#modulesize) | *NSUInteger* | The module size of the barcode. |
 | [`details`](#details) | *DSBarcodeDetails \** | The details of the decoded barcode. |
 | [`isDPM`](#isdpm) | *BOOL* | Specifies if the decoded barcode is a DPM code or not. |
 | [`isMirrored`](#ismirrored) | *BOOL* | Specifies if the decoded barcode is mirrored or not. |
@@ -87,7 +87,7 @@ The format of the barcode, but as a string instead of a `DSBarcodeFormat` enumer
 ```
 2. 
 ```swift
-var formatString: String? { get }
+var formatString: String { get }
 ```
 
 ### text
@@ -104,7 +104,7 @@ The raw decoded text of the barcode.
 ```
 2. 
 ```swift
-var text: String? { get }
+var text: String { get }
 ```
 
 ### bytes
@@ -117,11 +117,11 @@ The raw bytes of the decoded barcode text which is useful when the text string c
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, copy) NSData *bytes;
+@property (nonatomic, readonly) NSData *bytes;
 ```
 2. 
 ```swift
-var bytes: Data? { get }
+var bytes: Data { get }
 ```
 
 ### location
@@ -138,7 +138,7 @@ The location of the barcode as a [`DSQuadrilateral`]({{ site.dcvb_ios_api }}core
 ```
 2. 
 ```swift
-var location: Quadrilateral? { get }
+var location: Quadrilateral { get }
 ```
 
 ### confidence
@@ -155,7 +155,7 @@ The confidence of the decoded result, which is a measure of the result's accurac
 ```
 2. 
 ```swift
-var confidence: Int { get }
+var confidence: UInt { get }
 ```
 
 ### angle
@@ -185,11 +185,11 @@ The size of the individual modules or elements within the barcode.
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, assign) NSInteger moduleSize;
+@property (nonatomic, readonly, assign) NSUInteger moduleSize;
 ```
 2. 
 ```swift
-var moduleSize: Int { get }
+var moduleSize: UInt { get }
 ```
 
 ### details
@@ -274,7 +274,7 @@ The Extended Channel Interpretation (ECI) segments of the decoded barcode. Each 
 >
 >1. 
 ```objc
-@property (nonatomic, readonly) NSArray<DSECISegment *>* eciSegments;
+@property (nonatomic, readonly, copy, nullable) NSArray<DSECISegment *> *eciSegments;
 ```
 2. 
 ```swift

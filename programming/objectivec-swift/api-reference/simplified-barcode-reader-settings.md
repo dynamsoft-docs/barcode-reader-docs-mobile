@@ -35,13 +35,13 @@ class SimplifiedBarcodeReaderSettings : NSObject
 | Attributes    | Type | Description |
 | ------------- | ---- | ----------- |
 | [`barcodeFormatIds`](#barcodeformatids) | *DSBarcodeFormat* | Defines a combined value of  `BarcodeFormat` to specify which barcode format(s) the library should target. |
-| [`expectedBarcodesCount`](#expectedbarcodescount) | *NSInteger* | Sets the expected barcode count. |
+| [`expectedBarcodesCount`](#expectedbarcodescount) | *NSUInteger* | Sets the expected barcode count. |
 | [`localizationModes`](#localizationmodes) | *NSArray* | Defines the localization algorithm(s) used to localize barcodes. |
 | [`deblurModes`](#deblurmodes) | *NSArray* | Sets the priority for which deblurring algorithms the library will employ when dealing with blurry images. |
-| [`minResultConfidence`](#minresultconfidence) | *NSInteger* | Sets the minimum barcode result confidence to filter out the low confidence results. |
-| [`minBarcodeTextLength`](#minbarcodetextlength) | *NSInteger* | Sets the minimum barcode result text length. |
+| [`minResultConfidence`](#minresultconfidence) | *NSUInteger* | Sets the minimum barcode result confidence to filter out the low confidence results. |
+| [`minBarcodeTextLength`](#minbarcodetextlength) | *NSUInteger* | Sets the minimum barcode result text length. |
 | [`barcodeTextRegExPattern`](#barcodetextregexpattern) | *NSString* | Sets a RegEx pattern for the barcode text. |
-| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSInteger* | Sets the max available threads for one task. |
+| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSUInteger* | Sets the max available threads for one task. |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray* | Sets which grayscale transformation mode(s) the library will employ when reading barcodes. |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray* | Sets which grayscale enhancement mode(s) the library will use when reading barcodes. |
 | [`scaleDownThreshold`](#scaledownthreshold) | *NSInteger* | Sets the threshold for image shrinking. |
@@ -73,11 +73,11 @@ Sets the expected barcode count. You can set it to 0 if the barcode count is unk
 >
 >1. 
 ```objc
-@property(nonatomic, assign) NSInteger expectedBarcodesCount;
+@property(nonatomic, assign) NSUInteger expectedBarcodesCount;
 ```
 2. 
 ```swift
-var expectedBarcodesCount: Int { get set }
+var expectedBarcodesCount: UInt { get set }
 ```
 
 **Remarks**
@@ -100,7 +100,7 @@ Defines the localization algorithm(s) used to localize barcodes. The array consi
 ```
 2. 
 ```swift
-var localizationModes: [LocalizationMode]? { get set }
+var localizationModes: [Any]? { get set }
 ```
 
 **Remarks**
@@ -121,7 +121,7 @@ Sets the priority for which deblurring algorithms the library will employ when d
 ```
 2. 
 ```swift
-var deblurModes: [DeblurMode]? { get set }
+var deblurModes: [Any]? { get set }
 ```
 
 **Remarks**
@@ -138,11 +138,11 @@ Set the minimum barcode result confidence to filter out results that do not meet
 >
 >1. 
 ```objc
-@property(nonatomic, assign) NSInteger minResultConfidence;
+@property(nonatomic, assign) NSUInteger minResultConfidence;
 ```
 2. 
 ```swift
-var minResultConfidence: Int { get set }
+var minResultConfidence: UInt { get set }
 ```
 
 **Remarks**
@@ -159,11 +159,11 @@ Sets the minimum text length of the barcode results that the library will share.
 >
 >1. 
 ```objc
-@property(nonatomic, assign) NSInteger minBarcodeTextLength;
+@property(nonatomic, assign) NSUInteger minBarcodeTextLength;
 ```
 2. 
 ```swift
-var minBarcodeTextLength: Int { get set }
+var minBarcodeTextLength: UInt { get set }
 ```
 
 ## barcodeTextRegExPattern
@@ -197,7 +197,7 @@ Set the maximum available threads for a single task.
 ```
 2. 
 ```swift
-var maxThreadsInOneTask: Int { get set }
+var maxThreadsInOneTask: UInt { get set }
 ```
 
 ## grayscaleTransformationModes
@@ -214,7 +214,7 @@ Sets which grayscale transformation mode(s) the library will employ when reading
 ```
 2. 
 ```swift
-var grayscaleTransformationModes: [GrayscaleTransformationMode]? { get set }
+var grayscaleTransformationModes: [Any]? { get set }
 ```
 
 **Remarks**
@@ -235,7 +235,7 @@ Sets which grayscale enhancement mode(s) the library will use when reading barco
 ```
 2. 
 ```swift
-var grayscaleEnhancementModes: [GrayscaleEnhancementMode]? { get set }
+var grayscaleEnhancementModes: [Any]? { get set }
 ```
 
 **Remarks**

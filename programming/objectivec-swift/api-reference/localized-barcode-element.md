@@ -91,11 +91,11 @@ Returns the confidence/reliability score of the localization of the barcode elem
 >
 >1. 
 ```objc
-- (NSInteger)getConfidence
+- (NSUInteger)getConfidence
 ```
 2. 
 ```swift
-func getConfidence() -> NSInteger
+func getConfidence() -> UInt
 ```
 
 **Return Value**
@@ -176,11 +176,11 @@ Returns the size of the individual modules within the localized barcode element.
 >
 >1. 
 ```objc
-- (NSInteger)getModuleSize
+- (NSUInteger)getModuleSize
 ```
 2. 
 ```swift
-func getModuleSize() -> NSInteger
+func getModuleSize() -> UInt
 ```
 
 **Return Value**

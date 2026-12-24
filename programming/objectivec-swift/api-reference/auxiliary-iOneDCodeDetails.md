@@ -50,7 +50,7 @@ A [NSData](https://developer.apple.com/documentation/foundation/nsdata){:target=
 >
 >1. 
 ```objc
-@property(nonatomic, readonly, copy, nullable) NSData *startCharsBytes;
+@property(nonatomic, readonly, nullable) NSData *startCharsBytes;
 ```
 2. 
 ```swift
@@ -68,7 +68,7 @@ A [NSData](https://developer.apple.com/documentation/foundation/nsdata){:target=
 >
 >1. 
 ```objc
-@property(nonatomic, readonly, copy, nullable) NSData *stopCharsBytes;
+@property(nonatomic, readonly, nullable) NSData *stopCharsBytes;
 ```
 2. 
 ```swift
