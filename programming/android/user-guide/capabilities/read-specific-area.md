@@ -132,9 +132,9 @@ You can define multiple ROIs in `TargetROIDefOptions`. For each ROI, you can ass
             "Offset": {
                "MeasuredByPercentage" : 1,
                "FirstPoint" : [ 15, 20 ],
-               "SecondPoint" : [ 85, 40 ],
+               "SecondPoint" : [ 85, 20 ],
                "ThirdPoint" : [ 85, 40 ],
-               "FourthPoint" : [ 15, 20 ]
+               "FourthPoint" : [ 15, 40 ]
             }
          }
       },{
@@ -145,9 +145,9 @@ You can define multiple ROIs in `TargetROIDefOptions`. For each ROI, you can ass
             "Offset": {
                "MeasuredByPercentage" : 1,
                "FirstPoint" : [ 15, 60 ],
-               "SecondPoint" : [ 85, 80 ],
+               "SecondPoint" : [ 85, 60 ],
                "ThirdPoint" : [ 85, 80 ],
-               "FourthPoint" : [ 15, 60 ]
+               "FourthPoint" : [ 15, 80 ]
             }
          }
       }
