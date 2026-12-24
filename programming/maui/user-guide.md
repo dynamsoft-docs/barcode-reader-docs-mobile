@@ -43,8 +43,8 @@ noTitleIndex: true
 
 - Supported OS: **Android 5.0** (API Level 21) or higher.
 - Supported ABI: **armeabi-v7a**, **arm64-v8a**, **x86** and **x86_64**.
-- Development Environment: Visual Studio 2022 or VS Code with the [.NET MAUI extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui) recommended.
-- JDK: 1.8+
+- Development Environment: Visual Studio 2026 or VS Code with the [.NET MAUI extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-maui) recommended.
+- JDK: 17 to 21
 
 ### iOS
 
@@ -59,7 +59,7 @@ noTitleIndex: true
 After [creating the project](#vs-code-for-ios), open a terminal in the project directory and run:
 
 ```bash
-dotnet add package Dynamsoft.BarcodeReaderBundle.Maui --version 11.6.2000
+dotnet add package Dynamsoft.BarcodeReaderBundle.Maui --version 11.6.6000
 ```
 
 ### Visual Studio for Windows
@@ -73,7 +73,7 @@ You need to add the library via the project file and complete additional steps f
         ...
         <ItemGroup>
             ...
-            <PackageReference Include="Dynamsoft.BarcodeReaderBundle.Maui" Version="11.6.2000" />
+            <PackageReference Include="Dynamsoft.BarcodeReaderBundle.Maui" Version="11.6.6000" />
         </ItemGroup>
     </Project>
     ```

@@ -13,11 +13,19 @@ pageStartVer: 10.0
 
 ## From Version 10.x to 11.x
 
+### Update the Target Framework
+
+The latest version of the SDK requires .NET 10 or later. To target .NET 10, change the target frameworks in your project file to `net10.0-android` and `net10.0-ios`.
+
 ### Update the Libraries
 
-#### Visual Studio for Mac
+#### VS Code
 
-In the **NuGet Package Manager > Manage Packages for Solution** of your project, search for **Dynamsoft.BarcodeReaderBundle.Maui**. Select the latest version and click **install**.
+Open a terminal in the project directory and run:
+
+```bash
+dotnet add package Dynamsoft.BarcodeReaderBundle.Maui
+```
 
 #### Visual Studio for Windows
 
