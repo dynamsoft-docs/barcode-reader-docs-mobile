@@ -74,7 +74,7 @@ breadcrumbText: Release Notes
 
 - [`MaxParallelTasks`]({{ site.dcvb_parameters_reference }}capture-vision-template/max-parallel-tasks.html) now controls the total number of Work-level threads in the CVR thread pool. For DBR tasks, each Localization Work and Decoding Work occupies one thread slot. DLR and DDN tasks continue to occupy one thread per task.
 
-- [`set_device_friendly_name()`]({{ site.dcv_flutter_api }}license/license-manager.html#set_device_friendly_name) now enforces parameter constraints: maximum 64 characters, allowed characters are letters (a-z, A-Z), digits (0-9), hyphen (-), underscore (_), and period (.), and must start and end with a letter or digit. Returns [`EC_PARAMETER_VALUE_INVALID`]({{ site.dcv_flutter_api }}core/enum-error-code.html) if constraints are not met.
+- [`setDeviceFriendlyName`]({{ site.dcv_flutter_api }}license/license-manager.html#setdevicefriendlyname) now enforces parameter constraints: maximum 64 characters, allowed characters are letters (a-z, A-Z), digits (0-9), hyphen (-), underscore (_), and period (.), and must start and end with a letter or digit. Returns `EC_PARAMETER_VALUE_INVALID` if constraints are not met.
 
 - Improved the default display behavior of corner adjustment points in `ImageEditorView`. Previously, users had to tap the view before the corner adjustment points became visible.
 
@@ -108,7 +108,7 @@ breadcrumbText: Release Notes
 
 #### ECI (Extended Channel Interpretation) Support
 
-- **ECI Information Return** – Adds support for retrieving Extended Channel Interpretation (ECI) data from barcodes. The new [`ECISegment`]({{ site.dbr_flutter_api }}barcode-reader/eci-segment.html) class, along with [`getECISegments`]({{ site.dbr_flutter_api }}barcode-reader/barcode-result-item.html#getecisegments) method in [`BarcodeResultItem`]({{ site.dbr_flutter_api }}barcode-reader/barcode-result-item.html) class, enable access to character encoding information embedded in barcodes.
+- **ECI Information Return** – Adds support for retrieving Extended Channel Interpretation (ECI) data from barcodes. The new [`ECISegment`]({{ site.dbr_flutter_api }}barcode-reader/eci-segment.html) class, along with [`getECISegments`]({{ site.dbr_flutter_api }}barcode-reader/barcode-result-item.html#ecisegments) method in [`BarcodeResultItem`]({{ site.dbr_flutter_api }}barcode-reader/barcode-result-item.html) class, enable access to character encoding information embedded in barcodes.
 - **ECI-Based Text Interpretation** – Adds support for interpreting ECI segments during barcode decoding, improving compatibility with international character sets.
 
 #### Performance Improvements
@@ -122,7 +122,7 @@ breadcrumbText: Release Notes
 
 - Added [`BarcodeZoneWidthToHeightRatioRangeArray`]({{ site.dcvb_parameters_reference }}barcode-format-specification/barcode-zone-width-to-height-ratio-range-array.html) parameter for filtering barcodes based on aspect ratio constraints.
 - Added [`setResultCrossVerificationCriteria`]({{ site.dcv_flutter_api }}utility/multi-frame-cross-filter.html#setresultcrossverificationcriteria) and [`getResultCrossVerificationCriteria`]({{ site.dcv_flutter_api }}utility/multi-frame-cross-filter.html#getresultcrossverificationcriteria) methods to [`MultiFrameResultCrossFilter`]({{ site.dcv_flutter_api }}utility/multi-frame-cross-filter.html) for configurable multi-frame result verification.
-- Added a new resolution [`max`]({{ site.dce_flutter_api }}enum/resolution.html) for capturing photos at maximum resolution (3024*4032).
+- Added a new resolution [`max`]({{ site.dcv_flutter_api }}core/enum/resolution.html) for capturing photos at maximum resolution (3024*4032).
 
 ### Changed
 
