@@ -48,11 +48,11 @@ The ECI assignment number as defined by ISO/IEC 15424. This value identifies the
 >
 >1. 
 ```objc
-@property (nonatomic, assign) NSInteger eciValue;
+@property (nonatomic, readonly, assign) NSInteger eciValue;
 ```
 2. 
 ```swift
-var eciValue: Int { get set }
+var eciValue: Int { get }
 ```
 
 ### charsetEncoding
@@ -65,11 +65,11 @@ The charset encoding name defined by IANA (e.g. "UTF-8", "ISO-8859-1"). This spe
 >
 >1. 
 ```objc
-@property (nonatomic, strong) NSString *charsetEncoding;
+@property (nonatomic, readonly, copy) NSString *charsetEncoding;
 ```
 2. 
 ```swift
-var charsetEncoding: String? { get set }
+var charsetEncoding: String { get }
 ```
 
 ### startIndex
@@ -82,11 +82,11 @@ The start index of this ECI segment in the decoded barcode bytes. This indicates
 >
 >1. 
 ```objc
-@property (nonatomic, assign) NSInteger startIndex;
+@property (nonatomic, readonly, assign) NSInteger startIndex;
 ```
 2. 
 ```swift
-var startIndex: Int { get set }
+var startIndex: Int { get }
 ```
 
 ### length
@@ -99,9 +99,9 @@ The length (in bytes) of this segment within the decoded barcode bytes. This spe
 >
 >1. 
 ```objc
-@property (nonatomic, assign) NSInteger length;
+@property (nonatomic, readonly, assign) NSInteger length;
 ```
 2. 
 ```swift
-var length: Int { get set }
+var length: Int { get }
 ```

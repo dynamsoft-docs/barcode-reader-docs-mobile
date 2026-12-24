@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DeblurMode - Dynamsoft Barcode Reader iOS Enumerations
-description: The enumeration DeblurMode of Dynamsoft Barcode Reader iOS describes deblur modes that implemented on the localized barcodes.
+description: The enumeration DeblurMode of Dynamsoft Barcode Reader iOS describes deblur modes that are implemented on the localized barcodes.
 keywords: Deblur mode
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -75,7 +75,7 @@ public @interface EnumDeblurMode {
    /**Reserved setting for deblur mode.*/
    public static final int DM_REV = -2147483648;
    /**Skips the deblur process.*/
-   public static final int DM_SKIP = 0x00
+   public static final int DM_SKIP = 0x00;
 }
 ```
 >

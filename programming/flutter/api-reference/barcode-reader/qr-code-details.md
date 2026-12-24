@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # QRCodeDetails
 
-The `QRCodeDetails` class encapsulates all of the extended details of a QR Code that is not available in the regular barcode result, if the barcode is a QR Code. 
+The `QRCodeDetails` class encapsulates all of the extended details of a QR Code that are not available in the regular barcode result, if the barcode is a QR Code. 
 
 > [!TIP]
 > If you would like to learn more about the QR Code format, please refer to this [page](https://www.dynamsoft.com/barcode-reader/barcode-types/qr-code/).
@@ -29,7 +29,7 @@ class QRCodeDetails
 | -------- | ---- | ----------- |
 | [`rows`](#rows) | *int* | Represents the number of rows that make up the QR Code. |
 | [`columns`](#columns) | *int* | Represents the number of columns that make up the QR Code. |
-| [`errorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | Represents the error correction level of the QR Code as a [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md). |
+| [`errorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | Represents the error correction level of the QR Code as an [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md). |
 | [`version`](#version) | *int* | Represents the version of the QR Code. |
 | [`model`](#model) | *int* | Represents the number of models of the QR Code. |
 | [`mode`](#mode) | *int* | Identifies the first data encoding mode of the QR Code. |
@@ -37,7 +37,7 @@ class QRCodeDetails
 | [`totalPage`](#totalpage) | *int* | The total number of symbols to be concatenated into the Structured Append format of the QR Code. |
 | [`parityData`](#paritydata) | *int* | The Parity Data of the QR Code. |
 | [`dataMaskPattern`](#datamaskpattern) | *int* | Represents the data mask pattern reference for the QR Code symbols. |
-| [`codewords`](#codewords) | *byte[]?* | The codewords of the QR Code. |
+| [`codewords`](#codewords) | *Uint8List?* | The codewords of the QR Code. |
 
 ### rows
 
@@ -57,7 +57,7 @@ int columns;
 
 ### errorCorrectionLevel
 
-Represents the error correction level of the QR Code as a [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md).
+Represents the error correction level of the QR Code as an [`EnumQRCodeErrorCorrectionLevel`](enum/qr-code-correction.md).
 
 ```dart
 EnumQRCodeErrorCorrectionLevel errorCorrectionLevel;

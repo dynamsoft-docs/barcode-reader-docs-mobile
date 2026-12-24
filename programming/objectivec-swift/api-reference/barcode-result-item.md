@@ -26,7 +26,7 @@ breadcrumbText: DSBarcodeResultItem
 ```
 2. 
 ```swift
-class BarcodeResultItem : DSCapturedResultItem
+class BarcodeResultItem : CapturedResultItem
 ```
 
 ## Attributes
@@ -35,8 +35,8 @@ class BarcodeResultItem : DSCapturedResultItem
 | ---------- | ---- | ----------- |
 | [`format`](#format) | *DSBarcodeFormat* | The format of the barcode. |
 | [`formatString`](#formatstring) | *NSString \** | The format text of the barcode. |
-| [`text`](#text) | *NSString \** | The decode text of the barcode. |
-| [`bytes`](#bytes) | *NSData \** | The decode byte of the barcode. |
+| [`text`](#text) | *NSString \** | The decoded text of the barcode. |
+| [`bytes`](#bytes) | *NSData \** | The decoded bytes of the barcode. |
 | [`location`](#location) | *DSQuadrilateral \** | The location of the barcode. |
 | [`confidence`](#confidence) | *NSInteger* | The confidence of the decoding result. |
 | [`angle`](#angle) | *NSInteger* | The rotation angle of the barcode. |
@@ -52,7 +52,7 @@ The following attributes are inherited from [`DSCapturedResultItem`]({{ site.dcv
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
 | [`type`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html#type) | *DSCapturedResultItemType* | The type of the captured result item. |
-| [`referencedItem`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html#referenceditem) | *DSCapturedResultItem \** | The referenced captured result item. The reference dependencies is defined in the Capture Vision settings. |
+| [`referenceItem`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html#referenceitem) | *DSCapturedResultItem \** | The referenced captured result item. The reference dependencies are defined in the Capture Vision settings. |
 | [`targetROIDefName`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html#targetroidefname) | *NSString* | The name of the [`TargetROIDef`]({{ site.dcvb_parameters_reference }}target-roi-def/) object which includes a task that generated the result. |
 | [`taskName`]({{ site.dcvb_ios_api }}core/basic-structures/captured-result-item.html#taskname) | *NSString* | The name of the task that generated the result. |
 
@@ -70,7 +70,7 @@ The format of the barcode. This format will be one of the [`DSBarcodeFormat`]({{
 ```
 2. 
 ```swift
-var format: DSBarcodeFormat { get }
+var format: BarcodeFormat { get }
 ```
 
 ### formatString
@@ -138,7 +138,7 @@ The location of the barcode as a [`DSQuadrilateral`]({{ site.dcvb_ios_api }}core
 ```
 2. 
 ```swift
-var location: DSQuadrilateral? { get }
+var location: Quadrilateral? { get }
 ```
 
 ### confidence
@@ -206,7 +206,7 @@ The details of the decoded barcode. [DSBarcodeDetails](barcode-details.md) can o
 ```
 2. 
 ```swift
-var details: DSBarcodeDetails? { get }
+var details: BarcodeDetails? { get }
 ```
 
 ### isDPM

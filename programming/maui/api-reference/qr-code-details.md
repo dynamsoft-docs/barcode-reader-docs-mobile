@@ -33,7 +33,7 @@ class QRCodeDetails
 | [`Model`](#model) | *int* | The number of models of the QR Code.|
 | [`Mode`](#mode) | *int* | The first data encoding mode of the QR Code.|
 | [`Page`](#page) | *int* | The position of the particular symbol in the structured append format of the QR Code.|
-| [`TotalPage`](#totalpage) | *int* | The total number of symbols to be concatenated int the structured append format of the QR Code.|
+| [`TotalPage`](#totalpage) | *int* | The total number of symbols to be concatenated into the structured append format of the QR Code.|
 | [`ParityData`](#paritydata) | *int* | The Parity Data of the QR Code.|
 | [`DataMaskPattern`](#datamaskpattern) | *int* | Gets the data mask pattern reference for QR Code symbols. |
 | [`Codewords`](#codewords) | *byte[]?* | The codewords of the QR Code. |
@@ -56,7 +56,7 @@ int Columns { get; }
 
 ### ErrorCorrectionLevel
 
-The error correction level of the QR Code as a [`QRCodeErrorCorrectionLevel`]({{site.dbr_maui_api }}enum/qr-code-error-correction-level.html) enumeration item.
+The error correction level of the QR Code as an [`EnumQRCodeErrorCorrectionLevel`]({{site.dbr_maui_api }}enum/qr-code-error-correction-level.html) enumeration item.
 
 ```csharp
 EnumQRCodeErrorCorrectionLevel ErrorCorrectionLevel { get; }

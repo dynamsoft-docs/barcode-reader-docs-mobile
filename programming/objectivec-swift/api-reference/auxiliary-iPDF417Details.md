@@ -34,7 +34,7 @@ class PDF417Details : BarcodeDetails
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
 | [`rows`](#rows) | *NSInteger* | The number of rows in the PDF417 barcode. |
-| [`codewords`](#columns) | *NSArray<NSNumber\*> \** | The codewords of the PDF417 barcode. |
+| [`codewords`](#codewords) | *NSArray<NSNumber\*> \** | The codewords of the PDF417 barcode. |
 | [`columns`](#columns) | *NSInteger* | The number of columns in the PDF417 barcode. |
 | [`errorCorrectionLevel`](#errorcorrectionlevel) | *NSInteger* | The error correction level of PDF417 code. |
 | [`hasLeftRowIndicator`](#hasleftrowindicator) | *BOOL* |Indicates whether the left row indicator of the PDF417 code exists. |

@@ -2,7 +2,7 @@
 layout: default-layout
 title: EnumDeblurMode - Dynamsoft Barcode Reader React Native
 description: Enumeration EnumDeblurMode of DBR React Native Edition defines the modes for extracting barcode data during the final phase of the barcode decoding process
-keywords: barcode format, React Native, OneD, QR Code, GS1 Databar
+keywords: deblur mode, React Native, barcode reader
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: EnumDeblurMode

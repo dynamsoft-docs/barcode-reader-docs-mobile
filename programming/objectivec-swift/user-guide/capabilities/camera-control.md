@@ -21,7 +21,7 @@ If your workflow needs to react to focus completion, you can register a focus li
 **Related API**
 
 - [`setFocusListener`]({{ site.dce_ios_api }}primary-api/camera-enhancer.html#setfocuslistener)
-- [`FocusListener`]({{ site.dce_ios_api }}auxiliary-api/interface-focus-listener.html)
+- [`FocusListener`]({{ site.dce_ios_api }}auxiliary-api/protocol-focus-listener.html)
 
 ## Auto-Zoom & Zoom Factor
 

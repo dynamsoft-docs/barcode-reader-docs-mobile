@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: CandidateBarcodeZonesUnit Class - Dynamsoft Barcode Reader Android Edition
-description: CandidateBarcodeZonesUnit class of Dynamsoft Barcode Reader Android represents a unit that contains candidate barcode zones unit. It inherits from the IntermediateResultUnit class.
+description: CandidateBarcodeZonesUnit class of Dynamsoft Barcode Reader Android represents a unit that contains candidate barcode zones. It inherits from the IntermediateResultUnit class.
 keywords: candidate barcode zone, CandidateBarcodeZonesUnit, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -10,7 +10,7 @@ breadcrumbText: CandidateBarcodeZonesUnit
 
 # CandidateBarcodeZonesUnit Class
 
-`CandidateBarcodeZonesUnit` extends the [`IntermediateResultUnit`]({{ site.dcvb_android_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains a candidate barcode zone.
+`CandidateBarcodeZonesUnit` extends the [`IntermediateResultUnit`]({{ site.dcvb_android_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains candidate barcode zones.
 
 ## Definition
 

@@ -60,7 +60,7 @@ public class MainActivity extends AppCompatActivity {
                     textView.setText(result.getErrorString());
              }
           });
-          // Config a button on the UI. Launch the BarcodeScannerActivity when button clicked.
+          // Configure a button on the UI. Launch the BarcodeScannerActivity when button clicked.
           findViewById(R.id.btn_navigate).setOnClickListener(v -> launcher.launch(config));
    }
 }
@@ -92,7 +92,7 @@ class MainActivity : AppCompatActivity() {
                     textView.text = result.errorString
              }
           }
-          // Config a button on the UI. Launch the BarcodeScannerActivity when button clicked.
+          // Configure a button on the UI. Launch the BarcodeScannerActivity when button clicked.
           findViewById<View>(R.id.btn_navigate).setOnClickListener {
              launcher.launch(
                     config

@@ -2,7 +2,7 @@
 layout: default-layout
 title: EnumLocalizationMode - Dynamsoft Barcode Reader MAUI
 description: Enumeration EnumLocalizationMode of DBR MAUI Edition specifies the strategies used to identify the locations of barcodes within an image.
-keywords: barcode format, MAUI, OneD, QR Code, GS1 Databar
+keywords: localization mode, MAUI
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: EnumLocalizationMode
@@ -42,7 +42,7 @@ namespace Dynamsoft.BarcodeReader.Maui
         /** Initiates barcode localization from the image center, facilitating faster detection in certain layouts. */
         LM_CENTRE = 128,
         /** Specialized for quick localization of 1D barcodes, enhancing performance in fast-scan scenarios. */
-        LM_ONED_FAST_SCAN = 256
+        LM_ONED_FAST_SCAN = 256,
         /** Use the deep learning algorithm to localize the barcodes. */
         LM_NEURAL_NETWORK = 0x200,
         /**Placeholder value with no functional meaning. */

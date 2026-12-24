@@ -26,7 +26,7 @@ After you call `setScanRegion`, the scan region is visible by default. You can h
 2. 
 ```swift
 try! dce.setScanRegion(Rect(left: 0.1, top: 0.35, right: 0.9, bottom: 0.55, measuredInPercentage: true))
-cameraView.setScanRegionMaskVisible(false)
+cameraView.scanRegionMaskVisible = false
 ```
 
 ## Scan Region Mask Style
@@ -65,5 +65,5 @@ The scan laser is a light bar that moves up and down to indicate active scanning
 ```
 2. 
 ```swift
-cameraView.setScanLaserVisible(true)
+cameraView.scanLaserVisible = true
 ```

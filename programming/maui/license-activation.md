@@ -12,7 +12,7 @@ needAutoGenerateSidebar: true
 
 You can request a 30-day trial license via the [Request a Trial License](https://www.dynamsoft.com/customer/license/trialLicense?product=dbr&utm_source=docs&package=mobile){:target="_blank"} link.
 
-You can contact our support team via the [Contacting Us](https://www.dynamsoft.com/contact/){:target="_blank"} link when your license generation failed.
+You can contact our support team via the [Contacting Us](https://www.dynamsoft.com/contact/){:target="_blank"} link if your license generation fails.
 
 ## Get a Full License
 

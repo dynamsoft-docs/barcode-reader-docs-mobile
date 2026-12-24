@@ -34,7 +34,7 @@ func onDecodedBarcodesReceived(_ result: DecodedBarcodesResult) {
 }
 ```
 
-- [`getOriginalImageHashId`]({{ site.dbr_ios_api }}decoded-barcodes-result.html)
+- [`originalImageHashId`]({{ site.dbr_ios_api }}decoded-barcodes-result.html)
 - [`getIntermediateResultManager`]({{ site.dcvb_ios_api }}capture-vision-router/intermediate-result.html#getintermediateresultmanager)
 - [`getOriginalImage`]({{ site.dcvb_ios_api }}capture-vision-router/auxiliary-classes/intermediate-result-manager.html#getoriginalimage)
 

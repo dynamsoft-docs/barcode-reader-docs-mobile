@@ -55,7 +55,7 @@ Returns the [`DSImageData`]({{ site.dcvb_ios_api }}core/basic-structures/image-d
 ```
 2. 
 ```swift
-func getImageData() -> DSImageData?
+func getImageData() -> ImageData?
 ```
 
 **Return Value**
@@ -76,7 +76,7 @@ Returns the location of the complemented barcode as a [`DSQuadrilateral`]({{ sit
 ```
 2. 
 ```swift
-func getLocation() -> DSQuadrilateral
+func getLocation() -> Quadrilateral
 ```
 
 **Return Value**
@@ -98,14 +98,14 @@ Sets the location of the complemented barcode within the original image.
 ```
 2. 
 ```swift
-func setLocation(location: DSQuadrilateral, matrixToOriginalImage: CGAffineTransform) -> Int
+func setLocation(_ location: Quadrilateral, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
 
 `location`: The location of the complemented barcode as a [`DSQuadrilateral`]({{ site.dcvb_ios_api }}core/basic-structures/quadrilateral.html) object.
 
-`matrixToOriginalImage`: The `CGAffineTransform` matrix of the  original image.
+`matrixToOriginalImage`: The `CGAffineTransform` matrix of the original image.
 
 **Return Value**
 

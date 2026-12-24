@@ -40,7 +40,7 @@ class BarcodeResultItem extends CapturedResultItem
 | [`dataMatrixDetails`](#datamatrixdetails) | *[DataMatrixDetails](datamatrix-details.md)* | Represents extended info that is specific to DataMatrix codes, if the decoded barcode is a DataMatrix code. |
 | [`aztecDetails`](#aztecdetails) | *[AztecDetails](aztec-details.md)* | Represents extended info that is specific to Aztec codes, if the decoded barcode is an Aztec code. |
 | [`qrCodeDetails`](#qrcodedetails) | *[QRCodeDetails](qr-code-details.md)* | Represents extended info that is specific to QR Codes, if the decoded barcode is a QR Code. |
-| [`eciSegments`](#ecisegments) | *List<ECISegment\>?* | Represents the ECI segments of the decoded barcode. |
+| [`eciSegments`](#ecisegments) | *List\<ECISegment\>?* | Represents the ECI segments of the decoded barcode. |
 
 ### format
 
@@ -52,7 +52,7 @@ BigInt format;
 
 ### formatString
 
-The format of the barcode as a text string instead of a `EnumBarcodeFormat`.
+The format of the barcode as a text string instead of an `EnumBarcodeFormat`.
 
 ```dart
 String formatString;
@@ -108,7 +108,7 @@ int moduleSize;
 
 ### isDPM
 
-Indicates whether the barcode is a Dot Peen Marking (DPM), which is a unique type of DataMatrix code.
+Indicates whether the barcode is a Direct Part Marking (DPM) code, which is a unique type of DataMatrix code.
 
 ```dart
 bool isDPM;

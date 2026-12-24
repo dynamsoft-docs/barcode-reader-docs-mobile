@@ -55,7 +55,7 @@ int[] getCodewords();
 
 **Return Value**
 
-An array of bytes representing the code words of the PDF417 barcode.
+An array of integers representing the code words of the PDF417 barcode.
 
 ### getColumns
 

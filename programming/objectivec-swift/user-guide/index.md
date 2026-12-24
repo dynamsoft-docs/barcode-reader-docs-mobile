@@ -57,7 +57,7 @@ Choose one of the two guides below based on your development goal.
 
 ## Develop for Other Platforms
 
-These links will help you for developments on other platforms.
+These links will help you develop on other platforms.
 
 - [Getting Started with Android](https://www.dynamsoft.com/barcode-reader/docs/mobile/programming/android/?ver=latest){:target="_blank"}
 - [Getting Started with MAUI](https://www.dynamsoft.com/capture-vision/docs/programming/maui/?ver=latest){:target="_blank"}

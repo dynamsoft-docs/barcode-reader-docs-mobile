@@ -29,7 +29,7 @@ namespace Dynamsoft.BarcodeReader.Maui
         BF_ALL = 0xFFFFFFFFFFFFFFFF,
         /** Default barcode formats that are commonly used. This is a subset of `BF_ALL` tailored for general use. */
         BF_DEFAULT = 0xFE3BFFFF,
-        /** One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, INDUSTRIAL_25, BF_CODE_39_Extended and BF_MSI_CODE. */
+        /** One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED and BF_MSI_CODE. */
         BF_ONED = 0x3007FF,
         /** Code 39 format, widely used in various industries for inventory and manufacturing. */
         BF_CODE_39 = 1L << 0,
@@ -95,14 +95,14 @@ namespace Dynamsoft.BarcodeReader.Maui
         /** DotCode, a two-dimensional barcode designed for high-speed printing applications. */
         BF_DOTCODE = 1L << 33,
         /** PharmaCode, a general category that includes both BF_PHARMACODE_ONE_TRACK and BF_PHARMACODE_TWO_TRACK. */
-        BF_PHARMACODE = 1L << 0xC00000000,
+        BF_PHARMACODE = 0xC00000000,
         /** PharmaCode One Track, used in the pharmaceutical industry for packaging control. */
         BF_PHARMACODE_ONE_TRACK = 1L << 34,
         /** PharmaCode Two Track, an extension of PharmaCode for encoding additional data. */
         BF_PHARMACODE_TWO_TRACK = 1L << 35,
         /** Matrix 2 of 5, an older form of barcode used in warehouse sorting and conveyor systems. */
         BF_MATRIX_25 = 1L << 36,
-       /**Combined value of BF2_USPSINTELLIGENTMAIL, BF2_POSTNET, BF2_PLANET, BF2_AUSTRALIANPOST, BF2_RM4SCC, BF_KIX.*/
+       /**Combined value of BF_USPSINTELLIGENTMAIL, BF_POSTNET, BF_PLANET, BF_AUSTRALIANPOST, BF_RM4SCC, BF_KIX.*/
         BF_POSTALCODE = 0x3F0000000000000,
         /** USPS Intelligent Mail, a barcode used by the United States Postal Service to provide greater information and tracking capabilities. */
         BF_USPSINTELLIGENTMAIL = 1L << 52,

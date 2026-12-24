@@ -67,9 +67,9 @@ public enum LocalizationMode : Int
    /**Localizes barcodes by groups of marks.This is optimized for DPM codes. */
    statisticsMarks = 0x20
    /**Localizes barcodes by groups of connected blocks and lines.This is optimized for postal codes. */
-   postalCode = 0x40
+   statisticsPostalCode = 0x40
    /**Localizes barcodes from the centre of the image. Check @ref LM for available argument settings. */
-   centre = 0x80,
+   centre = 0x80
    /**Localizes 1D barcodes fast. Check @ref LM for available argument settings. */
    oneDFastScan = 0x100
    /**Reserved setting for localization mode.*/

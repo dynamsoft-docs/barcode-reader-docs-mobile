@@ -12,7 +12,7 @@ noTitleIndex: true
 
 ## How to Enable GS1 AI Parsing
 
-1. Add code parser task.
+1. Add a code parser task.
 
    ```json
    "CodeParserTaskSettingOptions": [
@@ -78,7 +78,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
    override fun onParsedResultsReceived(result: ParsedResult) {
           // Add your code to use the ParsedResult
    }
@@ -103,7 +103,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
    override fun onCapturedResultReceived(result: CapturedResult) {
           val parsedResult = result.parsedResult
           val decodedBarcodesResult = result.decodedBarcodesResult

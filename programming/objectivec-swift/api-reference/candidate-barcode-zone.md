@@ -50,12 +50,12 @@ The location of the candidate barcode zone within the image represented as a [`D
 ```
 2. 
 ```swift
-var location: DSQuadrilateral? { get set }
+var location: Quadrilateral? { get set }
 ```
 
 ### possibleFormats
 
-The possible format(s) of the barcode in the candidate barcode zone as [`EnumBarcodeFormat`](./enum/barcode-format.html) items.
+The possible format(s) of the barcode in the candidate barcode zone as [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) items.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -67,5 +67,5 @@ The possible format(s) of the barcode in the candidate barcode zone as [`EnumBar
 ```
 2. 
 ```swift
-var possibleFormats: DSBarcodeFormat { get set }
+var possibleFormats: BarcodeFormat { get set }
 ```

@@ -25,8 +25,8 @@ class ECISegment
 | Property | Type | Description |
 | -------- | ---- | ------------|
 | [`eciValue`](#ecivalue) | *int* | The ECI assignment number as defined by ISO/IEC 15424. |
-| [`charsetEncoding`](#charsetencoding) | *int* | The charset encoding name defined by IANA (e.g. "UTF-8", "ISO-8859-1"). |
-| [`startIndex`](#startindex) | *String* | The start index of this ECI segment in the decoded barcode bytes. |
+| [`charsetEncoding`](#charsetencoding) | *String* | The charset encoding name defined by IANA (e.g. "UTF-8", "ISO-8859-1"). |
+| [`startIndex`](#startindex) | *int* | The start index of this ECI segment in the decoded barcode bytes. |
 | [`length`](#length) | *int* | The length (in bytes) of this segment within the decoded barcode bytes. |
 
 ### eciValue

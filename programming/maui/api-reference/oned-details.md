@@ -29,9 +29,9 @@ class OneDCodeDetails
 | [`StartCharsBytes`](#startcharsbytes) | *byte[]?* | The start characters of the 1D barcode in a byte array. |
 | [`StopCharsBytes`](#stopcharsbytes) | *byte[]?* | The stop characters of the 1D barcode in a byte array. |
 | [`CheckDigitBytes`](#checkdigitbytes) | *byte[]?* | The check digit characters of the 1D barcode in a byte array. |
-| [`StartPatternRange`](#startpatternrange) | *ValueTuple<float, float>* | The position range of the start pattern relative to the barcode's location. |
-| [`MiddlePatternRange`](#middlepatternrange) | *ValueTuple<float, float>* | The position range of the middle pattern relative to the barcode's location. |
-| [`EndPatternRange`](#endpatternrange) | *ValueTuple<float, float>* | The position of the end pattern relative to the barcode location. |
+| [`StartPatternRange`](#startpatternrange) | *ValueTuple\<float, float\>* | The position range of the start pattern relative to the barcode's location. |
+| [`MiddlePatternRange`](#middlepatternrange) | *ValueTuple\<float, float\>* | The position range of the middle pattern relative to the barcode's location. |
+| [`EndPatternRange`](#endpatternrange) | *ValueTuple\<float, float\>* | The position of the end pattern relative to the barcode location. |
 
 ### StartCharsBytes
 

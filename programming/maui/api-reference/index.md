@@ -17,7 +17,7 @@ This page provides an overview of the various modules and highlights the most es
 **Dynamsoft.BarcodeReaderBundle.Maui** is built on the Dynamsoft Capture Vision (DCV) framework, which includes multiple modules working together to achieve barcode reading. The hierarchical structure diagram below illustrates the various modules of the DBR SDK (with modules at the top depending on those below).
 
 <div align="center">
-    <p><img src="../../assets/dcv-dbr-dependency.png" width="70%" alt="region-def"></p>
+    <p><img src="../../assets/dcv-dbr-dependency.png" width="70%" alt="dcv-dbr-dependency"></p>
     <p>Module hierarchy of the DBR SDK</p>
 </div>
 
@@ -40,7 +40,7 @@ The table below describes the functionalities of these modules:
 The main class [`CaptureVisionRouter`]({{ site.dcv_maui_api }}capture-vision-router/capture-vision-router.html) acts as the SDK entry point and provides the following essential APIs:
 
 - [Set input]({{ site.dcv_maui_api }}capture-vision-router/multiple-file-processing.html#setinput)
-- [Config capture vision settings]({{ site.dcv_maui_api }}capture-vision-router/settings.html)
+- [Configure capture vision settings]({{ site.dcv_maui_api }}capture-vision-router/settings.html)
 - [Add result receiver]({{ site.dcv_maui_api }}capture-vision-router/multiple-file-processing.html#addresultreceiver)
 - [Start capturing]({{ site.dcv_maui_api }}capture-vision-router/multiple-file-processing.html#startcapturing)
 
@@ -62,9 +62,9 @@ Callback methods that are related to barcode decoding:
 
 Related APIs:
 
-- [`DecodedBarcodesResult`]({{ site.dbr_maui_api }}decoded-barcodes-result.html): All barcodes that decoded from the processed image.
+- [`DecodedBarcodesResult`]({{ site.dbr_maui_api }}decoded-barcodes-result.html): All barcodes decoded from the processed image.
 - [`BarcodeResultItem`]({{ site.dbr_maui_api }}barcode-result-item.html): The barcode decoding result of a single barcode.
 
 ### Camera View
 
-[`CameraView`]({{ site.dce_maui_api }}auxiliary-api/dcecameraview.html) is a view class that is designed for visualizing real-time video streaming and the barcode decoding result. If the [`CameraEnhancer`]({{ site.dce_maui_api }}camera-enhancer.html) is set as the input of your CVR, the decoded barcodes will be highlighted automatically on the [`CameraView`]({{ site.dce_maui_api }}auxiliary-api/dcecameraview.html).
+[`CameraView`]({{ site.dce_maui_api }}camera-view.html) is a view class that is designed for visualizing real-time video streaming and the barcode decoding result. If the [`CameraEnhancer`]({{ site.dce_maui_api }}camera-enhancer.html) is set as the input of your CVR, the decoded barcodes will be highlighted automatically on the [`CameraView`]({{ site.dce_maui_api }}camera-view.html).

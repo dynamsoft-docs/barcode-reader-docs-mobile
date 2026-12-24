@@ -196,7 +196,7 @@ The parity data is obtained by XORing a byte with the ASCII/JIS values of all th
 ```
 2. 
 ```swift
-var parityData: Int { get }
+var parityData: UInt8 { get }
 ```
 
 ### dataMaskPattern

@@ -59,5 +59,5 @@ An array of [`DSBarcodeResultItem`](barcode-result-item.md), which is the basic 
 ```
 2. 
 ```swift
-var items: [DSBarcodeResultItem]? { get }
+var items: [BarcodeResultItem]? { get }
 ```

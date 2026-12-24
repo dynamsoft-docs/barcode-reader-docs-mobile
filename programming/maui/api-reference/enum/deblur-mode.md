@@ -2,7 +2,7 @@
 layout: default-layout
 title: EnumDeblurMode - Dynamsoft Barcode Reader MAUI
 description: Enumeration EnumDeblurMode of DBR MAUI Edition defines the modes for extracting barcode data during the final phase of the barcode decoding process
-keywords: barcode format, MAUI, OneD, QR Code, GS1 Databar
+keywords: deblur mode, MAUI
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: EnumDeblurMode

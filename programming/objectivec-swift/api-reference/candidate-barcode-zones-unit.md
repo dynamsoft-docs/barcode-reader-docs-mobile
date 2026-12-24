@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DSCandidateBarcodeZonesUnit Class - Dynamsoft Barcode Reader iOS Edition
-description: DSCandidateBarcodeZonesUnit class of Dynamsoft Barcode Reader iOS represents a unit that contains candidate barcode zones unit. It inherits from the DSIntermediateResultUnit class.
+description: DSCandidateBarcodeZonesUnit class of Dynamsoft Barcode Reader iOS represents a unit that contains candidate barcode zones. It inherits from the DSIntermediateResultUnit class.
 keywords: candidate barcode zone, DSCandidateBarcodeZonesUnit, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -10,7 +10,7 @@ breadcrumbText: DSCandidateBarcodeZonesUnit
 
 # DSCandidateBarcodeZonesUnit Class
 
-`DSCandidateBarcodeZonesUnit` extends the [`DSIntermediateResultUnit`]({{ site.dcvb_ios_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains a candidate barcode zone.
+`DSCandidateBarcodeZonesUnit` extends the [`DSIntermediateResultUnit`]({{ site.dcvb_ios_api }}core/intermediate-results/intermediate-result-unit.html) class and represents a unit which contains candidate barcode zones.
 
 ## Definition
 
@@ -101,7 +101,7 @@ Returns the [`DSCandidateBarcodeZone`](candidate-barcode-zone.md) from the full 
 ```
 2. 
 ```swift
-func getCandidateBarcodeZone(index: Int) -> CandidateBarcodeZone?
+func getCandidateBarcodeZone(_ index: Int) -> CandidateBarcodeZone?
 ```
 
 **Parameters**
@@ -143,7 +143,7 @@ Removes the [`DSCandidateBarcodeZone`](candidate-barcode-zone.md) at the specifi
 ```
 2. 
 ```swift
-func removeCandidateBarcodeZone(index: Int) -> Int
+func removeCandidateBarcodeZone(_ index: Int) -> Int
 ```
 
 **Parameters**
@@ -169,7 +169,7 @@ Adds a [`CandidateBarcodeZone`](candidate-barcode-zone.md) to the candidate barc
 ```
 2. 
 ```swift
-func addCandidateBarcodeZone(barcodeZone: CandidateBarcodeZone, matrixToOriginalImage: CGAffineTransform) -> Int
+func addCandidateBarcodeZone(_ barcodeZone: CandidateBarcodeZone, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -198,7 +198,7 @@ Sets the [`CandidateBarcodeZone`](candidate-barcode-zone.md) at the specified in
 ```
 2. 
 ```swift
-func setCandidateBarcodeZone(index: Int, barcodeZone: CandidateBarcodeZone, matrixToOriginalImage: CGAffineTransform) -> Int
+func setCandidateBarcodeZone(_ index: Int, barcodeZone: CandidateBarcodeZone, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -207,7 +207,7 @@ func setCandidateBarcodeZone(index: Int, barcodeZone: CandidateBarcodeZone, matr
 
 `barcodeZone`: The candidate barcode zone to be set.
 
-`matrixToOriginalImage`: The `CGAffineTransfrom` transformation matrix of the original image.
+`matrixToOriginalImage`: The `CGAffineTransform` transformation matrix of the original image.
 
 **Return Value**
 

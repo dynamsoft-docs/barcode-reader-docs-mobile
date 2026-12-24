@@ -109,16 +109,12 @@ Set the text of the decoded barcode. The barcode bytes are changed as well to re
 ```
 2. 
 ```swift
-func setText(text: String)
+func setText(_ text: String)
 ```
 
 **Parameters**
 
 `[in] text`: The text to be set for the decoded barcode.
-
-**Return Value**
-
-Returns the `ErrorCode` if it fails. Otherwise, returns 0.
 
 ### getBytes
 
@@ -134,7 +130,7 @@ Returns the raw bytes of the decoded barcode.
 ```
 2. 
 ```swift
-func getBytes() -> NSData
+func getBytes() -> Data
 ```
 
 **Return Value**
@@ -155,16 +151,12 @@ Set the raw bytes of the decoded barcode. The text of the barcode will change to
 ```
 2. 
 ```swift
-func setBytes(bytes: NSData)
+func setBytes(_ bytes: Data)
 ```
 
 **Parameters**
 
 `[in] bytes`: The bytes of the decoded barcode.
-
-**Return Value**
-
-Returns the `ErrorCode` if it fails. Otherwise, returns 0.
 
 ### getFormat
 
@@ -208,10 +200,6 @@ func setFormat(_ format: BarcodeFormat)
 
 `[in] format`: The format of the decoded barcode.
 
-**Return Value**
-
-Returns the `ErrorCode` if it fails. Otherwise, returns 0.
-
 ### getConfidence
 
 Returns the confidence score of the decoded barcode.
@@ -254,13 +242,9 @@ func setConfidence(_ confidence: NSInteger)
 
 `[in] confidence`: The confidence of the decoded barcode.
 
-**Return Value**
-
-Returns the `ErrorCode` if it fails. Otherwise, returns 0.
-
 ### getFormatString
 
-Returns the format of the decode barcode as a string.
+Returns the format of the decoded barcode as a string.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -344,7 +328,7 @@ A [`DSBarcodeDetails`](barcode-details.md) object representing the details of th
 
 ### getExtendedBarcodeResults
 
-Returns the extended barcode result(s) of the decoded barcode as a [`DSExtendedBarcodeResult`](auxiliary-iExtendedResult.md) object. Please visit the `DSExtendedBarcodeResult` page to learn more of what information is contained there.
+Returns the extended barcode result(s) of the decoded barcode as an array of [`DSExtendedBarcodeResult`](auxiliary-iExtendedResult.md) objects. Please visit the `DSExtendedBarcodeResult` page to learn more of what information is contained there.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -444,7 +428,7 @@ Sets the location of the decoded barcode.
 ```
 2. 
 ```swift
-func setLocation(_ location: DSQuadrilateral)
+func setLocation(_ location: Quadrilateral) -> Int
 ```
 
 **Parameters**

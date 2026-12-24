@@ -44,22 +44,22 @@ The following methods are inherited from class [`DecodedBarcodeElement`](decoded
 | [`isMirrored`](decoded-barcode-element.md#ismirrored) | Specifies if the decoded barcode is mirrored or not. |
 | [`getFormat`](decoded-barcode-element.md#getformat) | Returns the format of the decoded barcode. |
 | [`setFormat`](decoded-barcode-element.md#setformat) | Set the format of the decoded barcode. |
-| [`getFormatString`](decoded-barcode-element.md#getformatstring) | Returns the format of the decode barcode as a string. |
+| [`getFormatString`](decoded-barcode-element.md#getformatstring) | Returns the format of the decoded barcode as a string. |
 | [`getAngle`](decoded-barcode-element.md#getangle) | Returns the orientation angle of the barcode. |
 | [`getModuleSize`](decoded-barcode-element.md#getmodulesize) | Returns the module size of the decoded barcode. |
 | [`getConfidence`](decoded-barcode-element.md#getconfidence) | Returns the confidence score of the decoded barcode. |
 | [`setConfidence`](decoded-barcode-element.md#setconfidence) | Set the confidence score of the barcode recognition result. |
 | [`getDetails`](decoded-barcode-element.md#getdetails) | Returns the `BarcodeDetails` of the decoded barcode. |
 | [`getExtendedBarcodeResults`](decoded-barcode-element.md#getextendedbarcoderesults) | Returns the extended barcode results of the decoded barcode. |
+| [`setLocation`](decoded-barcode-element.md#setlocation) | Sets the location of the decoded barcode. |
 
 The following methods are inherited from class [`RegionObjectElement`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html).
 
 | Method | Description |
 | ------ | ----------- |
 | [`getLocation`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html#getlocation) | Gets the location of the region object, represented as a [`Quadrilateral`]({{ site.dcvb_android_api }}core/basic-structures/quadrilateral.html). |
-| [`setLocation`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html#setlocation) | Sets the location of the region object, represented as a [`Quadrilateral`]({{ site.dcvb_android_api }}core/basic-structures/quadrilateral.html). |
 | [`getReferencedElement`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html#getreferencedelement) | Gets the referenced element that supports the capturing of this element. |
-| [`getRegionObjectElementType`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html#getregionobjectelementtype) | The type of the region object element, defined by the enumeration `EnumRegionObjectElementType`. |
+| [`getType`]({{ site.dcvb_android_api }}core/intermediate-results/region-object-element.html#gettype) | The type of the region object element, defined by the enumeration `EnumRegionObjectElementType`. |
 
 ### getExtendedBarcodeResultType
 
@@ -72,7 +72,7 @@ int getExtendedBarcodeResultType();
 
 **Return Value**
 
-A [`EnumExtendedBarcodeResultType`]({{ site.dbr_android_api }}enum/extended-barcode-result-type.html?lang=android) item representing the extended barcode result type.
+An [`EnumExtendedBarcodeResultType`]({{ site.dbr_android_api }}enum/extended-barcode-result-type.html?lang=android) item representing the extended barcode result type.
 
 ### getDeformation
 
@@ -100,7 +100,7 @@ An integer representing the clarity/quality level of the barcode zone.
 
 ### getSamplingImage
 
-Returns the sampling image of the decoded barcode as a [`ImageData`]({{ site.dcvb_android_api }}core/basic-structures/image-data.html) object.
+Returns the sampling image of the decoded barcode as an [`ImageData`]({{ site.dcvb_android_api }}core/basic-structures/image-data.html) object.
 
 ```java
 ImageData getSamplingImage();

@@ -52,7 +52,7 @@ Quadrilateral location;
 
 ### format
 
-A [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) enum that represents the format of the deformation-resisted barcode.
+An [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) enum that represents the format of the deformation-resisted barcode.
 
 ```java
 long format;

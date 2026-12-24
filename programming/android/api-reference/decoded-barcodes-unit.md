@@ -94,7 +94,7 @@ int setDecodedBarcode(DecodedBarcodeElement element, Matrix matrixToOriginalImag
 
 **Parameters**
 
-`decodedBarcode`: A `DecodedBarcodeElement` to replace all the decoded barcodes of the unit.
+`element`: A `DecodedBarcodeElement` to replace all the decoded barcodes of the unit.
 
 `matrixToOriginalImage`: The transformation matrix to convert the decoded barcode object to the original image.
 

@@ -145,10 +145,6 @@ func setPossibleFormats(_ possibleFormats: BarcodeFormat)
 
 `[in] possibleFormats`: The possible [DSBarcodeFormat]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,swift) of the localized barcode.
 
-**Return Value**
-
-Returns the `ErrorCode` if it fails. Otherwise, returns 0.
-
 ### getPossibleFormatsString
 
 Returns the possible format(s) of the localized barcode as a string, with each format split by a comma (","). Since the barcode has not been decoded yet, the exact format is not yet determined.
@@ -205,7 +201,7 @@ Sets the location of the localized barcode.
 ```
 2. 
 ```swift
-func setLocation(_ location: DSQuadrilateral)
+func setLocation(_ location: Quadrilateral) -> Int
 ```
 
 **Parameters**

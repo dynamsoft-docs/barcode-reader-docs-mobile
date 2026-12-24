@@ -34,8 +34,8 @@ class SimplifiedBarcodeReaderSettings
 | [`MinBarcodeTextLength`](#minbarcodetextlength) | *int* | Set the minimum barcode result text length. |
 | [`BarcodeTextRegExPattern`](#barcodetextregexpattern) | *String* | Set a RegEx pattern for the barcode text. |
 | [`MaxThreadsInOneTask`](#maxthreadsinonetask) | *int* | Set the max available threads for one task. |
-| [`GrayscaleTransformationModes`](#grayscaletransformationmodes) | *GrayscaleTransformationMode[]* | Set the grayscale transformation mode with an array of `EnumGrayscaleTransformationMode`. It controls whether to decode  inverted barcodes. |
-| [`GrayscaleEnhancementModes`](#grayscaleenhancementmodes) | *GrayscaleEnhancementMode[]* | Set the grayscale enhancement mode with an array of `EnumGrayscaleEnhancementModes`. |
+| [`GrayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | Set the grayscale transformation mode with an array of `EnumGrayscaleTransformationMode`. It controls whether to decode  inverted barcodes. |
+| [`GrayscaleEnhancementModes`](#grayscaleenhancementmodes) | *EnumGrayscaleEnhancementMode[]* | Set the grayscale enhancement mode with an array of `EnumGrayscaleEnhancementMode`. |
 | [`ScaleDownThreshold`](#scaledownthreshold) | *int* | Set the threshold for image shrinking. |
 
 ### BarcodeFormatIds
@@ -70,7 +70,7 @@ EnumLocalizationMode[] LocalizationModes { get; set; }
 
 **Remarks**
 
-Some of the localization modes are specially optimized for certain barcode formats. For example, statistic marks for DPM barcodes and statistic postal code for postal code. If you want to further improve the read rate of certain barcodes, you can read the parameter reference of [LocalizationModes](enum/localization-mode.md) for more information.
+Some of the localization modes are specially optimized for certain barcode formats. For example, statistics marks for DPM barcodes and statistics postal code for postal codes. If you want to further improve the read rate of certain barcodes, you can read the parameter reference of [LocalizationModes](enum/localization-mode.md) for more information.
 
 ### DeblurModes
 
@@ -90,7 +90,7 @@ int MinResultConfidence { get; set; }
 
 **Remarks**
 
-The default `minresultConfidence` value is 30.
+The default `MinResultConfidence` value is 30.
 
 ### MinBarcodeTextLength
 
@@ -126,10 +126,10 @@ EnumGrayscaleTransformationMode[] GrayscaleTransformationModes { get; set; }
 
 **Remarks**
 
-- [ GTM_ORIGINAL ]: Process the original coloured barcode only.
-- [ GTM_INVERTED ]: Process the inverted coloured barcode only.
-- [ GTM_ORIGINAL, GTM_INVERTED ]: Process both the original and inverted coloured barcode. The library will search for the original coloured barcode first.
-- [ GTM_INVERTED, GTM_ORIGINAL ]: Process both the original and inverted coloured barcode. The library will search for the inverted coloured barcode first.
+- [ GTM_ORIGINAL ]: Process the original colored barcode only.
+- [ GTM_INVERTED ]: Process the inverted colored barcode only.
+- [ GTM_ORIGINAL, GTM_INVERTED ]: Process both the original and inverted colored barcode. The library will search for the original colored barcode first.
+- [ GTM_INVERTED, GTM_ORIGINAL ]: Process both the original and inverted colored barcode. The library will search for the inverted colored barcode first.
 
 ### GrayscaleEnhancementModes
 
@@ -141,7 +141,7 @@ EnumGrayscaleEnhancementMode[] GrayscaleEnhancementModes { get; set; }
 
 ### ScaleDownThreshold
 
-Set the threshold for image shrinking when dealing with large images to help with the memory overhead. If both the width and height are larger then the threshold, the image is shrinked by half.
+Set the threshold for image shrinking when dealing with large images to help with the memory overhead. If both the width and height are larger than the threshold, the image is shrunk by half.
 
 ```csharp
 int ScaleDownThreshold { get; set; }

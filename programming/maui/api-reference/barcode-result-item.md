@@ -10,7 +10,7 @@ breadcrumbText: BarcodeResultItem
 
 # BarcodeResultItem Class
 
-The `BarcodeResultItem` class represents a barcode result item decoded by the barcode reader. It is derived from [`CapturedResultItem`]({{ site.dcvb_maui_api }}core/basic-structures/captured-result-item.html).
+The `BarcodeResultItem` class represents a barcode result item decoded by the barcode reader. It is derived from [`CapturedResultItem`]({{ site.dcvb_maui_api }}core/captured-result-item.html).
 
 ## Definition
 
@@ -19,7 +19,7 @@ The `BarcodeResultItem` class represents a barcode result item decoded by the ba
 *Assembly:* Dynamsoft.BarcodeReader.Maui
 
 ```csharp
-class BarcodeResultItem extends CapturedResultItem
+class BarcodeResultItem : CapturedResultItem
 ```
 
 ## Properties
@@ -28,8 +28,8 @@ class BarcodeResultItem extends CapturedResultItem
 | -------- | ---- | ----------- |
 | [`Format`](#format) | *[EnumBarcodeFormat]({{ site.dbr_maui_api }}enum/barcode-format.html)* | Get the format of the barcode. |
 | [`FormatString`](#formatstring) | *string* | Get the format text of the barcode. |
-| [`Text`](#text) | *string* | Get the decode text of the barcode. |
-| [`Bytes`](#bytes) | *byte[]* | Get the decode byte of the barcode. |
+| [`Text`](#text) | *string* | Get the decoded text of the barcode. |
+| [`Bytes`](#bytes) | *byte[]* | Get the decoded bytes of the barcode. |
 | [`Location`](#location) | *Quadrilateral* | Get the location of the barcode. |
 | [`Confidence`](#confidence) | *int* | Get the confidence of the decoding result. |
 | [`Angle`](#angle) | *int* | Get the rotation angle of the barcode. |
@@ -97,7 +97,7 @@ int Confidence { get; }
 
 ### Angle
 
-If the barcode is captured at an angle, this method returns the rotation angle of the barcode.
+If the barcode is captured at an angle, this property returns the rotation angle of the barcode.
 
 ```csharp
 int Angle { get; }

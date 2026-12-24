@@ -27,7 +27,7 @@ NS_SWIFT_NAME(DecodedBarcodesUnit)
 ```
 2. 
 ```swift
-class DecodedBarcodesUnit: DSIntermediateResultUnit
+class DecodedBarcodesUnit: IntermediateResultUnit
 ```
 
 ## Methods
@@ -42,7 +42,7 @@ class DecodedBarcodesUnit: DSIntermediateResultUnit
 
 The following methods are inherited from [`DSIntermediateResultUnit`]({{ site.dcvb_ios_api }}core/intermediate-results/intermediate-result-unit.html).
 
-{%- include api-reference/region-object-element-ios.md -%}
+{%- include api-reference/intermediate-result-unit-ios.md -%}
 
 ### getDecodedBarcodes
 
@@ -58,7 +58,7 @@ Returns all the barcodes that are decoded from the image as an array of [`DSDeco
 ```
 2. 
 ```swift
-func getDecodedBarcodes() -> [DSDecodedBarcodeElement]?
+func getDecodedBarcodes() -> [DecodedBarcodeElement]?
 ```
 
 **Return Value**
@@ -100,7 +100,7 @@ Returns the [`DSDecodedBarcodeElement`](decoded-barcode-element.md) at the speci
 ```
 2. 
 ```swift
-func getDecodedBarcode(index: NSInteger) -> DSDecodedBarcodeElement?
+func getDecodedBarcode(_ index: Int) -> DecodedBarcodeElement?
 ```
 
 **Parameters**
@@ -143,7 +143,7 @@ Set the [`DSDecodedBarcodeElement`](decoded-barcode-element.md) of the `DSDecode
 ```
 2. 
 ```swift
-func setDecodedBarcode(element: DSDecodedBarcodeElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func setDecodedBarcode(_ element: DecodedBarcodeElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

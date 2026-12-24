@@ -30,7 +30,7 @@ mCamera.setFocus(new PointF(0.5f,0.5f));
 ```
 2. 
 ```kotlin
-cameraEnhancer.setFocus(PointF(0.5f,0.5f))
+mCamera.setFocus(PointF(0.5f,0.5f))
 ```
 
 Optionally, you can specify the focus mode when triggering auto-focus.
@@ -49,8 +49,8 @@ mCamera.setFocus(new PointF(0.5f,0.5f), EnumFocusMode.FM_CONTINUOUS_AUTO);
 ```
 2. 
 ```kotlin
-cameraEnhancer.setFocus(PointF(0.5f,0.5f), EnumFocusMode.FM_CONTINUOUS_AUTO)
-cameraEnhancer.setFocus(PointF(0.5f,0.5f), EnumFocusMode.FM_LOCKED)
+mCamera.setFocus(PointF(0.5f,0.5f), EnumFocusMode.FM_CONTINUOUS_AUTO)
+mCamera.setFocus(PointF(0.5f,0.5f), EnumFocusMode.FM_LOCKED)
 ```
 
 ### Enhanced Focus

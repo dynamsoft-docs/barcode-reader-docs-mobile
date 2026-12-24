@@ -28,8 +28,8 @@ class BarcodeResultItem extends CapturedResultItem
 | ------ | ----------- |
 | [`getFormat`](#getformat) | Returns the format of the barcode. |
 | [`getFormatString`](#getformatstring) | Returns the format text of the barcode. |
-| [`getText`](#gettext) | Returns the decode text of the barcode. |
-| [`getBytes`](#getbytes) | Returns the decode byte of the barcode. |
+| [`getText`](#gettext) | Returns the decoded text of the barcode. |
+| [`getBytes`](#getbytes) | Returns the decoded bytes of the barcode. |
 | [`getLocation`](#getlocation) | Returns the location of the barcode. |
 | [`getConfidence`](#getconfidence) | Returns the confidence of the decoding result. |
 | [`getAngle`](#getangle) | Returns the rotation angle of the barcode. |
@@ -45,7 +45,7 @@ The following methods are inherited from [`CapturedResultItem`]({{ site.dcvb_and
 | Method | Description |
 | ------ | ----------- |
 | [`getType`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html#gettype) | Get the type of the captured result item, indicating what kind of data it represents. |
-| [`getReferencedItem`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html#getreferenceditem) | Get a property of type `CapturedResultItem` that represents a reference to another captured result item. |
+| [`getReferenceItem`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html#getreferenceitem) | Get a property of type `CapturedResultItem` that represents a reference to another captured result item. |
 | [`getTargetROIDefName`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html#gettargetroidefname) | Gets the name of the [`TargetROIDef`]({{ site.dcvb_parameters_reference }}target-roi-def/) object which includes a task that generated the result. |
 | [`getTaskName`]({{ site.dcvb_android_api }}core/basic-structures/captured-result-item.html#gettaskname) | The name of the task that generated the result. |
 
@@ -167,7 +167,7 @@ boolean isDPM()
 
 **Return Value**
 
-A `BOOL` value describing whether the barcode is a DPM code or not.
+A `boolean` value describing whether the barcode is a DPM code or not.
 
 ### isMirrored
 
@@ -179,7 +179,7 @@ boolean isMirrored()
 
 **Return Value**
 
-A `BOOL` value describing whether the barcode is mirrored or not.
+A `boolean` value describing whether the barcode is mirrored or not.
 
 ### isInverted
 

@@ -18,7 +18,7 @@ You might get "Could not find a part of the path 'C:\Users\admin\.nuget\packages
 
 The long path belongs to the iOS xcframework of the package. If you only want to run Android on Windows, you can use this solution.
 
-Remove iOS platform from your project via the project file.
+Remove the iOS platform from your project via the project file.
 
 ```xml
 <PropertyGroup>

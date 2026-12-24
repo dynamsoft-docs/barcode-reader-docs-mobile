@@ -25,7 +25,7 @@ BarcodeScanner provides a set of UI elements that you can easily customize.
 
 - Torch button: A clickable button that turns the torch on or off.
 - Camera toggle button: A clickable button that switches the front/back-facing camera.
-- Close button: Stops barcode scanning and returns to the previous activity.
+- Close button: Stops barcode scanning and returns to the previous view.
 
 
 <div class="sample-code-prefix"></div>
@@ -49,5 +49,5 @@ cameraView?.cameraToggleButtonVisible = true
 **Related APIs**
 
 - [`CameraView`]({{ site.dce_ios }}auxiliary-api/dcecameraview.html)
-  - [setTorchButtonVisible]({{ site.dce_ios }}auxiliary-api/dcecameraview.html#settorchbuttonvisible)
-  - [setCameraToggleButtonVisible]({{ site.dce_ios }}auxiliary-api/dcecameraview.html#setcameratogglebuttonvisible)
+  - [torchButtonVisible]({{ site.dce_ios }}auxiliary-api/dcecameraview.html#torchbuttonvisible)
+  - [cameraToggleButtonVisible]({{ site.dce_ios }}auxiliary-api/dcecameraview.html#cameratogglebuttonvisible)

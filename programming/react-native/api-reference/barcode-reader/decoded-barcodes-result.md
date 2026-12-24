@@ -2,7 +2,7 @@
 layout: default-layout
 title: DecodedBarcodesResult Class - Dynamsoft Capture Vision React Native Edition
 description: "Learn what DecodedBarcodesResult does in Dynamsoft Barcode Reader React Native API, including its purpose, key data, and how it supports capture workflows."
-keywords: GetOriginalImageHashId, GetItemsCount, GetErrorCode, DecodedBarcodesResult, api reference, barcode result, capture, flutter
+keywords: GetOriginalImageHashId, GetItemsCount, GetErrorCode, DecodedBarcodesResult, api reference, barcode result, capture
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: DecodedBarcodesResult
@@ -24,7 +24,7 @@ interface DecodedBarcodesResult extends CapturedResultBase
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`items`](#items) | *List\<BarcodeResultItem\>?* | A list of [`BarcodeResultItem`](barcode-result-item.md), the basic unit representing a single barcode result. |
+| [`items`](#items) | *Array\<BarcodeResultItem\>?* | A list of [`BarcodeResultItem`](barcode-result-item.md), the basic unit representing a single barcode result. |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_react_native_api }}core/captured-result-base.html):
 
@@ -32,7 +32,7 @@ The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_r
 | ---------- | ----- | ----------- |
 | [`originalImageHashId`]({{ site.dcv_react_native_api }}core/captured-result-base.html#originalimagehashid) | *string* | The hash id of the original image. |
 | [`originalImageTag`]({{ site.dcv_react_native_api }}core/captured-result-base.html#originalimagetag) | [*ImageTag*]({{ site.dcv_react_native_api }}core/image-tag.html) \| *null* | The tag of the original image that produced this result. |
-| [`rotationTransformMatrix`]({{ site.dcv_react_native_api }}core/captured-result-base.html#rotationtransformmatrix) | *Array<number>* | The rotation transformation matrix of the original image relative to the rotated image. |
+| [`rotationTransformMatrix`]({{ site.dcv_react_native_api }}core/captured-result-base.html#rotationtransformmatrix) | *Array\<number\>* | The rotation transformation matrix of the original image relative to the rotated image. |
 | [`errorCode`]({{ site.dcv_react_native_api }}core/captured-result-base.html#errorcode) | *number* | The error code of this result. |
 | [`errorMessage`]({{ site.dcv_react_native_api }}core/captured-result-base.html#errormessage) | *string* | The error message of this result. |
 

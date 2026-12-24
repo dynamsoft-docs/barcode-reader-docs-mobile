@@ -18,14 +18,14 @@ codeAutoHeight: true
 @Retention(RetentionPolicy.CLASS)
 public @interface EnumBarcodeFormat {
    /**All supported formats in BarcodeFormat.*/
-   public static final long BF_ALL = 0xFFFFFFFEFFFFFFFF;
+   public static final long BF_ALL = 0xFFFFFFFEFFFFFFFFL;
    /**The default settings.*/
    public static final long BF_DEFAULT = 0xFE3BFFFFL;
-   /**Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_Extended, BF_CODE_93, BF_EAN_13, BF_EAN_8, INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE.*/
+   /**Combined value of BF_CODABAR, BF_CODE_128, BF_CODE_39, BF_CODE_39_EXTENDED, BF_CODE_93, BF_EAN_13, BF_EAN_8, BF_INDUSTRIAL_25, BF_ITF, BF_UPC_A, BF_UPC_E, BF_MSI_CODE.*/
    public static final long BF_ONED = 0x3007FFL;
    /**Combined value of BF_GS1_DATABAR_OMNIDIRECTIONAL, BF_GS1_DATABAR_TRUNCATED, BF_GS1_DATABAR_STACKED, BF_GS1_DATABAR_STACKED_OMNIDIRECTIONAL, BF_GS1_DATABAR_EXPANDED, BF_GS1_DATABAR_EXPANDED_STACKED, BF_GS1_DATABAR_LIMITED*/
    public static final long BF_GS1_DATABAR = 0x3F800L;
-   /**Disable all barcode format.*/
+   /**Disable all barcode formats.*/
    public static final long BF_NULL = 0L;
    /**Code 39.*/
    public static final long BF_CODE_39 = 1L << 0;
@@ -71,9 +71,9 @@ public @interface EnumBarcodeFormat {
    public static final long BF_MSI_CODE = 1L << 20;
    /**Code 11.*/
    public static final long BF_CODE_11 = 1L << 21;
-   /**Decode barcode with 2 digital addons.*/
+   /**Decode barcode with 2-digit add-ons.*/
    public static final long BF_TWO_DIGIT_ADD_ON = 1L << 22;
-   /**Decode barcode with 5 digital addons.*/
+   /**Decode barcode with 5-digit add-ons.*/
    public static final long BF_FIVE_DIGIT_ADD_ON = 1L << 23;
    /**Code 32*/
    public static final long BF_CODE_32 =  1L << 24;
@@ -99,12 +99,12 @@ public @interface EnumBarcodeFormat {
    public static final long BF_PHARMACODE = 0xC00000000L;
    /**Pharma code with one track.*/
    public static final long BF_PHARMACODE_ONE_TRACK = 1L << 34;
-   /**Pharma code with two track.*/
+   /**Pharma code with two tracks.*/
    public static final long BF_PHARMACODE_TWO_TRACK = 1L << 35;
    /**Matrix25.*/
    public static final long BF_MATRIX_25 = 1L << 36;
    /**Combined value of BF_USPSINTELLIGENTMAIL, BF_POSTNET, BF_PLANET, BF_AUSTRALIANPOST, BF_RM4SCC, BF_KIX.*/
-   public static final long BF_POSTALCODE = 0x3F0000000000000;
+   public static final long BF_POSTALCODE = 0x3F0000000000000L;
    /**USPS Intelligent Mail barcode.*/
    public static final long BF_USPSINTELLIGENTMAIL = 1L << 52;
    /**Postnet barcode.*/

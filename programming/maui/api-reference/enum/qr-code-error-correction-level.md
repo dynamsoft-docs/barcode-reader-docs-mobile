@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: EnumQRCodeErrorCorrectionLevel - Dynamsoft Barcode Reader MAUI Enumerations
-description: The enumeration QRCodeErrorCorrectionLevel of Dynamsoft Barcode Reader MAUI ediiton describes the error correction level when processing the QR code.
+description: The enumeration QRCodeErrorCorrectionLevel of Dynamsoft Barcode Reader MAUI edition describes the error correction level when processing the QR code.
 keywords: QR code error correction level
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -14,7 +14,7 @@ codeAutoHeight: true
 
 `EnumQRCodeErrorCorrectionLevel` describes the error correction level when processing the QR code.
 
-```java
+```csharp
 namespace Dynamsoft.BarcodeReader.Maui
 {
    public enum EnumQRCodeErrorCorrectionLevel : int

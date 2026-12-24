@@ -60,7 +60,7 @@ Defines a combined value of enumeration [`BarcodeFormat`]({{ site.dbr_ios_api }}
 ```
 2. 
 ```swift
-var barcodeFormatIds: DSBarcodeFormat { get set }
+var barcodeFormatIds: BarcodeFormat { get set }
 ```
 
 ## expectedBarcodesCount
@@ -82,9 +82,9 @@ var expectedBarcodesCount: Int { get set }
 
 **Remarks**
 * Set `expectedBarcodesCount` to 0 if the barcode count is unknown. The library will try to find at least 1 barcode.
-* Set `expectedBarcodesCount` to 1 to reach the highest speed for processing single barcode.
+* Set `expectedBarcodesCount` to 1 to reach the highest speed for processing a single barcode.
 * Set `expectedBarcodesCount` to "n" if there will be "n" barcodes to process from an image.
-* Set `expectedBarcodesCount` to the highest expected value if there exists multiple barcodes but the exact count is not confirmed.
+* Set `expectedBarcodesCount` to the highest expected value if there exist multiple barcodes but the exact count is not confirmed.
 
 ## localizationModes
 
@@ -147,7 +147,7 @@ var minResultConfidence: Int { get set }
 
 **Remarks**
 
-The default `minresultConfidence` value is 30. A typically accurate result that is returned by the library will be no less than 30, so that is why 30 is the default value for `minResultConfidence`.
+The default `minResultConfidence` value is 30. A typically accurate result that is returned by the library will be no less than 30, so that is why 30 is the default value for `minResultConfidence`.
 
 ## minBarcodeTextLength
 
@@ -214,7 +214,7 @@ Sets which grayscale transformation mode(s) the library will employ when reading
 ```
 2. 
 ```swift
-var grayscaleTransformationModes: [DSGrayscaleTransformationMode]? { get set }
+var grayscaleTransformationModes: [GrayscaleTransformationMode]? { get set }
 ```
 
 **Remarks**
@@ -235,7 +235,7 @@ Sets which grayscale enhancement mode(s) the library will use when reading barco
 ```
 2. 
 ```swift
-var grayscaleEnhancementModes: [DSGrayscaleEnhancementModes]? { get set }
+var grayscaleEnhancementModes: [GrayscaleEnhancementMode]? { get set }
 ```
 
 **Remarks**
@@ -244,7 +244,7 @@ This parameter can be quite powerful if used properly. To learn more about this 
 
 ### scaleDownThreshold
 
-Set the threshold for image shrinking when dealing with large images to help with the memory overhead. If both the width and height are larger then the threshold, the image is shrinked by half.
+Set the threshold for image shrinking when dealing with large images to help with the memory overhead. If both the width and height are larger than the threshold, the image is shrunk by half.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

@@ -29,7 +29,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
     override fun onDecodedBarcodesReceived(result: DecodedBarcodesResult) {
         // Add your code to use the DecodedBarcodesResult
     }
@@ -53,7 +53,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
     override fun onParsedResultsReceived(result: ParsedResult) {
         // Add your code to use the ParsedResult
     }
@@ -77,7 +77,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
     override fun onCapturedResultReceived(result: CapturedResult) {
         // You can get both ParsedResult and DecodedBarcodesResult
         val parsedResult = result.parsedResult
@@ -118,7 +118,7 @@ for (barcodeResultItem in barcodeResultItems) {
 
 ## Receive Results from IntermediateResultReceiver
 
-To use `IntermediateResultReceiver`, you need to get the `IntermediateResultManager` from `CaptureVisionRouter` first. Then, you can add result receiver to the `IntermediateResultManager` for receiving intermediate results.
+To use `IntermediateResultReceiver`, you need to get the `IntermediateResultManager` from `CaptureVisionRouter` first. Then, you can add a result receiver to the `IntermediateResultManager` for receiving intermediate results.
 
 <div class="sample-code-prefix"></div>
 >- Java
@@ -142,7 +142,7 @@ mRouter.getIntermediateResultManager().addResultReceiver(new IntermediateResultR
 ```
 2. 
 ```kotlin
-cvr.intermediateResultManager.addResultReceiver(object: IntermediateResultReceiver
+mRouter.intermediateResultManager.addResultReceiver(object: IntermediateResultReceiver
 {
    override fun onLocalizedBarcodesReceived(
           unit: LocalizedBarcodesUnit,

@@ -1,8 +1,8 @@
 ---
 layout: default-layout
 title: BarcodeScanner Class - Dynamsoft Barcode Reader React Native Edition
-description: BarcodeScanner of DynamsoftBarcodeScanner React Native is an activity class that implements barcode scanning features.
-keywords: Barcode, scanner, activity
+description: BarcodeScanner of DynamsoftBarcodeScanner React Native is a class that implements barcode scanning features.
+keywords: Barcode, scanner
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: BarcodeScanner
@@ -24,7 +24,7 @@ class BarcodeScanner
 
 ### launch
 
-This function initiates the barcode scanning process by launching a new page (Activity on Android/ViewController on iOS) that displays the camera stream and any other associated UI elements that help with the scanning process. The launch method accepts an optional [`BarcodeScannerConfig`](barcode-scanner-config.md) configuration object that allows the developer to customize the scanner's behaviour and UI. 
+This function initiates the barcode scanning process by launching a new page (Activity on Android/ViewController on iOS) that displays the camera stream and any other associated UI elements that help with the scanning process. The launch method accepts an optional [`BarcodeScanConfig`](barcode-scanner-config.md) configuration object that allows the developer to customize the scanner's behaviour and UI. 
 
 ```tsx
 static async launch(config?: BarcodeScanConfig): Promise<BarcodeScanResult>

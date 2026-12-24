@@ -35,7 +35,7 @@ class DecodedBarcodeElement extends RegionObjectElement
 | [`isInverted`](#isinverted) | Indicates whether the barcode image has light bars on a dark background. |
 | [`getFormat`](#getformat) | Returns the format of the decoded barcode. |
 | [`setFormat`](#setformat) | Set the format of the decoded barcode. |
-| [`getFormatString`](#getformatstring) | Returns the format of the decode barcode as a string. |
+| [`getFormatString`](#getformatstring) | Returns the format of the decoded barcode as a string. |
 | [`getAngle`](#getangle) | Returns the orientation angle of the barcode. |
 | [`getModuleSize`](#getmodulesize) | Returns the module size of the decoded barcode. |
 | [`getConfidence`](#getconfidence) | Returns the confidence score of the decoded barcode. |
@@ -107,7 +107,7 @@ boolean isDPM();
 
 **Return Value**
 
-A `BOOL` value describing whether the barcode is a DPM code or not.
+A `boolean` value describing whether the barcode is a DPM code or not.
 
 ### isMirrored
 
@@ -119,7 +119,7 @@ boolean isMirrored();
 
 **Return Value**
 
-A `BOOL` value describing whether the barcode is mirrored or not.
+A `boolean` value describing whether the barcode is mirrored or not.
 
 ### isInverted
 
@@ -139,19 +139,20 @@ Introduced in Dynamsoft Capture Vision Bundle 3.6.6000 and Dynamsoft Barcode Rea
 
 ### getFormat
 
-Returns the format of the decoded barcode as a [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item.
+Returns the format of the decoded barcode as an [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item.
 
 ```java
-EnumBarcodeFormat getFormat();
+@EnumBarcodeFormat
+long getFormat();
 ```
 
 **Return Value**
 
-A [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item representing the format of the decoded barcode.
+An [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item representing the format of the decoded barcode.
 
 ### setFormat
 
-Sets the format of the decoded barcode as a [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item.
+Sets the format of the decoded barcode as an [`EnumBarcodeFormat`]({{site.dbr_android_api }}enum/barcode-format.html?lang=android) item.
 
 ```java
 void setFormat(@EnumBarcodeFormat long format);
@@ -163,7 +164,7 @@ void setFormat(@EnumBarcodeFormat long format);
 
 ### getFormatString
 
-Returns the format of the decode barcode as a string.
+Returns the format of the decoded barcode as a string.
 
 ```java
 String getFormatString();
@@ -235,7 +236,7 @@ A [`BarcodeDetails`](barcode-details.md) object representing the details of the 
 
 ### getExtendedBarcodeResults
 
-Returns the extended barcode result(s) of the decoded barcode as a [`ExtendedBarcodeResult`](auxiliary-ExtendedResult.md) object. Please visit the `ExtendedBarcodeResult` page to learn more of what information is contained there.
+Returns the extended barcode result(s) of the decoded barcode as an array of [`ExtendedBarcodeResult`](auxiliary-ExtendedResult.md) objects. Please visit the `ExtendedBarcodeResult` page to learn more of what information is contained there.
 
 ```java
 ExtendedBarcodeResult[] getExtendedBarcodeResults();

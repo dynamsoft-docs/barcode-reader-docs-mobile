@@ -2,7 +2,7 @@
 layout: default-layout
 title: SimplifiedBarcodeReaderSettings Class - Dynamsoft Capture Vision React Native Edition
 description: "Learn what SimplifiedBarcodeReaderSettings does in Dynamsoft Barcode Reader React Native API, including its purpose, key data, and how it supports capture."
-keywords: SimplifiedBarcodeReaderSettings, SimplifiedCaptureVisionSettings, inverted barcode, Deblur, localization, expected barcodes count, barcode format, confidence, RegEx pattern, flutter
+keywords: SimplifiedBarcodeReaderSettings, SimplifiedCaptureVisionSettings, inverted barcode, Deblur, localization, expected barcodes count, barcode format, confidence, RegEx pattern
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: SimplifiedBarcodeReaderSettings
@@ -20,7 +20,7 @@ The `SimplifiedBarcodeReaderSettings` class comes from the [`SimplifiedCaptureVi
 *Assembly:* dynamsoft-capture-vision-react-native
 
 ```tsx
-class SimplifiedBarcodeReaderSettings
+interface SimplifiedBarcodeReaderSettings
 ```
 
 ## Properties
@@ -29,14 +29,14 @@ class SimplifiedBarcodeReaderSettings
 |----------|------|-------------|
 | [`barcodeFormatIds`](#barcodeformatids) | [*EnumBarcodeFormat*]({{ site.dbr_react_native_api }}barcode-reader/enum/barcode-format.html) | Specifies which barcode format(s) the Barcode Reader will target. |
 | [`expectedBarcodesCount`](#expectedbarcodescount) | *number* | Determines the expected barcode count, which can be set to 0 if the barcode count is unknown. |
-| [`localizationModes`](#localizationmodes) | *Array\<EnumLocalizationMode\>* | Defines which localization modes (as [`EnumLocalizationMode`]({{ site.dcv_react_native_api }}core/enum/localization-mode.html)) the barcode reader will use during the detection process. |
+| [`localizationModes`](#localizationmodes) | *Array\<EnumLocalizationMode\>* | Defines which localization modes (as [`EnumLocalizationMode`]({{ site.dbr_react_native_api }}barcode-reader/enum/localization-mode.html)) the barcode reader will use during the detection process. |
 | [`deblurModes`](#deblurmodes) | *Array\<EnumDeblurMode\>* | Sets which deblur algorithms (as [`EnumDeblurMode`]({{ site.dbr_react_native_api }}barcode-reader/enum/deblur-mode.html)) the library will apply during the detection process when dealing with blurry images/frames. |
 | [`minResultConfidence`](#minresultconfidence) | *number* | Specifies the minimum barcode result confidence to help filter out inaccurate results. |
 | [`minBarcodeTextLength`](#minbarcodetextlength) | *number* | Sets the minimum barcode text length (in characters) for the barcode result to be considered valid. |
 | [`barcodeTextRegExPattern`](#barcodetextregexpattern) | *string* | Defines a regular expression pattern that the barcode text must match to be considered valid. |
 | [`maxThreadsInOneTask`](#maxthreadsinonetask) | *number* | Establishes the maximum number of threads available for a single detection task. |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *Array\<EnumGrayscaleTransformationMode\>* | Determines which grayscale transformation modes (as [`EnumGrayscaleTransformationMode`]({{ site.dcv_react_native_api }}core/enum/grayscale-transformation-mode.html)) the barcode reader will apply before the detection process. |
-| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *Array\<EnumGrayscaleTransformationMode\>* | Sets which grayscale enhancement modes (as [`EnumGrayscaleEnhancementModes`]({{ site.dcv_react_native_api }}core/enum/grayscale-enhancement-mode.html)) the library will apply before the detection process. |
+| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *Array\<EnumGrayscaleEnhancementMode\>* | Sets which grayscale enhancement modes (as [`EnumGrayscaleEnhancementMode`]({{ site.dcv_react_native_api }}core/enum/grayscale-enhancement-mode.html)) the library will apply before the detection process. |
 | [`scaleDownThreshold`](#scaledownthreshold) | *number* | Defines the threshold for scaling down the image/frame before processing to help with memory overhead. |
 
 ### barcodeFormatIds
@@ -58,16 +58,16 @@ expectedBarcodesCount?: number;
 **Remarks**
 
 - Set `expectedBarcodesCount` to 0 if the barcode count is unknown. The library will try to find at least 1 barcode.
-- Set `expectedBarcodesCount` to 1 to reach the highest speed for processing single barcode.
+- Set `expectedBarcodesCount` to 1 to reach the highest speed for processing a single barcode.
 - Set `expectedBarcodesCount` to "n" if there will be "n" barcodes to process from an image.
-- Set `expectedBarcodesCount` to the highest expected value if there exists multiple barcodes but the exact count is not confirmed.
+- Set `expectedBarcodesCount` to the highest expected value if there exist multiple barcodes but the exact count is not confirmed.
 
 ### localizationModes
 
 Determines how to localize the barcodes.
 
 - View more information about [LocalizationMode Parameters]({{ site.dcvb_parameters }}reference/barcode-reader-task-settings/localization-modes.html).
-- View the available [`EnumLocalizationMode`]({{ site.dcv_react_native_api }}core/enum/localization-mode.html) members.
+- View the available [`EnumLocalizationMode`]({{ site.dbr_react_native_api }}barcode-reader/enum/localization-mode.html) members.
 
 ```tsx
 localizationModes?: Array<EnumLocalizationMode> | Int32Array;

@@ -2,7 +2,7 @@
 layout: default-layout
 title: BarcodeResultItem Class - Dynamsoft Barcode Reader React Native Edition
 description: BarcodeResultItem class represents a barcode result item decoded by barcode reader engine. It is derived from CapturedResultItem.
-keywords: GetFormat, GetText, GetLocation, GetConfidence, GetModuleSize, BarcodeResultItem, api reference, flutter, barcode reader
+keywords: GetFormat, GetText, GetLocation, GetConfidence, GetModuleSize, BarcodeResultItem, api reference, barcode reader
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 breadcrumbText: BarcodeResultItem
@@ -29,18 +29,18 @@ interface BarcodeResultItem extends CapturedResultItem
 | [`text`](#text) | *string* | The decoded text of the barcode. |
 | [`bytes`](#bytes) | *string* | The raw bytes of the barcode. |
 | [`location`](#location) | *Quadrilateral* | The location of the barcode in the image/frame. |
-| [`confidence`](#confidence) | *int* | The confidence of the barcode result. |
-| [`angle`](#angle) | *int* | The angle at which the barcode is detected if it's not aligned in the image/frame. |
-| [`moduleSize`](#modulesize) | *int* | The size of the smallest module (dot or line) of the barcode. |
-| [`isDPM`](#isdpm) | *bool* | Indicates whether the barcode is a Direct Part Marking (DPM). |
-| [`isMirrored`](#ismirrored) | *bool* | Indicates whether the barcode image is mirrored. |
+| [`confidence`](#confidence) | *number* | The confidence of the barcode result. |
+| [`angle`](#angle) | *number* | The angle at which the barcode is detected if it's not aligned in the image/frame. |
+| [`moduleSize`](#modulesize) | *number* | The size of the smallest module (dot or line) of the barcode. |
+| [`isDPM`](#isdpm) | *boolean* | Indicates whether the barcode is a Direct Part Marking (DPM). |
+| [`isMirrored`](#ismirrored) | *boolean* | Indicates whether the barcode image is mirrored. |
 | [`isInverted`](#isinverted) | *boolean* | Indicates whether the barcode image has light bars on a dark background. |
 | [`pdf417Details`](#pdf417details) | *[PDF417Details](pdf417-details.md)* | Represents extended info that is specific to PDF417 codes, if the decoded barcode is a PDF417 code. |
 | [`oneDCodeDetails`](#onedcodedetails) | *[OneDCodeDetails](oned-details.md)* | Represents extended info that is specific to 1D codes, if the decoded barcode is a 1D code. |
 | [`dataMatrixDetails`](#datamatrixdetails) | *[DataMatrixDetails](datamatrix-details.md)* | Represents extended info that is specific to DataMatrix codes, if the decoded barcode is a DataMatrix code. |
 | [`aztecDetails`](#aztecdetails) | *[AztecDetails](aztec-details.md)* | Represents extended info that is specific to Aztec codes, if the decoded barcode is an Aztec code. |
 | [`qrCodeDetails`](#qrcodedetails) | *[QRCodeDetails](qr-code-details.md)* | Represents extended info that is specific to QR Codes, if the decoded barcode is a QR Code. |
-| [`eciSegments`](#ecisegments) | The ECI segments of the decoded barcode. |
+| [`eciSegments`](#ecisegments) | *ECISegment[]* | The ECI segments of the decoded barcode. |
 
 ### format
 
@@ -108,7 +108,7 @@ moduleSize: number;
 
 ### isDPM
 
-Indicates whether the barcode is a Dot Peen Marking (DPM), which is a unique type of DataMatrix code.
+Indicates whether the barcode is a Direct Part Marking (DPM) code, which is a unique type of DataMatrix code.
 
 ```tsx
 isDPM: boolean;

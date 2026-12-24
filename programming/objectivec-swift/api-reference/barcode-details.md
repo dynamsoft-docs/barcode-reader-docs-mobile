@@ -5,7 +5,7 @@ description: DSBarcodeDetails class of Dynamsoft Barcode Reader iOS represents t
 keywords: BarcodeDetails, api reference
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
-breadcrumbText: DSBarcodeResultItem
+breadcrumbText: DSBarcodeDetails
 ---
 
 # DSBarcodeDetails

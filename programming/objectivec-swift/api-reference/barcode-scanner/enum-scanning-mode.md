@@ -24,7 +24,7 @@ breadcrumbText: DSScanningMode
 ```objc
 typedef NS_ENUM(NSInteger, DSScanningMode)
 {
-   /* The scan mode for scanning single barcode.*/
+   /* The scan mode for scanning a single barcode.*/
    DSScanningModeSingle,
    /* The scan mode for scanning multiple barcodes.*/
    DSScanningModeMultiple
@@ -33,7 +33,7 @@ typedef NS_ENUM(NSInteger, DSScanningMode)
 2. 
 ```swift
 @objc public enum ScanningMode: Int {
-   /* The scan mode for scanning single barcode.*/
+   /* The scan mode for scanning a single barcode.*/
    case single
    /* The scan mode for scanning multiple barcodes.*/
    case multiple

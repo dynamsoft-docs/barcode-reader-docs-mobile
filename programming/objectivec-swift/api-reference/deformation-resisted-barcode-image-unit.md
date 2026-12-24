@@ -26,7 +26,7 @@ breadcrumbText: DSDeformationResistedBarcodeImageUnit
 ```
 2. 
 ```swift
-class DeformationResistedBarcodeImageUnit: DSIntermediateResultUnit
+class DeformationResistedBarcodeImageUnit: IntermediateResultUnit
 ```
 
 ## Methods
@@ -76,7 +76,7 @@ Sets the deformation-resisted barcode onto the original image using a transforma
 ```
 2. 
 ```swift
-func setDeformationResistedBarcode(barcode: DeformationResistedBarcode, matrixToOriginalImage: CGAffineTransform) -> Int
+func setDeformationResistedBarcode(_ barcode: DeformationResistedBarcode, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

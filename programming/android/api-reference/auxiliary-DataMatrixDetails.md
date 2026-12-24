@@ -90,4 +90,4 @@ int getDataRegionNumber();
 
 **Return Value**
 
-An ineger representing the data region count.
+An integer representing the data region count.

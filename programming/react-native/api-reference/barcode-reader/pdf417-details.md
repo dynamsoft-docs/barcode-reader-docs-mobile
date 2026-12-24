@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # PDF417Details
 
-The `PDF417Details` class encapsulates all of the extended details of a PDF417 Code that is not available in the regular barcode result, if the barcode is a PDF417 Code.
+The `PDF417Details` class encapsulates all of the extended details of a PDF417 Code that are not available in the regular barcode result, if the barcode is a PDF417 Code.
 
 > [!TIP]
 > If you would like to learn more about the PDF417 format, please refer to this [page](https://www.dynamsoft.com/barcode-reader/barcode-types/pdf417/).
@@ -32,7 +32,7 @@ interface PDF417Details
 | [`errorCorrectionLevel`](#errorcorrectionlevel) | *EnumQRCodeErrorCorrectionLevel* | Specifies the error correction level of the PDF417 Code. |
 | [`hasLeftRowIndicator`](#hasleftrowindicator) | *boolean* | Indicates whether the PDF417 code has the left row indicator or not. |
 | [`hasRightRowIndicator`](#hasrightrowindicator) | *boolean* | Indicates whether the PDF417 code has the right row indicator or not. |
-| [`codewords`](#codewords) | *number* | The code words of the PDF417 Code. |
+| [`codewords`](#codewords) | *number[]* | The code words of the PDF417 Code. |
 
 ### rows
 
@@ -72,7 +72,7 @@ hasLeftRowIndicator: boolean;
 
 **Remarks**
 
-The left and right indicators do not contain any text data, but rather contains more of the metadata of the PDF417 code, like the number of rows, the error correction level, and more.
+The left and right indicators do not contain any text data, but rather contain more of the metadata of the PDF417 code, like the number of rows, the error correction level, and more.
 
 ### hasRightRowIndicator
 
@@ -84,7 +84,7 @@ hasRightRowIndicator: boolean;
 
 **Remarks**
 
-The left and right indicators do not contain any text data, but rather contains more of the metadata of the PDF417 code, like the number of rows, the error correction level, and more.
+The left and right indicators do not contain any text data, but rather contain more of the metadata of the PDF417 code, like the number of rows, the error correction level, and more.
 
 ### codewords
 

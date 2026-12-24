@@ -3,6 +3,9 @@ layout: default-layout
 title: LocalizedBarcodeElement Class - Dynamsoft Barcode Reader Android Edition
 description: The LocalizedBarcodeElement class of Dynamsoft Barcode Reader Android represents a localized barcode element detected in an image. It is inherited from RegionObjectElement class.
 keywords: GetAngle, GetConfidence, GetFormat, GetFormatString, GetModuleSize, LocalizedBarcodeElement, api reference
+needAutoGenerateSidebar: true
+needGenerateH3Content: true
+breadcrumbText: LocalizedBarcodeElement
 ---
 
 # LocalizedBarcodeElement Class
@@ -26,7 +29,7 @@ class LocalizedBarcodeElement extends RegionObjectElement
 | [`getAngle`](#getangle) | Returns the orientation angle of the localized barcode. |
 | [`getConfidence`](#getconfidence) | Returns the confidence score of the localized barcode. |
 | [`getPossibleFormats`](#getpossibleformats) | Returns the possible formats of the localized barcode. |
-| [`setPossibleFormats`](#setpossibleformats) | Sets the possible format of the localized barcode. |
+| [`setPossibleFormats`](#setpossibleformats) | Sets the possible formats of the localized barcode. |
 | [`getPossibleFormatsString`](#getpossibleformatsstring) | Returns the possible formats of the localized barcode as a string. |
 | [`getModuleSize`](#getmodulesize) | Returns the module size of the localized barcode. |
 | [`setLocation`](#setlocation) | Sets the location of the localized barcode. |
@@ -61,7 +64,7 @@ An integer representing the confidence score of the localized barcode element, w
 
 ### getPossibleFormats
 
-Returns the possible formats of the localized barcode since the barcode has not been decoded yet, so the exact format is not yet determined.
+Returns the possible formats of the localized barcode. Since the barcode has not been decoded yet, the exact format is not yet determined.
 
 ```java
 long getPossibleFormats();
@@ -77,7 +80,7 @@ Returns the possible format(s) of the localized barcode.
 
 ### setPossibleFormats
 
-Set the possibleformat of the barcode.
+Sets the possible formats of the barcode.
 
 ```java
 void setPossibleFormats(@EnumBarcodeFormat long possibleFormats);
