@@ -70,10 +70,10 @@ public class MainActivity extends AppCompatActivity {
 2. 
 ```kotlin
 import com.dynamsoft.license.LicenseManager;
-class MainActivityKt : AppCompatActivity() {
+class MainActivity : AppCompatActivity() {
    override fun onCreate(savedInstanceState: Bundle?) {
           super.onCreate(savedInstanceState)
-          setContentView(R.layout.activity_main_kt)
+          setContentView(R.layout.activity_main)
           if (savedInstanceState == null) {
              LicenseManager.initLicense("YOUR-LICENSE-KEY") { isSuccess, error ->
                 if (!isSuccess) {

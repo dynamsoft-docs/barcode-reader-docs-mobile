@@ -182,10 +182,10 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    2. 
    ```kotlin
    import com.dynamsoft.license.LicenseManager;
-   class MainActivityKt : AppCompatActivity() {
+   class MainActivity : AppCompatActivity() {
       override fun onCreate(savedInstanceState: Bundle?) {
              super.onCreate(savedInstanceState)
-             setContentView(R.layout.activity_main_kt)
+             setContentView(R.layout.activity_main)
              if (savedInstanceState == null) {
                 LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9") { isSuccess, error ->
                    if (!isSuccess) {
@@ -242,7 +242,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    import com.dynamsoft.dce.CameraView
    import com.dynamsoft.dce.CameraEnhancer
    import com.dynamsoft.dce.utils.PermissionUtil
-   class MainActivityKt : AppCompatActivity() {
+   class MainActivity : AppCompatActivity() {
       private lateinit var mCamera: CameraEnhancer
       override fun onCreate(savedInstanceState: Bundle?) {
              ...
@@ -284,7 +284,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    ```kotlin
    import com.dynamsoft.cvr.CaptureVisionRouter
    import com.dynamsoft.cvr.CaptureVisionRouterException
-   class MainActivityKt : AppCompatActivity() {
+   class MainActivity : AppCompatActivity() {
       private lateinit var mRouter: CaptureVisionRouter
       override fun onCreate(savedInstanceState: Bundle?) {
              ...
@@ -311,7 +311,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    >
    >1. 
    ```java
-   import com.dynamsoft.core.basic_structures.CapturedResultReceiver;
+   import com.dynamsoft.cvr.CapturedResultReceiver;
    import com.dynamsoft.dbr.DecodedBarcodesResult;
    public class MainActivity extends AppCompatActivity {
       @Override
@@ -328,9 +328,9 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    ```
    2. 
    ```kotlin
-   import com.dynamsoft.core.basic_structures.CapturedResultReceiver
+   import com.dynamsoft.cvr.CapturedResultReceiver
    import com.dynamsoft.dbr.DecodedBarcodesResult
-   class MainActivityKt : AppCompatActivity() {
+   class MainActivity : AppCompatActivity() {
       override fun onCreate(savedInstanceState: Bundle?) {
              ...
              mRouter.addResultReceiver(object : CapturedResultReceiver {
@@ -351,6 +351,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    >1. 
    ```java
    import com.dynamsoft.cvr.EnumPresetTemplate;
+   import com.dynamsoft.core.basic_structures.CompletionListener;
    import com.dynamsoft.dce.CameraEnhancerException;
    public class MainActivity extends AppCompatActivity {
       ...
@@ -380,8 +381,9 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    2. 
    ```kotlin
    import com.dynamsoft.cvr.EnumPresetTemplate
+   import com.dynamsoft.core.basic_structures.CompletionListener
    import com.dynamsoft.dce.CameraEnhancerException
-   class MainActivityKt : AppCompatActivity() {
+   class MainActivity : AppCompatActivity() {
       ...
       public override fun onResume() {
              // Start video barcode reading
@@ -452,7 +454,7 @@ public class MainActivity extends AppCompatActivity {
 import android.app.AlertDialog
 import com.dynamsoft.dbr.BarcodeResultItem
 import com.dynamsoft.dce.Feedback
-class MainActivityKt : AppCompatActivity() {
+class MainActivity : AppCompatActivity() {
    private var mAlertDialog: AlertDialog? = null
    ...
    private fun showResult(result: DecodedBarcodesResult?) {
