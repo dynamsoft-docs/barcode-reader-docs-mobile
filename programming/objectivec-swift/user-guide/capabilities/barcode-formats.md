@@ -34,13 +34,12 @@ Example:
 >
 >1. 
 ```objc
-@property (nonatomic, strong) DSCaptureVisionRouter *cvr;
-self.cvr = [[DSCaptureVisionRouter alloc] init];
+DSCaptureVisionRouter *cvr = [[DSCaptureVisionRouter alloc] init];
 NSError *error = nil;
-DSSimplifiedCaptureVisionSettings *settings = [self.cvr getSimplifiedSettings:DSPresetTemplateReadBarcodes error:&error];
+DSSimplifiedCaptureVisionSettings *settings = [cvr getSimplifiedSettings:DSPresetTemplateReadBarcodes error:&error];
 DSSimplifiedBarcodeReaderSettings *barcodeSettings = settings.barcodeSettings;
 barcodeSettings.barcodeFormatIds = DSBarcodeFormatQRCode | DSBarcodeFormatDataMatrix;
-[self.cvr updateSettings:DSPresetTemplateReadBarcodes settings:settings error:&error];
+[cvr updateSettings:DSPresetTemplateReadBarcodes settings:settings error:&error];
 ```
 2. 
 ```swift

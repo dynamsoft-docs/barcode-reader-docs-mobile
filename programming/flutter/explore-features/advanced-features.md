@@ -27,7 +27,7 @@ Here is an implementation of the [`onDecodedBarcodesReceived`]({{ site.dcv_flutt
         if (originalImage != null){
           print(originalImage.format); // verify that it is output in color
           final filePath = "${directory.path}/dynamsoft_output.jpg"; // you can change this path to whatever works and that is accessible
-          ImageManager().saveToFile(originalImage, filePath, true); // saving the captured frame to the directory above
+          ImageIO().saveToFile(originalImage, filePath, true); // saving the captured frame to the directory above
         }
         await _cvr.stopCapturing();
         var displayString = result.items?.map((item) => "Format: ${item.formatString}\nText: ${item.text}").join('\n\n');

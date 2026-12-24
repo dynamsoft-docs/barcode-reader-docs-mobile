@@ -80,7 +80,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
    override fun onParsedResultsReceived(result: ParsedResult) {
           // Add your code to use the ParsedResult
    }
@@ -105,7 +105,7 @@ mRouter.addResultReceiver(new CapturedResultReceiver() {
 ```
 2. 
 ```kotlin
-cvr.addResultReceiver(object: CapturedResultReceiver{
+mRouter.addResultReceiver(object: CapturedResultReceiver{
    override fun onCapturedResultReceived(result: CapturedResult) {
           val parsedResult = result.parsedResult
           val decodedBarcodesResult = result.decodedBarcodesResult

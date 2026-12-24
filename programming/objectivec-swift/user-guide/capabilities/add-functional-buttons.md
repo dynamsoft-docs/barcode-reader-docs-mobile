@@ -34,10 +34,9 @@ BarcodeScanner provides a set of UI elements that you can easily customize.
 >
 >1. 
 ```objc
-@property (nonatomic, strong) DSCameraView *cameraView;
-self.cameraView = [[DSCameraView alloc] initWithFrame:self.view.bounds];
-[self.cameraView setTorchButtonVisible:YES];
-self.cameraView.cameraToggleButtonVisible = YES;
+DSCameraView *cameraView = [[DSCameraView alloc] initWithFrame:self.view.bounds];
+[cameraView setTorchButtonVisible:YES];
+cameraView.cameraToggleButtonVisible = YES;
 ```
 2. 
 ```swift

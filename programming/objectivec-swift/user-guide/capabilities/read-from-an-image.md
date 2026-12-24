@@ -51,9 +51,8 @@ When using a `capture` method, `templateName` is required. You can specify eithe
 >
 >1. 
 ```objc
-@property (nonatomic, strong) DSCaptureVisionRouter *cvr;
-self.cvr = [[DSCaptureVisionRouter alloc] init];
-DSCapturedResult *capturedResult = [self.cvr captureFromFile:@"Your-file-path" templateName:DSPresetTemplateReadBarcodesReadRateFirst];
+DSCaptureVisionRouter *cvr = [[DSCaptureVisionRouter alloc] init];
+DSCapturedResult *capturedResult = [cvr captureFromFile:@"Your-file-path" templateName:DSPresetTemplateReadBarcodesReadRateFirst];
 ```
 2. 
 ```swift

@@ -31,8 +31,11 @@ Follow these three steps to read barcodes from the camera:
    >
    >1. 
    ```objc
+   @interface ViewController ()
    @property (nonatomic, strong) DSCameraEnhancer *dce;
    @property (nonatomic, strong) DSCameraView *cameraView;
+   @end
+   // Add the following code to a method of the view controller.
    self.dce = [[DSCameraEnhancer alloc] init];
    self.cameraView = [[DSCameraView alloc] initWithFrame:self.view.bounds];
    self.dce.cameraView = self.cameraView;
@@ -52,7 +55,10 @@ Follow these three steps to read barcodes from the camera:
    >
    >1. 
    ```objc
+   @interface ViewController ()
    @property (nonatomic, strong) DSCaptureVisionRouter *cvr;
+   @end
+   // Add the following code to a method of the view controller.
    self.cvr = [[DSCaptureVisionRouter alloc] init];
    NSError *error = nil;
    [self.cvr setInput:self.dce error:&error];
