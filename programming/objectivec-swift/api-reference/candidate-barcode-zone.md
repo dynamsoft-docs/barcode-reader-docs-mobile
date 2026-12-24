@@ -29,6 +29,12 @@ breadcrumbText: DSCandidateBarcodeZone
 class CandidateBarcodeZone: NSObject
 ```
 
+## Methods
+
+| Method | Description |
+| ------ | ----------- |
+| [`initWithLocation`](#initwithlocation) | Creates a candidate barcode zone from a location and the possible formats. |
+
 ## Attributes
 
 | Attributes | Type | Description |
@@ -50,7 +56,7 @@ The location of the candidate barcode zone within the image represented as a [`D
 ```
 2. 
 ```swift
-var location: Quadrilateral? { get set }
+var location: Quadrilateral { get set }
 ```
 
 ### possibleFormats
@@ -68,4 +74,21 @@ The possible format(s) of the barcode in the candidate barcode zone as [`DSBarco
 2. 
 ```swift
 var possibleFormats: BarcodeFormat { get set }
+```
+
+### initWithLocation
+
+Creates a candidate barcode zone from a location and the possible formats.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (instancetype)initWithLocation:(DSQuadrilateral *)location possibleFormats:(DSBarcodeFormat)possibleFormats;
+```
+2. 
+```swift
+init(location: Quadrilateral, possibleFormats: BarcodeFormat)
 ```

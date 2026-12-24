@@ -29,6 +29,13 @@ breadcrumbText: BarcodeScannerConfig
 class BarcodeScannerConfig : NSObject
 ```
 
+## Methods
+
+| Method | Description |
+| ------ | ----------- |
+| [`init`](#init) | Creates a configuration with the default settings. |
+| [`initWithLicense`](#initwithlicense) | Creates a configuration with a license key. |
+
 ## Properties
 
 | Property | Type | Description |
@@ -44,11 +51,45 @@ class BarcodeScannerConfig : NSObject
 | [`isAutoZoomEnabled`](#isautozoomenabled) | *BOOL* | Sets or returns whether or not the auto-zoom feature of the Camera Enhancer is enabled. |
 | [`isCloseButtonVisible`](#isclosebuttonvisible) | *BOOL* | Sets or returns whether or not the close button is visible. |
 | [`scanningMode`](#scanningmode) | *DSScanningMode* | Sets or returns the scanning mode. |
-| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *int* | Sets or returns how long the library will keep scanning when there is no more barcodes to decode. |
+| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *NSInteger* | Sets or returns how long the library will keep scanning when there is no more barcodes to decode. |
 | [`expectedBarcodesCount`](#expectedbarcodescount) | *NSInteger* | Sets or returns the expected number of barcodes. |
 | [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *BOOL* | Sets or returns whether or not the camera toggle button is visible. |
 | [`zoomFactor`](#zoomfactor) | *CGFloat* | Sets or returns the zoom factor. |
 | [`resolution`](#resolution) | *DSResolution* | Sets or returns the resolution. |
+
+### init
+
+Creates a configuration with the default settings.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (instancetype)init;
+```
+2. 
+```swift
+init()
+```
+
+### initWithLicense
+
+Creates a configuration with a license key.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (instancetype)initWithLicense:(NSString *)license;
+```
+2. 
+```swift
+init(license: String)
+```
 
 ### license
 
@@ -60,7 +101,7 @@ Sets or returns the license key for the Barcode Reader.
 >
 >1. 
 ```objc
-@property(nonatomic, assign) NSString* license;
+@property(nonatomic, copy) NSString* license;
 ```
 2. 
 ```swift
@@ -77,7 +118,7 @@ Sets or returns the template with a file path or a JSON string.
 >
 >1. 
 ```objc
-@property(nonatomic, assign) NSString* templateFile;
+@property(nonatomic, copy, nullable) NSString* templateFile;
 ```
 2. 
 ```swift
@@ -115,7 +156,7 @@ Sets or returns the scan region where only the barcodes located in the scan regi
 >
 >1. 
 ```objc
-@property(nonatomic, assign) DSRect* scanRegion;
+@property(nonatomic, strong, nullable) DSRect* scanRegion;
 ```
 2. 
 ```swift
@@ -255,7 +296,7 @@ Sets or returns how long the library will keep scanning when there is no more ba
 >
 >1. 
 ```objc
-@property(nonatomic, assign) int maxConsecutiveStableFramesToExit;
+@property(nonatomic, assign) NSInteger maxConsecutiveStableFramesToExit;
 ```
 2. 
 ```swift
@@ -272,7 +313,7 @@ Sets or returns the expected number of barcodes.
 >
 >1. 
 ```objc
-@property(nonatomic, assign) int expectedBarcodesCount;
+@property(nonatomic, assign) NSInteger expectedBarcodesCount;
 ```
 2. 
 ```swift

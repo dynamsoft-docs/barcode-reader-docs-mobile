@@ -29,6 +29,12 @@ breadcrumbText: DSDeformationResistedBarcode
 class DeformationResistedBarcode: NSObject
 ```
 
+## Methods
+
+| Method | Description |
+| ------ | ----------- |
+| [`initWithLocation`](#initwithlocation) | Creates a deformation-resisted barcode from a location, an image, and a format. |
+
 ## Attributes
 
 | Attributes    | Type | Description |
@@ -51,7 +57,7 @@ A [`DSImageData`]({{ site.dcvb_ios_api }}core/basic-structures/image-data.html) 
 ```
 2. 
 ```swift
-var imageData: DSImageData? { get set }
+var imageData: ImageData? { get set }
 ```
 
 ### location
@@ -68,7 +74,7 @@ The location of the deformation-resisted barcode within the image represented as
 ```
 2. 
 ```swift
-var location: DSQuadrilateral? { get set }
+var location: Quadrilateral { get set }
 ```
 
 ### format
@@ -85,5 +91,22 @@ A [`DSBarcodeFormat`]({{ site.dbr_ios_api }}enum/barcode-format.html?lang=objc,s
 ```
 2. 
 ```swift
-var format: DSBarcodeFormat { get set }
+var format: BarcodeFormat { get set }
+```
+
+### initWithLocation
+
+Creates a deformation-resisted barcode from a location, an image, and a format.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (instancetype)initWithLocation:(DSQuadrilateral *)location imageData:(DSImageData *)imageData format:(DSBarcodeFormat)format;
+```
+2. 
+```swift
+init(location: Quadrilateral, imageData: ImageData, format: BarcodeFormat)
 ```
