@@ -50,7 +50,7 @@ pageStartVer: 10.0
    }
    ```
 
-2. Open the file `[App Project Root Path]\app\build.gradle` and add the dependencies:
+2. Open the file `[App Project Root Path]\app\build.gradle`, remove the Dynamsoft dependencies of the earlier version, and add the new dependency:
 
    <div class="sample-code-prefix"></div>
    >- groovy
@@ -71,6 +71,8 @@ pageStartVer: 10.0
 
    <div class="blockquote-note"></div>
    > Please view the [user guide](user-guide.md#option-1-add-the-library-via-maven) for the correct version number.
+   >
+   > The earlier libraries, such as `dynamsoftbarcodereaderbundle` and `dynamsoftcameraenhancer`, contain classes with the same names as the new ones. If you keep them, the build fails with duplicate class errors.
 
 3. Click **Sync Now**. After the synchronization is complete, the SDK is added to the project.
 
@@ -81,7 +83,7 @@ pageStartVer: 10.0
    - 📄 **DynamsoftBarcodeReaderBundle.aar**
    - 📄 **DynamsoftCaptureVisionBundle.aar**
 
-2. Copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
+2. Remove the Dynamsoft **.aar** files of the earlier version from your project. Then copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
 
 3. Open the file `[App Project Root Path]\app\build.gradle` and add the reference in the dependencies:
 
@@ -123,4 +125,4 @@ You can use the template converter to upgrade your template. View the [online te
 
 ## From version 9.x or earlier
 
-Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend that you follow the [User Guide](user-guide.md) and rewrite your code. This section highlights only the key changes and necessary actions for upgrading the SDK.
+Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend that you follow the [User Guide](user-guide.md) and rewrite your code. For the new names of the APIs, see the [API Change Reference List](migrate-from-10x/index.md#api-change-reference-list).

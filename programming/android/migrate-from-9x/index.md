@@ -29,7 +29,7 @@ redirect_from:
 > - ✅ New features and capabilities as they're released
 > - ✅ Full technical support and active maintenance
 
-Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend you to follow the [User Guide](../user-guide.md) and re-write your codes. This section highlights only the key changes and necessary actions for upgrading the SDK.
+Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend that you follow the [User Guide](../user-guide.md) and rewrite your code. This section highlights only the key changes and necessary actions for upgrading the SDK. For the new names of the APIs, see the [API Change Reference List](../migrate-from-10x/index.md#api-change-reference-list).
 
 **⚠️ Version 9.x is in maintenance mode only** - no new features or algorithm updates will be backported.
 
@@ -70,7 +70,7 @@ Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCapt
    }
    ```
 
-2. Open the file `[App Project Root Path]\app\build.gradle` and add the dependencies:
+2. Open the file `[App Project Root Path]\app\build.gradle`, remove the Dynamsoft dependencies of the earlier version, and add the new dependency:
 
    <div class="sample-code-prefix"></div>
    >- groovy
@@ -91,6 +91,8 @@ Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCapt
 
    <div class="blockquote-note"></div>
    > Please view [user guide](../user-guide.md#option-1-add-the-library-via-maven) for the correct version number.
+   >
+   > The earlier libraries, such as `dynamsoftbarcodereader` and `dynamsoftcameraenhancer`, contain classes with the same names as the new ones. If you keep them, the build fails with duplicate class errors.
 
 3. Click **Sync Now**. After the synchronization is complete, the SDK is added to the project.
 
@@ -101,7 +103,7 @@ Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCapt
    - 📄 **DynamsoftBarcodeReaderBundle.aar**
    - 📄 **DynamsoftCaptureVisionBundle.aar**
 
-2. Copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
+2. Remove the Dynamsoft **.aar** files of the earlier version from your project. Then copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
 
 3. Open the file `[App Project Root Path]\app\build.gradle` and add the reference in the dependencies:
 

@@ -65,7 +65,7 @@ redirect_from:
    }
    ```
 
-2. Open the file `[App Project Root Path]\app\build.gradle` and add the dependencies:
+2. Open the file `[App Project Root Path]\app\build.gradle`, remove the Dynamsoft dependencies of the earlier version, and add the new dependency:
 
    <div class="sample-code-prefix"></div>
    >- groovy
@@ -86,6 +86,8 @@ redirect_from:
 
    <div class="blockquote-note"></div>
    > Please view the [user guide](../user-guide.md#option-1-add-the-library-via-maven) for the correct version number.
+   >
+   > The earlier libraries, such as `dynamsoftbarcodereaderbundle` and `dynamsoftcameraenhancer`, contain classes with the same names as the new ones. If you keep them, the build fails with duplicate class errors.
 
 3. Click **Sync Now**. After the synchronization is complete, the SDK is added to the project.
 
@@ -96,7 +98,7 @@ redirect_from:
    - 📄 **DynamsoftBarcodeReaderBundle.aar**
    - 📄 **DynamsoftCaptureVisionBundle.aar**
 
-2. Copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
+2. Remove the Dynamsoft **.aar** files of the earlier version from your project. Then copy the above **.aar** files to the target directory such as *[App Project Root Path]\app\libs*
 
 3. Open the file `[App Project Root Path]\app\build.gradle` and add the reference in the dependencies:
 
