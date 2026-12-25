@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: Add Scan Feedback for BarcodeScanner - Dynamsoft Barcode Reader Android
-description: Learn how to enable scan feedback for BarcodeScanner on Android, including beep and vibration.
-keywords: BarcodeScanner, scanner, Android, feedback, beep, vibration
+title: Add Scan Feedback - Dynamsoft Barcode Reader Android
+description: Learn how to enable scan feedback on Android, including beep and vibration.
+keywords: Android, feedback, beep, vibration
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

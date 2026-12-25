@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: UI Configurations - Dynamsoft Barcode Reader Android
-description: Learn how to add basic UI elements on the DCECameraView for Android edition.
-keywords: UI Configurations, Android
+title: Customize Overlay with DrawingItems - Dynamsoft Barcode Reader Android
+description: Learn how to highlight barcodes and add your own graphics on the CameraView for Android edition.
+keywords: DrawingItem, DrawingLayer, DrawingStyle, overlay, Android
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Scan Multiple Barcodes with BarcodeScanner - Dynamsoft Barcode Reader Android
-description: Use BarcodeScanner Android edition to scan multiple barcodes
+title: Single & Multiple Barcode Scanning - Dynamsoft Barcode Reader Android
+description: Configure the foundational APIs of the Android edition to scan a single barcode or multiple barcodes.
 keywords: Multiple barcodes, Android
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: UI Configurations - Dynamsoft Barcode Reader Android
-description: Learn how to add basic UI elements on the DCECameraView for Android edition.
+description: Learn how to add basic UI elements on the CameraView for Android edition.
 keywords: UI Configurations, Android
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
