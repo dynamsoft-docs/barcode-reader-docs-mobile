@@ -32,7 +32,7 @@ Follow these three steps to read barcodes from the camera:
        android:layout_height="match_parent"/>
    ```
 
-2. Create a `CameraEnhancer` object and bind it to `CameraView`.
+2. Request the camera permission. Then create a `CameraEnhancer` object and bind it to `CameraView`.
 
    <div class="sample-code-prefix"></div>
    >- Java
@@ -40,12 +40,14 @@ Follow these three steps to read barcodes from the camera:
    >
    >1. 
    ```java
+   PermissionUtil.requestCameraPermission(this);
    CameraEnhancer mCamera;
    CameraView cameraView = findViewById(R.id.camera_view);
    mCamera = new CameraEnhancer(cameraView, this);
    ```
    2. 
    ```kotlin
+   PermissionUtil.requestCameraPermission(this)
    val cameraView: CameraView = findViewById(R.id.camera_view)
    val mCamera = CameraEnhancer(cameraView, this)
    ```
@@ -83,9 +85,11 @@ Follow these three steps to read barcodes from the camera:
 
 To use another camera source, complete the following steps so the library can process the input:
 
-1. Receive the camera input.
-2. Convert the raw camera input to a `com.dynamsoft.core.basic_structures.ImageData` object.
-3. Use `addImageToBuffer` to add the `ImageData` object to the buffer. 
+1. Create a class that extends `ImageSourceAdapter` and implements `hasNextImageToFetch`.
+2. Receive the camera input in this class.
+3. Convert the raw camera input to a `com.dynamsoft.core.basic_structures.ImageData` object.
+4. Use `addImageToBuffer` to add the `ImageData` object to the buffer.
+5. Use `CaptureVisionRouter.setInput` to set an object of your class as the input source.
 
 ## Result receiver
 
@@ -113,7 +117,7 @@ mRouter.addResultReceiver(object : CapturedResultReceiver {
 
 ## Start capturing
 
-Use `startCapturing` and `stopCapturing` to control when barcode decoding starts and stops.
+Use `startCapturing` and `stopCapturing` to control when barcode decoding starts and stops. If you use `CameraEnhancer`, open the camera before you start capturing.
 
 <div class="sample-code-prefix"></div>
 >- Java
@@ -121,6 +125,7 @@ Use `startCapturing` and `stopCapturing` to control when barcode decoding starts
 >
 >1. 
 ```java
+mCamera.open();
 mRouter.startCapturing("ReadBarcodes_Default", new CompletionListener() {
    @Override
    public void onSuccess() {
@@ -132,6 +137,7 @@ mRouter.startCapturing("ReadBarcodes_Default", new CompletionListener() {
 ```
 2. 
 ```kotlin
+mCamera.open()
 mRouter.startCapturing("ReadBarcodes_Default", object : CompletionListener {
    override fun onSuccess() {
    }

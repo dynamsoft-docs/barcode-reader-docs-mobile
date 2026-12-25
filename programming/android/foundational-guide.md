@@ -58,9 +58,6 @@ There are two ways to add the libraries into your project - **Manually** and **M
    }
    ```
 
-   <div class="blockquote-note"></div>
-   > If you are using gradle 6.x or older version, the maven dependencies should be configured in  `[App Project Root Path]\app\build.gradle`
-
 2. Open the file `[App Project Root Path]\app\build.gradle` and add the dependencies:
 
    <div class="sample-code-prefix"></div>
@@ -271,7 +268,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
       @Override
       protected void onCreate(Bundle savedInstanceState) {
              ...
-             mRouter = new CaptureVisionRouter(this);
+             mRouter = new CaptureVisionRouter();
              try {
                 mRouter.setInput(mCamera);
              } catch (CaptureVisionRouterException e) {
@@ -288,7 +285,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
       private lateinit var mRouter: CaptureVisionRouter
       override fun onCreate(savedInstanceState: Bundle?) {
              ...
-             mRouter = CaptureVisionRouter(this)
+             mRouter = CaptureVisionRouter()
              try {
                 mRouter.setInput(mCamera)
              } catch (e: CaptureVisionRouterException) {
@@ -353,6 +350,7 @@ Add the SDK to your new project. Please read [Add the Libraries](#add-the-librar
    import com.dynamsoft.cvr.EnumPresetTemplate;
    import com.dynamsoft.core.basic_structures.CompletionListener;
    import com.dynamsoft.dce.CameraEnhancerException;
+   import java.util.Locale;
    public class MainActivity extends AppCompatActivity {
       ...
       @Override
@@ -432,7 +430,7 @@ public class MainActivity extends AppCompatActivity {
              if (mAlertDialog != null && mAlertDialog.isShowing()) {
                 return;
              }
-             Feedback.vibrate(this);
+             Feedback.vibrate();
              showDialog("Results:", strRes.toString());
           }
    }
@@ -469,7 +467,7 @@ class MainActivity : AppCompatActivity() {
              if (mAlertDialog != null && mAlertDialog!!.isShowing) {
                 return
              }
-             Feedback.vibrate(this)
+             Feedback.vibrate()
              showDialog("Results:", strRes.toString())
           }
    }

@@ -30,7 +30,7 @@ This user guide will walk through the [ScanSingleBarcode](https://github.com/Dyn
 
 ## Add the SDK
 
-There are two ways in which you can include the `dynamsoftbarcodereaderbundle` library in your app:
+There are two ways in which you can include the `barcodereaderbundle` library in your app:
 
 ### Option 1: Add the Library via Maven
 
@@ -142,7 +142,7 @@ The first thing that we are going to do is to create a fresh new project. Here a
 
 2. Choose the correct template for your project. In this sample, we use **Empty Views Activity**.
 
-3. When prompted, set your app name to *ScanSingleBarcode* and set the **Save** location, **Language**, and **Minimum SDK** (we use 21 here).
+3. When prompted, set your app name to *ScanSingleBarcode*, set the **Package name** to *com.dynamsoft.scansinglebarcode*, and set the **Save** location, **Language**, and **Minimum SDK** (we use 21 here).
 
    <div class="blockquote-note"></div>
    >
@@ -287,6 +287,7 @@ public class MainActivity extends AppCompatActivity {
 class MainActivity : AppCompatActivity() {
    private lateinit var launcher: ActivityResultLauncher<BarcodeScannerConfig>
    override fun onCreate(savedInstanceState: Bundle?) {
+          /* <CONTINUATION OF THE CODE FROM STEP 4> */
           launcher = registerForActivityResult(BarcodeScannerActivity.ResultContract()) { result ->
              if (result.resultStatus == BarcodeScanResult.EnumResultStatus.RS_FINISHED && result.barcodes != null) {
                 val content = """
@@ -324,6 +325,7 @@ public class MainActivity extends AppCompatActivity {
    @Override
    protected void onCreate(@Nullable Bundle savedInstanceState) {
           /* CONTINUATION OF THE CODE FROM STEP 4 */
+          // Replace the configuration from step 4 with the following one.
           BarcodeScannerConfig config = new BarcodeScannerConfig();
           config.setLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
           // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
@@ -351,6 +353,7 @@ class MainActivity : AppCompatActivity() {
    private lateinit var launcher: ActivityResultLauncher<BarcodeScannerConfig>
    override fun onCreate(savedInstanceState: Bundle?) {
           /* CONTINUATION OF THE CODE FROM STEP 4 */
+          // Replace the configuration from step 4 with the following one.
           val config = BarcodeScannerConfig().apply {
              license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
              // You can use the following code to specify the barcode format. If you are using a template file, the "BarcodeFormat" can also be specified via the template file.
@@ -385,13 +388,17 @@ Starting from v11.2.1000, Dynamsoft Barcode Reader integrates deep learning mode
 >
 >1. 
 ```java
+import com.dynamsoft.cvr.CaptureVisionRouter;
 launcher = registerForActivityResult(new BarcodeScannerActivity.ResultContract(), result -> {
+   /* THE CODE FROM STEP 5 THAT DISPLAYS THE RESULT */
    CaptureVisionRouter.clearDLModelBuffers();
 });
 ```
 2. 
 ```kotlin
+import com.dynamsoft.cvr.CaptureVisionRouter
 launcher = registerForActivityResult(BarcodeScannerActivity.ResultContract()) { result ->
+   /* THE CODE FROM STEP 5 THAT DISPLAYS THE RESULT */
    CaptureVisionRouter.clearDLModelBuffers()
 }
 ```

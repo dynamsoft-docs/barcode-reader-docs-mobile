@@ -10,7 +10,7 @@ needAutoGenerateSidebar: true
 
 # How to Initialize Customized Templates
 
-Using a template file is one of the quickest ways to improve BarcodeScanner performance. A template file is a JSON file (or JSON string) that contains a set of algorithm parameter settings. [Contact us](https://www.dynamsoft.com/company/customer-service/#contact) to get a customized template for your scanner.
+Using a template file is one of the quickest ways to improve barcode reading performance. A template file is a JSON file (or JSON string) that contains a set of algorithm parameter settings. [Contact us](https://www.dynamsoft.com/company/customer-service/#contact) to get a customized template for your app.
 
 ## Preparation
 
@@ -39,6 +39,8 @@ try {
 val mRouter: CaptureVisionRouter? = CaptureVisionRouter()
 mRouter?.initSettingsFromFile("ReadQRCodes.json")
 ```
+
+Then use the name of a template in the file when you call `startCapturing` or `capture`. The name is the `Name` value under `CaptureVisionTemplates`.
 
 **Related API(s)**
 
