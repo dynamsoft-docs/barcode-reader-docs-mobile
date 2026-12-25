@@ -23,8 +23,9 @@ Remove the iOS platform from your project via the project file.
 ```xml
 <PropertyGroup>
     <!-- Remove iOS and desktop platforms from your TargetFrameworks. -->
-    <!-- <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
     <TargetFrameworks>net10.0-android</TargetFrameworks>
+    <!-- <TargetFrameworks Condition="!$([MSBuild]::IsOSPlatform('linux'))">$(TargetFrameworks);net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
+    <!-- <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks> -->
 
     <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
     <!-- Remove the iOS platforms from the SupportedOSPlatformVersion. -->
@@ -63,9 +64,9 @@ Currently, `Dynamsoft.BarcodeReaderBundle.Maui` library doesn't support desktop 
 
 ```xml
 <PropertyGroup>
-    <!-- Remove ";net10.0-maccatalyst" from your TargetFrameworks. -->
-    <!-- <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
     <TargetFrameworks>net10.0-android;net10.0-ios</TargetFrameworks>
+    <!-- Remove "net10.0-maccatalyst" from your TargetFrameworks. -->
+    <!-- <TargetFrameworks Condition="!$([MSBuild]::IsOSPlatform('linux'))">$(TargetFrameworks);net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
     <!-- Remove "net10.0-windows10.0.19041.0" from your TargetFrameworks. -->
     <!-- <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks> -->
 

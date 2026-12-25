@@ -56,7 +56,9 @@ noTitleIndex: true
 
 ### VS Code
 
-After [creating the project](#vs-code-for-ios), open a terminal in the project directory and run:
+After [creating the project](#vs-code-for-ios), open the `.csproj` file and remove the target frameworks other than Android and iOS, as the example in [Run the Project](#run-the-project) shows. The package does not support the other platforms, so the restore fails with the error NU1202 if they remain.
+
+Then open a terminal in the project directory and run:
 
 ```bash
 dotnet add package Dynamsoft.BarcodeReaderBundle.Maui --version 11.6.6000
@@ -224,15 +226,17 @@ dotnet build -t:Run -f net10.0-ios
 <div class="blockquote-note"></div>
 > The library only supports the **Android** and **iOS** platforms. If you encounter build errors caused by other target frameworks, remove the unsupported platforms:
 >
-> - **Visual Studio**: Manually exclude the iOS and Windows targets from the build configuration toolbar.
-> - **VS Code / CLI**: Open the `.csproj` file and remove the platforms you do not need from the `<TargetFrameworks>` element, for example:
+> - **Visual Studio**: Open the properties of the project, and clear the check boxes for the iOS and Windows targets, as the image shows.
+> - **VS Code / CLI**: Open the `.csproj` file and remove the platforms you do not need from the `<TargetFrameworks>` elements, for example:
 >
 >   ```xml
 >   <!-- Before -->
->   <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst;net10.0-windows10.0.19041.0</TargetFrameworks>
->
->   <!-- After (Android only) -->
 >   <TargetFrameworks>net10.0-android</TargetFrameworks>
+>   <TargetFrameworks Condition="!$([MSBuild]::IsOSPlatform('linux'))">$(TargetFrameworks);net10.0-ios;net10.0-maccatalyst</TargetFrameworks>
+>   <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks>
+>
+>   <!-- After (Android and iOS) -->
+>   <TargetFrameworks>net10.0-android;net10.0-ios</TargetFrameworks>
 >   ```
 
 ![Exclude iOS and Windows from targets](../assets/maui-exclude.png)
