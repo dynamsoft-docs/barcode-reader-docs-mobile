@@ -190,7 +190,7 @@ Process the video streaming:
 | `BarcodeReader.set/getMinImageReadingInterval` | `SimplifiedCaptureVisionSettings.minImageCaptureInterval` |
 | `BarcodeReader.enableResultVerification` | `MultiFrameResultCrossFilter.enableResultCrossVerification` |
 | `BarcodeReader.enableDuplicateFilter` | `MultiFrameResultCrossFilter.enableResultDeduplication` |
-| `interface ImageSource` | `interface ImageSourceAdapter` |
+| `interface ImageSource` | `abstract class ImageSourceAdapter` |
 | `interface TextResultListener` | `interface CapturedResultReceiver` |
 | `interface IntermediateResultListener` | `interface IntermediateResultReceiver` |
 | `class TextResult` | `class BarcodeResultItem` |
@@ -221,7 +221,7 @@ Template and Settings Management:
 | `PublicRuntimeSettings.maxAlgorithmThreadCount` | `SimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
 | `FurtherModes.grayscaleTransformationModes` | `SimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
 | `FurtherModes.imagePreprocessingModes` | `SimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |
-| `FurtherModes.scaleDownThreshold` | `SimplifiedBarcodeReaderSettings.scaleDownThreshold` |
+| `PublicRuntimeSettings.scaleDownThreshold` | `SimplifiedBarcodeReaderSettings.scaleDownThreshold` |
 
 Please use the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/) to upgrade your template if you are using `initRuntimeSettingsWithFile` or `initRuntimeSettingsWithString`. 
 

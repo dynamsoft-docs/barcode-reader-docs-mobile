@@ -30,7 +30,7 @@ There are several reasons that may cause a barcode to be unrecognized.
   * Barcode is not localized for some other reason: Enable more `LocalizationModes`. [See details below](#enhance-barcode-localization)
 * The barcode is located but the result cannot be decoded.
   * The barcode is blurry: Optimize the `DeblurModes` setting. [See details below](#process-blurry-barcode-zone)
-  * The barcode module size is too small: Use `ScaleUpModes` or optimize the image source. [See details below](#read-small-scaled-barcode)
+  * The barcode module size is too small: Use `BarcodeScaleModes` or optimize the image source. [See details below](#read-small-scaled-barcode)
   * The barcode is incomplete: Enable `BarcodeComplementModes`. [Read more about how to use `BarcodeComplementModes`]({{ site.features }}read-incomplete-barcodes.html?lang=android)
   * The barcode zone is deformed: Enable `DeformationResistingModes`. [Read more about how to use `DeformationResistingModes`]({{ site.features }}read-deformed-barcodes.html?lang=android)
 
@@ -133,7 +133,7 @@ Modify the `DeblurModes` section of your template file and upload it with [`init
 
 ### Read Small Scaled Barcode
 
-Generally, it is suggested to zoom-in the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to set up the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available for your device or you are going to decode from a still image, please read about [how to use the `ScaleUpMode`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=android) to enlarge the barcode zone.
+Generally, it is suggested to zoom-in the camera to enlarge the module size of the barcode. If you are using `DynamsoftCameraEnhancer (DCE)` to set up the image source, you can use its zoom features to control the zoom-in/out of the camera. If the camera control is not available for your device or you are going to decode from a still image, please read about [how to use `BarcodeScaleModes`]({{ site.features }}read-barcodes-with-small-module-size.html?lang=android) to enlarge the barcode zone.
 
 Enable the auto-zoom feature of DCE:
 

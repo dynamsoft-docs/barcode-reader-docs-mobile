@@ -123,7 +123,7 @@ Template and Settings Management:
 | `PublicRuntimeSettings.maxAlgorithmThreadCount` | `DSSimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
 | `FurtherModes.grayscaleTransformationModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
 | `FurtherModes.imagePreprocessingModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |
-| `FurtherModes.scaleDownThreshold` | `DSSimplifiedBarcodeReaderSettings.scaleDownThreshold` |
+| `PublicRuntimeSettings.scaleDownThreshold` | `DSSimplifiedBarcodeReaderSettings.scaleDownThreshold` |
 
 Please use the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/) to upgrade your template if you are using `initRuntimeSettingsWithFile` or `initRuntimeSettingsWithString`. 
 
