@@ -38,12 +38,14 @@ Follow these three steps to read barcodes from the camera:
    // Add the following code to a method of the view controller.
    self.dce = [[DSCameraEnhancer alloc] init];
    self.cameraView = [[DSCameraView alloc] initWithFrame:self.view.bounds];
+   [self.view insertSubview:self.cameraView atIndex:0];
    self.dce.cameraView = self.cameraView;
    ```
    2. 
    ```swift
    let cameraEnhancer = CameraEnhancer()
    let cameraView = CameraView(frame: self.view.bounds)
+   view.insertSubview(cameraView, at: 0)
    cameraEnhancer.cameraView = cameraView
    ```
 
@@ -113,7 +115,7 @@ class ViewController: UIViewController, CapturedResultReceiver {
 
 ## Start Capturing
 
-Use `startCapturing` and `stopCapturing` to control when barcode decoding starts and stops.
+Use `startCapturing` and `stopCapturing` to control when barcode decoding starts and stops. Call `open` to open the camera.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -121,14 +123,16 @@ Use `startCapturing` and `stopCapturing` to control when barcode decoding starts
 >
 >1. 
 ```objc
+[self.dce open];
 [self.cvr startCapturing:DSPresetTemplateReadBarcodes completionHandler:nil];
 ```
 2. 
 ```swift
+cameraEnhancer.open()
 cvr.startCapturing(PresetTemplate.readBarcodes.rawValue) { isSuccess, error in
    if (!isSuccess) {
           if let error = error {
-             self.showResult("Error", error.localizedDescription)
+             print(error.localizedDescription)
           }
    }
 }

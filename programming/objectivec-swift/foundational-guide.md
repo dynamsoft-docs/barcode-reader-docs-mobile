@@ -223,15 +223,15 @@ func setUpCamera() {
       ...
       [self.cvr addResultReceiver:self];
    }
-   /**Implement onDecodedBarcodesReceived method of CaptureResultReceiver to receive the barcode decoding results.*/
+   /**Implement onDecodedBarcodesReceived method of CapturedResultReceiver to receive the barcode decoding results.*/
    - (void)onDecodedBarcodesReceived:(DSDecodedBarcodesResult *)result {
       if (result.items.count > 0) {
              dispatch_async(dispatch_get_main_queue(), ^{
                 [self.cvr stopCapturing];
              });
-             NSString *message;
+             NSString *message = @"";
              for (DSBarcodeResultItem *item in result.items) {
-                message = [NSString stringWithFormat:@"\nFormat: %@\nText: %@\n", item.formatString, item.text];
+                message = [message stringByAppendingFormat:@"\nFormat: %@\nText: %@\n", item.formatString, item.text];
              }
              [self showResult:@"Results" message:message completion:^{
                 [self.cvr startCapturing:DSPresetTemplateReadBarcodes completionHandler:nil];
@@ -257,10 +257,10 @@ func setUpCamera() {
       ...
       func setUpDCV() {
              ...
-             /**Add your CaptureResultReceiver to the CaptureVisionRouter.*/
+             /**Add your CapturedResultReceiver to the CaptureVisionRouter.*/
              cvr.addResultReceiver(self)
       }
-      /**Implement onDecodedBarcodesReceived method of CaptureResultReceiver to receive the barcode decoding results.*/
+      /**Implement onDecodedBarcodesReceived method of CapturedResultReceiver to receive the barcode decoding results.*/
       func onDecodedBarcodesReceived(_ result: DecodedBarcodesResult) {
              if let items = result.items, items.count > 0 {
                 DispatchQueue.main.async {
@@ -268,7 +268,7 @@ func setUpCamera() {
                 }
                 var message = ""
                 for item in items {
-                   message = String(format:"\nFormat: %@\nText: %@\n", item.formatString, item.text)
+                   message += String(format:"\nFormat: %@\nText: %@\n", item.formatString, item.text)
                 }
                 showResult("Results", message) {
                    self.cvr.startCapturing(PresetTemplate.readBarcodes.rawValue)

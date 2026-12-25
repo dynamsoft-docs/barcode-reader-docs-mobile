@@ -92,6 +92,7 @@ The first major step in code configuration is to include a valid license in the 
 @implementation ViewController
 - (void)viewDidLoad {
    [super viewDidLoad];
+   self.view.backgroundColor = [UIColor whiteColor];
    [self setup];
 }
 - (void)buttonTapped {
@@ -140,6 +141,7 @@ class ViewController: UIViewController {
    let label = UILabel()
    override func viewDidLoad() {
           super.viewDidLoad()
+          view.backgroundColor = .white
           setup()
    }
    @objc func buttonTapped() {
@@ -186,7 +188,7 @@ class ViewController: UIViewController {
 
 ### Step 4: Implementing the Barcode Scanner
 
-Now that the license is configured, implement the `onScannedResult` callback function to handle barcode scan results. The callback receives a `DSBarcodeScanResult` object with `resultStatus` indicating whether the scan finished successfully, was canceled, or encountered an error.
+Now that the license is configured, implement the `onScannedResult` callback function to handle barcode scan results. Replace the `buttonTapped` method from Step 3 with the version below. The callback receives a `DSBarcodeScanResult` object with `resultStatus` indicating whether the scan finished successfully, was canceled, or encountered an error.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -289,7 +291,7 @@ In **Main.storyboard**, select the view controller, and choose **Editor > Embed 
 
 ### Step 6: Configure the Barcode Scanner (optional)
 
-Optionally, customize the barcode scanning behavior by configuring the `DSBarcodeScannerConfig` object. You can specify barcode formats, define a scan region, enable audio/visual feedback, and control UI elements like the torch and close buttons.
+Optionally, customize the barcode scanning behavior by configuring the `DSBarcodeScannerConfig` object. You can specify barcode formats, define a scan region, enable audio/visual feedback, and control UI elements like the torch and close buttons. Add the settings that you need to the `config` object in the `buttonTapped` method from Step 4.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -350,7 +352,7 @@ config.isAutoZoomEnabled = true
 
 ### Step 7: Manually Releasing Deep Learning Models (optional)
 
-To optimize memory usage with deep learning models (available since v11.2.1000), call `clearDLModelBuffers` after each barcode scan to free the cached model data.
+To optimize memory usage with deep learning models (available since v11.2.1000), call `clearDLModelBuffers` after each barcode scan to free the cached model data. Add the call to the `onScannedResult` handler from Step 4. Do not assign a second handler, because it replaces the first one.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

@@ -56,6 +56,7 @@ DSCapturedResult *capturedResult = [cvr captureFromFile:@"Your-file-path" templa
 ```
 2. 
 ```swift
+let cvr = CaptureVisionRouter()
 let capturedResult = cvr.captureFromFile("Your-file-path", templateName: PresetTemplate.readBarcodesReadRateFirst.rawValue)
 ```
 
