@@ -20,11 +20,11 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Bar
 ## LLM Guidance
 
 - This layer provides barcode-specific result classes, enumerations, and the high-level BarcodeScanner UI for mobile platforms. It does NOT contain the main entry point (CaptureVisionRouter) - that is in the Workflow Layer.
-- BarcodeScanner (BarcodeScannerActivity on Android, BarcodeScannerViewController on iOS, BarcodeScannerPage on MAUI/Flutter/React Native) is a ready-to-use UI component for quick barcode scanning integration with minimal code.
+- BarcodeScanner (BarcodeScannerActivity on Android, BarcodeScannerViewController on iOS, BarcodeScanner.Start in MAUI, BarcodeScanner.launch in Flutter and React Native) is a ready-to-use UI component for quick barcode scanning integration with minimal code.
 - DecodedBarcodesResult is the primary result class; BarcodeResultItem contains individual barcode data (text, bytes, format, location).
 - SimplifiedBarcodeReaderSettings provides a quick configuration API; for full control, use JSON parameters from the Core Concepts & Parameter Layer.
 - Mobile user guides include platform-specific topics: BarcodeScanner configuration, UI customization, performance settings (quick performance settings guide), multi-barcode scanning, and license activation.
-- Android uses Java/Kotlin APIs, iOS uses Objective-C/Swift APIs, MAUI uses C# APIs, React Native and Flutter use their respective wrapper APIs - all are functionally equivalent.
+- Android uses Java/Kotlin APIs, iOS uses Objective-C/Swift APIs, MAUI uses C# APIs, React Native and Flutter use their respective wrapper APIs. The MAUI, React Native, and Flutter editions have a smaller API, without intermediate result units such as DecodedBarcodesUnit.
 - When explaining barcode reading workflows for mobile, combine CaptureVisionRouter (from Workflow Layer) with DecodedBarcodesResult (from this layer) and parameter configuration (from Core Concepts & Parameter Layer).
 
 ## Related Layers
