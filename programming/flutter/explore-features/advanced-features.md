@@ -17,6 +17,12 @@ One of the main advanced features that the library offers is the ability to retr
 
 The main class that helps you achieve this is the [`IntermediateResultManager`]({{ site.dcv_flutter_api }}capture-vision-router/intermediate-result-manager.html), and through that class you can retrieve the original image using the `getOriginalImage` method.
 
+The code saves the image with the [`path_provider`](https://pub.dev/packages/path_provider) package. Add it with `flutter pub add path_provider`, and add this import to the file:
+
+```dart
+import 'package:path_provider/path_provider.dart';
+```
+
 Here is an implementation of the [`onDecodedBarcodesReceived`]({{ site.dcv_flutter_api }}capture-vision-router/captured-result-receiver.html#ondecodedbarcodesreceived) callback that will get the original image as well as the actual barcode result.
 
 ```dart
@@ -26,6 +32,7 @@ Here is an implementation of the [`onDecodedBarcodesReceived`]({{ site.dcv_flutt
         final originalImage = await intManager.getOriginalImage(result.originalImageHashId);
         if (originalImage != null){
           print(originalImage.format); // verify that it is output in color
+          final directory = await getTemporaryDirectory();
           final filePath = "${directory.path}/dynamsoft_output.jpg"; // you can change this path to whatever works and that is accessible
           ImageIO().saveToFile(originalImage, filePath, true); // saving the captured frame to the directory above
         }
