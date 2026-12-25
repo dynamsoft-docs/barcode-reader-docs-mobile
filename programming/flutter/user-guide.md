@@ -31,6 +31,8 @@ Even though the UI comes with a default look, the [`BarcodeScanner` API](api-ref
 
 ## Adding the Library
 
+If you do not have a Flutter project yet, create one with `flutter create`, for example `flutter create scan_barcodes`.
+
 Run the following in your project root:
 
 ```bash

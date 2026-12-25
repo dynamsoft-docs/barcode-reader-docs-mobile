@@ -2,7 +2,7 @@
 layout: default-layout
 title: Driver License Scanner Integration Guide 
 description: This is the user guide of Driver License Scanner Flutter Edition.
-keywords: user guide, flutter, foundational, barcode, scanner, driver license, reader
+keywords: user guide, flutter, ready to use, barcode, scanner, driver license, reader
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -39,6 +39,8 @@ South African driver license barcodes are partially supported. [View supported f
 
 ## Adding the Library
 
+If you do not have a Flutter project yet, create one with `flutter create`, for example `flutter create scan_barcodes`.
+
 Run the following in your project root:
 
 ```bash
@@ -59,7 +61,7 @@ The driver license workflow includes:
 
 ### Create the Scan Page
 
-Create scan_page.dart and insert the full workflow:
+Create `lib/scan_page.dart` and insert the full workflow:
 
 ```dart
 import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart';
@@ -180,7 +182,7 @@ Related APIs:
 
 ### Define Result Models
 
-Create `driver_license_scan_result.dart` and include the data structures used to represent parsed driver license fields.
+Create `lib/driver_license_scan_result.dart` and include the data structures used to represent parsed driver license fields.
 
 ```dart
 import 'package:dynamsoft_capture_vision_flutter/dynamsoft_capture_vision_flutter.dart';
@@ -305,7 +307,7 @@ class DriverLicenseData {
 
 ### Navigating to Scan Page
 
-Add navigation logic in `main.dart` to trigger the scanner and display results.
+Replace your `lib/main.dart` with the following code to trigger the scanner and display results.
 
 ```dart
 import 'package:flutter/material.dart';

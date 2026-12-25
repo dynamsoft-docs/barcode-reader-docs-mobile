@@ -28,6 +28,8 @@ The Foundational API provides full control over barcode scanning performance and
 
 ## Adding the Library
 
+If you do not have a Flutter project yet, create one with `flutter create`, for example `flutter create scan_barcodes`.
+
 Run the following in your project root:
 
 ```bash
