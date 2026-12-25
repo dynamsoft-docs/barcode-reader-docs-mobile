@@ -51,7 +51,7 @@ class BarcodeScannerConfig : NSObject
 | [`isAutoZoomEnabled`](#isautozoomenabled) | *BOOL* | Sets or returns whether or not the auto-zoom feature of the Camera Enhancer is enabled. |
 | [`isCloseButtonVisible`](#isclosebuttonvisible) | *BOOL* | Sets or returns whether or not the close button is visible. |
 | [`scanningMode`](#scanningmode) | *DSScanningMode* | Sets or returns the scanning mode. |
-| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *NSInteger* | Sets or returns how long the library will keep scanning when there are no more barcodes to decode. |
+| [`maxConsecutiveStableFramesToExit`](#maxconsecutivestableframestoexit) | *NSInteger* | Sets or returns how many consecutive frames must return the same barcodes before the library stops scanning multiple barcodes. |
 | [`expectedBarcodesCount`](#expectedbarcodescount) | *NSInteger* | Sets or returns the expected number of barcodes. |
 | [`isCameraToggleButtonVisible`](#iscameratogglebuttonvisible) | *BOOL* | Sets or returns whether or not the camera toggle button is visible. |
 | [`zoomFactor`](#zoomfactor) | *CGFloat* | Sets or returns the zoom factor. |
@@ -288,7 +288,7 @@ var scanningMode: ScanningMode { get set }
 
 ### maxConsecutiveStableFramesToExit
 
-Sets or returns how long the library will keep scanning when there are no more barcodes to decode. The default value is 10, which means the library will keep scanning for 10 consecutive stable frames.
+Sets or returns how many consecutive frames must return the same barcodes before the library stops scanning multiple barcodes. The default value is 10. Frames without barcodes do not count.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

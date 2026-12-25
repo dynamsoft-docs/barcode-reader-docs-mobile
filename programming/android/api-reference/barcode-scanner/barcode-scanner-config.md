@@ -37,7 +37,7 @@ final class BarcodeScannerConfig
 | [`setScanLaserVisible`](#setscanlaservisible) | Sets whether to display a scan laser when scanning. |
 | [`setAutoZoomEnabled`](#setautozoomenabled) | Sets whether to enable the auto-zoom feature when scanning. |
 | [`setCloseButtonVisible`](#setclosebuttonvisible) | Sets whether to display a button that can close the scanner page. |
-| [`setMaxConsecutiveStableFramesToExit`](#setmaxconsecutivestableframestoexit) | Sets how long the library will keep scanning when there are no more barcodes to decode. |
+| [`setMaxConsecutiveStableFramesToExit`](#setmaxconsecutivestableframestoexit) | Sets how many consecutive frames must return the same barcodes before the library stops scanning multiple barcodes. |
 | [`setExpectedBarcodesCount`](#setexpectedbarcodescount) | Sets the expected number of barcodes. The multiple barcodes scanning will be stopped when the `expectedBarcodesCount` is reached. |
 | [`setCameraToggleButtonVisible`](#setcameratogglebuttonvisible) | Sets whether to display the camera toggle button. |
 | [`setZoomFactor`](#setzoomfactor) | Sets the zoom factor. |
@@ -194,7 +194,7 @@ void setCloseButtonVisible(boolean closeButtonVisible);
 
 ### setMaxConsecutiveStableFramesToExit
 
-Sets how long the library will keep scanning when there are no more barcodes to decode. The default value is 10, which means the library will keep scanning for 10 consecutive stable frames.
+Sets how many consecutive frames must return the same barcodes before the library stops scanning multiple barcodes. The default value is 10. Frames without barcodes do not count.
 
 ```java
 void setMaxConsecutiveStableFramesToExit(int maxConsecutiveStableFramesToExit);
