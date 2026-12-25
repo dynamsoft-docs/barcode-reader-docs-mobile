@@ -34,7 +34,7 @@ You can contact our support team via the [Contacting Us](https://www.dynamsoft.c
 BarcodeScannerConfig config = new BarcodeScannerConfig();
 config.setLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 ```
-1. 
+2. 
 ```kotlin
 val config = BarcodeScannerConfig().apply {
    license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9"
