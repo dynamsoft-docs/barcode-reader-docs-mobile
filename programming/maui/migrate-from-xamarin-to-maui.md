@@ -83,8 +83,8 @@ The APIs for decoding video frames have been adjusted as follows:
 | `BarcodeReader.SetCameraEnhancer` | `CaptureVisionRouter.SetInput` |
 | `BarcodeReader.StartScanning` | `CaptureVisionRouter.StartCapturing` |
 | `BarcodeReader.StopScanning` | `CaptureVisionRouter.StopCapturing` |
-| `BarcodeReader.AddResultReceiver` | `CaptureVisionRouter.AddResultReceiver` |
-| `BarcodeReader.Set/GetMinImageReadingInterval` | `SimplifiedCaptureVisionSettings.MinImageCaptureInterval` |
+| `BarcodeReader.AddResultListener` | `CaptureVisionRouter.AddResultReceiver` |
+| `BarcodeReader.MinImageReadingInterval` | `SimplifiedCaptureVisionSettings.MinImageCaptureInterval` |
 | `BarcodeReader.EnableResultVerification` | `MultiFrameResultCrossFilter.EnableResultCrossVerification` |
 | `BarcodeReader.EnableDuplicateFilter` | `MultiFrameResultCrossFilter.EnableResultDeduplication` |
 | `interface IBarcodeResultListener` | `interface ICapturedResultReceiver` |
@@ -102,9 +102,9 @@ The template-based APIs have been updated as follows:
 | `BarcodeReader.ResetRuntimeSettings` | `CaptureVisionRouter.ResetSettings` |
 | `BarcodeReader.OutputRuntimeSettingsToString` | `CaptureVisionRouter.OutputSettings` |
 
-## Migrate Your DBRPublicRuntimeSettings
+## Migrate Your DBRRuntimeSettings
 
-The class `DBRPublicRuntimeSettings` has been refactored. The APIs for accessing and updating `DBRPublicRuntimeSettings` have been adjusted as follows:
+The class `DBRRuntimeSettings` has been refactored. The APIs for accessing and updating `DBRRuntimeSettings` have been adjusted as follows:
 
 | Old APIs | New APIs |
 | :----------- | :------- |
@@ -115,7 +115,7 @@ The class `DBRPublicRuntimeSettings` has been refactored. The APIs for accessing
 
 The following properties are replaced by similar properties under `SimplifiedCaptureVisionSettings`. They can also be set via a template file(String).
 
-| PublicRuntimeSettings Property | SimplifiedCaptureVisionSettings Property | Template File Parameter |
+| DBRRuntimeSettings Property | SimplifiedCaptureVisionSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------------------------- | ----------------------- |
 | `Timeout` | [`Timeout`]({{ site.dcv_maui_api }}capture-vision-router/auxiliary-classes/simplified-capture-vision-settings.html#timeout) | [`CaptureVisionTemplates.Timeout`]({{ site.dcvb_parameters_reference }}capture-vision-template/timeout.html?product=dbr) |
 
@@ -123,11 +123,11 @@ The following properties are replaced by similar properties under `SimplifiedCap
 
 The following properties are replaced by similar properties under `SimplifiedBarcodeReaderSettings`. The majority of them can also be set via a template file(String).
 
-| PublicRuntimeSettings Property | SimplifiedBarcodeReaderSettings Property | Template File Parameter |
+| DBRRuntimeSettings Property | SimplifiedBarcodeReaderSettings Property | Template File Parameter |
 | ------------------------------- | ----------------------------------------- | ----------------------- |
 | `MinBarcodeTextLength` | [`MinBarcodeTextLength`]({{ site.dbr_maui_api }}simplified-barcode-reader-settings.html#minbarcodetextlength) | [`BarcodeFormatSpecification.BarcodeTextLengthRangeArray`]({{ site.dcvb_parameters_reference }}barcode-format-specification/barcode-text-length-range-array.html?product=dbr) |
 | `MinResultConfidence` | [`MinResultConfidence`]({{ site.dbr_maui_api  }}simplified-barcode-reader-settings.html#minresultconfidence) | [`BarcodeFormatSpecification.MinResultConfidence`]({{ site.dcvb_parameters_reference }}barcode-format-specification/min-result-confidence.html?product=dbr) |
-| `ExpectedBarcodesCount` | [`ExpectedBarcodesCount`]({{ site.dbr_maui_api  }}simplified-barcode-reader-settings.html#expectedbarcodescount) | [`BarcodeReaderTaskSetting.ExpectedBarcodesCount`]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/expected-barcodes-count.html?product=dbr) |
+| `ExpectedBarcodeCount` | [`ExpectedBarcodesCount`]({{ site.dbr_maui_api  }}simplified-barcode-reader-settings.html#expectedbarcodescount) | [`BarcodeReaderTaskSetting.ExpectedBarcodesCount`]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/expected-barcodes-count.html?product=dbr) |
 | `BarcodeFormatIds` | [`BarcodeFormatIds`]({{ site.dbr_maui_api  }}simplified-barcode-reader-settings.html#barcodeformatids) | [`BarcodeReaderTaskSetting.BarcodeFormatIds`]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/barcode-format-ids.html?product=dbr) |
 | `BarcodeFormatIds_2` | [`BarcodeFormatIds`]({{ site.dbr_maui_api  }}simplified-barcode-reader-settings.html#barcodeformatids) | [`BarcodeReaderTaskSetting.BarcodeFormatIds`]({{ site.dcvb_parameters_reference }}barcode-reader-task-settings/barcode-format-ids.html?product=dbr) |
 
