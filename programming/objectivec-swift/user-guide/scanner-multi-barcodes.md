@@ -45,7 +45,7 @@ config.scanningMode = .multiple
 For multi-barcode scanning, there are two automatic stop conditions:
 
 - The number of successfully decoded barcodes reaches the `expectedBarcodesCount`.
-- There are no new decoding results for N consecutive frames. The value of N can be set using `maxConsecutiveStableFramesToExit`.
+- The decoded barcodes stay the same for N consecutive frames. The value of N can be set using `maxConsecutiveStableFramesToExit`.
 
 For example, here we apply the following settings:
 
@@ -56,17 +56,19 @@ For example, here we apply the following settings:
 >1. 
 ```objc
 DSBarcodeScannerConfig *config = [[DSBarcodeScannerConfig alloc] init];
+config.scanningMode = DSScanningModeMultiple;
 config.expectedBarcodesCount = 10;
 config.maxConsecutiveStableFramesToExit = 15;
 ```
 2. 
 ```swift
 let config = BarcodeScannerConfig()
+config.scanningMode = .multiple
 config.expectedBarcodesCount = 10
 config.maxConsecutiveStableFramesToExit = 15
 ```
 
-If there are at least 10 barcodes decoded, it will stop scanning. Otherwise, it will keep scanning for 15 frames. If there are still no barcodes decoded in the 15 frames, it will stop scanning.
+If at least 10 barcodes are decoded from a frame, it will stop scanning. Otherwise, it will stop scanning when the decoded barcodes stay the same for 15 consecutive frames. If no barcode is decoded, it will keep scanning.
 
 **Related APIs**
 
