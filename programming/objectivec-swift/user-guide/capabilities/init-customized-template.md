@@ -14,10 +14,10 @@ Using a template file is one of the quickest ways to improve BarcodeScanner perf
 
 ## Preparation
 
-Add a **Templates** folder to the **DynamsoftResources.bundle** of your project. Put your JSON file in the **Templates** folder. Here, we use **ReadQRCodes.json** as an example.
+If your project does not have a **DynamsoftResources.bundle**, create a folder with this name, and add it to your app target so that Xcode copies it as a bundle resource. Add a **Templates** folder to the **DynamsoftResources.bundle** of your project. Put your JSON file in the **Templates** folder. Here, we use **ReadQRCodes.json** as an example.
 
 <div align="left">
-   <p><img src="../../../assets/init-settings-from-file-ios.png" alt="initSettings" width="50%" /></p>
+   <p><img src="../../../assets/init-settings-from-file-ios.png" alt="ReadQRCodes.json in the Templates folder of DynamsoftResources.bundle in Xcode" width="50%" /></p>
     <p>init settings</p>
 </div>
 
@@ -40,6 +40,9 @@ do {
    print("initSettingsFromFile error:\(error.localizedDescription)")
 }
 ```
+
+> [!Note]
+> The template file replaces the preset templates. When you trigger the `startCapturing` or `capture` methods, specify a template name that your file defines, or an empty string to use the first template of the file.
 
 ## Initialize with BarcodeScanner APIs
 
