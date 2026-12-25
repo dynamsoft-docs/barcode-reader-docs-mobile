@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: UI Configurations - Dynamsoft Barcode Reader for iOS
-description: Learn how to add basic UI elements on the DCECameraView for iOS edition.
+description: Learn how to add basic UI elements on the CameraView for iOS edition.
 keywords: UI Configurations, iOS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -124,7 +124,7 @@ To display the torch button:
 cameraView.torchButtonVisible = true
 ```
 
-`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the position or images to nil, they will be set to the default value.
+`torchOnImage` and `torchOffImage` can define the icon images that are displayed when the torch is on and off, respectively. If you set the images to nil, the default images are used.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
