@@ -31,7 +31,7 @@ config.setScanningMode(EnumScanningMode.SM_MULTIPLE);
 For multi-barcode scanning, there are two automatic stop conditions:
 
 - The number of successfully decoded barcodes reaches the `expectedBarcodesCount`.
-- There are no new decoding results for N consecutive frames. The value of N can be set using `setMaxConsecutiveStableFramesToExit`.
+- At least one barcode is decoded, and the decoding results stay the same for N consecutive frames. The value of N can be set using `setMaxConsecutiveStableFramesToExit`.
 
 For example, here we apply the following settings:
 
@@ -42,7 +42,7 @@ config.setExpectedBarcodesCount(10);
 config.setMaxConsecutiveStableFramesToExit(15);
 ```
 
-If there are at least 10 barcodes decoded, it will stop scanning. Otherwise, it will keep scanning for 15 frames. If there are still no barcodes decoded in the 15 frames, it will stop scanning.
+If at least 10 barcodes are decoded, it will stop scanning. Otherwise, it will stop scanning when the decoded barcodes stay the same for 15 consecutive frames. While no barcode is decoded, it will keep scanning.
 
 **Related APIs**
 
