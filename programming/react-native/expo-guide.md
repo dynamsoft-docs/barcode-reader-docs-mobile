@@ -72,7 +72,7 @@ Run the following commands in the root directory of your Expo project to add the
 npx expo install dynamsoft-capture-vision-react-native dynamsoft-barcode-reader-bundle-react-native
 ```
 
-Add the `dynamsoft-capture-vision-react-native` plugin to the `app.json` file:
+The command also adds the `dynamsoft-capture-vision-react-native` plugin to the `app.json` file. If the entry is missing, add it:
 
 ```json
 "plugins": [
@@ -220,13 +220,15 @@ export default App;
 
 ### Run the App
 
-#### Build and Run on Android
+#### Android
 
 For Android, run the following command:
 
 ```bash
 npx expo run:android
 ```
+
+#### iOS
 
 For iOS, run the following command:
 
