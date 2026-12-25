@@ -80,6 +80,12 @@ If your code uses one of the following APIs, replace it:
 | `DSSimplifiedCaptureVisionSettings.capturedResultItemTypes` | **Not available**. Use `outputOriginalImage` to output the original image. |
 | `DSImageManager.saveToFile` | `DSImageIO.saveToFile` |
 | `DSImageManager.drawOnImage` | `DSImageDrawer.drawOnImage` |
+| `DSIntermediateResultReceiver.onScaledDownColourImageUnitReceived:info:` | `DSIntermediateResultReceiver.onScaledColourImageUnitReceived:info:` |
+| `DSIntermediateResultReceiver.onScaledUpBarcodeImageUnitReceived:info:` | `DSIntermediateResultReceiver.onScaledBarcodeImageUnitReceived:info:` |
+| `DSCapturedResultReceiver.onDetectedQuadsReceived:` | `DSCapturedResultReceiver.onProcessedDocumentResultReceived:` |
+| `DSCapturedResultReceiver.onNormalizedImagesReceived:` | `DSCapturedResultReceiver.onProcessedDocumentResultReceived:` |
+| `DSLineSegment.initWithStartPoint:endPoint:` | `DSLineSegment.initWithStartPoint:endPoint:lineId:` |
+| `DSVideoFrameTag.initWithImageId:quality:isCropped:cropRegion:originalWidth:originalHeight:` | `DSVideoFrameTag.initWithImageId:quality:isCropped:cropRegion:originalWidth:originalHeight:clarity:` |
 
 ## Update the Template File
 
