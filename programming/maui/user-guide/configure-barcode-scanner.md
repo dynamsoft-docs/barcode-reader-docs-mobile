@@ -22,6 +22,8 @@ A template file is a JSON file that includes a series of algorithm parameter set
 2. Specify the template file via `TemplateFile`
 
 ```csharp
+using Dynamsoft.BarcodeReaderBundle.Maui;
+
 var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 config.TemplateFile = "CustomizedTemplate.json";
 ```
@@ -44,6 +46,9 @@ config.TemplateFile = "CustomizedTemplate.json";
 - Torch button: A clickable button that can turn on/off the torch.
 
 ```csharp
+using Dynamsoft.BarcodeReaderBundle.Maui;
+using Dynamsoft.Core.Maui; // for DMRect
+
 var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 config.IsTorchButtonVisible = true;
 config.IsCloseButtonVisible = true;

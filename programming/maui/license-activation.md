@@ -23,6 +23,8 @@ You can contact our support team via the [Contacting Us](https://www.dynamsoft.c
 ### For BarcodeScanner
 
 ```csharp
+using Dynamsoft.BarcodeReaderBundle.Maui;
+
 var config = new BarcodeScannerConfig("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9");
 var result = await BarcodeScanner.Start(config);
 ```
@@ -32,6 +34,8 @@ var result = await BarcodeScanner.Start(config);
 The following shows how to set the license in the code.
 
 ```csharp
+using Dynamsoft.License.Maui;
+
 public partial class CameraPage : ContentPage, ILicenseVerificationListener
 {
     public CameraPage()

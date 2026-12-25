@@ -26,7 +26,7 @@ Starting from 2.4.2000, we have unified the API for setting licenses across diff
 
 | Old APIs | New APIs |
 | :----------- | :------- |
-| `BarcodeReader.initLicense` | `LicenseManager.initLicense` |
+| `BarcodeReader.InitLicense` | `LicenseManager.InitLicense` |
 
 - code in Xamarin.Forms
 
@@ -54,6 +54,9 @@ public partial class App : Application, ILicenseVerificationListener
 - code in MAUI
 
 ```c#
+using System.Diagnostics;
+using Dynamsoft.License.Maui;
+
 public partial class MainPage : ContentPage, ILicenseVerificationListener
 {
     public MainPage()
