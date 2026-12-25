@@ -274,7 +274,7 @@ class DriverLicenseData {
       data.birthDate = parsedFields['birthDate']?.value;
       data.height = parsedFields['height']?.value;
       data.sex = parsedFields['sex']?.value;
-      data.issuedCountry = parsedFields['issuedCountry']?.value;
+      data.issuedCountry = parsedFields['issuingCountry']?.value;
       data.vehicleClass = parsedFields['vehicleClass']?.value;
     } else if(codeType == 'AAMVA_DL_ID_WITH_MAG_STRIPE') {
       data.name = parsedFields['name']?.value;
@@ -290,7 +290,7 @@ class DriverLicenseData {
       data.name = parsedFields['surname']?.value;
       data.idNumber = parsedFields['idNumber']?.value;
       data.idNumberType = parsedFields['idNumberType']?.value;
-      data.licenseNumber = parsedFields['idNumber']?.value ?? parsedFields['licenseNumber']?.value;
+      data.licenseNumber = parsedFields['licenseNumber']?.value ?? parsedFields['idNumber']?.value;
       data.licenseIssueNumber = parsedFields['licenseIssueNumber']?.value;
       data.initials = parsedFields['initials']?.value;
       data.issuedDate = parsedFields['licenseValidityFrom']?.value;
