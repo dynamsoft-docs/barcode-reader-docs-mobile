@@ -2,7 +2,7 @@
 layout: default-layout
 title: Driver License Scanner Integration Guide 
 description: This is the user guide of Driver License Scanner Flutter Edition.
-keywords: user guide, flutter, ready to use, barcode, scanner, driver license, reader
+keywords: user guide, flutter, foundational, barcode, scanner, driver license, reader
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
@@ -398,8 +398,10 @@ Restricting the scan region can reduce processing time and avoid reading unwante
 
 ```dart
 void initSdk() async {
+  //...
   final scanRegion = DSRect(left: 0.1, top: 0.4, right: 0.9, bottom: 0.6, measuredInPercentage: true);
   _camera.setScanRegion(scanRegion);
+  //...
 }
 ```
 
