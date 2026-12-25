@@ -109,6 +109,11 @@ Define a single ROI:
             }
          }
       }
+   ],
+   "BarcodeReaderTaskSettingOptions" : [
+      {
+         "Name" : "barcode-decoding-task-1"
+      }
    ]
 }
 ```
@@ -150,6 +155,11 @@ You can define multiple ROIs in `TargetROIDefOptions`. For each ROI, you can ass
                "FourthPoint" : [ 15, 80 ]
             }
          }
+      }
+   ],
+   "BarcodeReaderTaskSettingOptions" : [
+      {
+         "Name" : "barcode-decoding-task-1"
       }
    ]
 }

@@ -12,7 +12,28 @@ noTitleIndex: true
 
 ## How to Enable Drivers License Parsing
 
-1. Add code parser task.
+1. Add a barcode reader task and the target ROI that uses it.
+
+   ```json
+   "BarcodeReaderTaskSettingOptions": [
+     {
+       "Name": "read-drivers-license",
+       "BarcodeFormatIds": [
+         "BF_PDF417"
+       ]
+     }
+   ],
+   "TargetROIDefOptions": [
+     {
+       "Name": "roi-drivers-license",
+       "TaskSettingNameArray": [
+         "read-drivers-license"
+       ]
+     }
+   ]
+   ```
+
+2. Add a code parser task.
 
    ```json
    "CodeParserTaskSettingOptions": [
@@ -27,7 +48,7 @@ noTitleIndex: true
    ]
    ```
 
-2. Add semantic processing options and specify the target ROI to reference.
+3. Add semantic processing options and specify the target ROI to reference.
 
    ```json
    "SemanticProcessingOptions": [
@@ -45,7 +66,7 @@ noTitleIndex: true
    ]
    ```
 
-3. Add the semantic processing option names to your template.
+4. Add the semantic processing option names to your template.
 
    ```json
    "CaptureVisionTemplates": [
@@ -60,6 +81,8 @@ noTitleIndex: true
      }
    ]
    ```
+
+Combine these sections into one JSON file, and load it as described in [Initialize Customized Templates](init-customized-template.md).
 
 ## How to Receive Parsed Results
 
