@@ -237,11 +237,11 @@ yarn android
         <string>Open camera to scan barcode.</string>
     ```
 
-2. Open the workspace via Xcode.
+2. Open the project in Xcode. If you ran `pod install`, open the `.xcworkspace` file. If you use Swift Package Manager, open the `.xcodeproj` file.
 
 3. Configure the *Provisioning* and *Signing* settings.
 
-4. Run the app via the Xcode workspace.
+4. Run the app from Xcode.
 
 ## Full Sample Code
 
