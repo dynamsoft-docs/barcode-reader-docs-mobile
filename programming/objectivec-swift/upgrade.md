@@ -37,6 +37,10 @@ Follow the [SPM installation steps](user-guide.md#add-the-sdk-via-swift-package-
 
 3. Click on the project settings then go to **General –> Frameworks, Libraries, and Embedded Content**. Set the **Embed** field to **Embed & Sign** for all above **xcframeworks**.
 
+### Update Your Code
+
+Version 11 uses different import statements and changes some APIs. See [Migrate from v10 to v11](migrate-from-10x/index.md#update-your-code).
+
 ### Update the Template File
 
 You can use the template converter to upgrade your template. View the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/).

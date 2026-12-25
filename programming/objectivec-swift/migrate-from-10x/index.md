@@ -50,6 +50,37 @@ Follow the [SPM installation steps](../user-guide.md#add-the-sdk-via-swift-packa
 
 3. Click on the project settings then go to **General –> Frameworks, Libraries, and Embedded Content**. Set the **Embed** field to **Embed & Sign** for all above **xcframeworks**.
 
+## Update Your Code
+
+Version 11 requires iOS 13 or higher. Set the deployment target of your project accordingly.
+
+Version 11 merges the separate frameworks of version 10 into `DynamsoftCaptureVisionBundle`. Replace the import statements for `DynamsoftCore`, `DynamsoftLicense`, `DynamsoftImageProcessing`, `DynamsoftUtility`, `DynamsoftCaptureVisionRouter`, `DynamsoftCameraEnhancer`, and `DynamsoftBarcodeReader` with the following one:
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+#import <DynamsoftCaptureVisionBundle/DynamsoftCaptureVisionBundle.h>
+```
+2. 
+```swift
+import DynamsoftCaptureVisionBundle
+```
+
+The import of `DynamsoftBarcodeReaderBundle` for the `BarcodeScanner` APIs does not change.
+
+If your code uses one of the following APIs, replace it:
+
+| Version 10.x | Version 11.x |
+| :----------- | :----------- |
+| `DSCaptureVisionRouter.outputSettings:error:` | `DSCaptureVisionRouter.outputSettings:includeDefaultValues:error:` |
+| `DSCaptureVisionRouter.outputSettingsToFile:file:error:` | `DSCaptureVisionRouter.outputSettingsToFile:filePath:includeDefaultValues:error:` |
+| `DSSimplifiedCaptureVisionSettings.capturedResultItemTypes` | **Not available**. Use `outputOriginalImage` to output the original image. |
+| `DSImageManager.saveToFile` | `DSImageIO.saveToFile` |
+| `DSImageManager.drawOnImage` | `DSImageDrawer.drawOnImage` |
+
 ## Update the Template File
 
 If you are using a template file, please use the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/) to convert it to the latest version. 
