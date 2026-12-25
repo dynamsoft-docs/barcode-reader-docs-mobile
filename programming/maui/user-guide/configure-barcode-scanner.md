@@ -36,7 +36,7 @@ config.TemplateFile = "CustomizedTemplate.json";
 ## Configure the UI Elements
 
 <div align="center">
-    <p><img src="../../assets/barcode-scanner-ui.png" width="70%" alt="barcode-scanner"></p>
+    <p><img src="../../assets/barcode-scanner-ui.png" width="70%" alt="BarcodeScanner with a close button, a scan region, a scan laser, and a torch button"></p>
     <p>Barcode Scanner UI Components</p>
 </div>
 

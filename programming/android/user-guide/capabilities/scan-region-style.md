@@ -42,7 +42,7 @@ cameraView.setScanRegionMaskVisible(false)
 The scan region mask style includes the stroke color, stroke width, and mask color.
 
 <div align="center">
-    <p><img src="../../../assets/scan-region-style.png" width="70%" alt="scan-region-style"></p>
+    <p><img src="../../../assets/scan-region-style.png" width="70%" alt="Camera view with a scan region stroke and a scan region mask"></p>
     <p>Scan Region Style</p>
 </div>
 

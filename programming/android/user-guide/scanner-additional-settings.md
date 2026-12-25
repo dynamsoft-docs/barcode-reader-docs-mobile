@@ -20,7 +20,7 @@ Enable the camera to zoom-in automatically when:
 - The barcodes are far away from the camera.
 
 <div align="center">
-    <p><img src="../../assets/auto-zoom.gif" width="30%" alt="auto-zoom"></p>
+    <p><img src="../../assets/auto-zoom.gif" width="30%" alt="The camera zooms in on distant barcodes"></p>
     <p>Auto Zoom</p>
 </div>
 

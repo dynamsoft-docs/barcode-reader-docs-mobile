@@ -17,8 +17,8 @@ Using a template file is one of the quickest ways to improve BarcodeScanner perf
 Add a **Templates** folder under your project's assets directory at **src\main\assets\Templates**. Put your JSON file in the **Templates** folder. Here, we use **ReadQRCodes.json** as an example.
 
 <div align="left">
-    <p><img src="../../../assets/init-settings-from-file-android.png" alt="initSettings" width="50%" /></p>
-    <p>init settings</p>
+    <p><img src="../../../assets/init-settings-from-file-android.png" alt="The new assets directory with ReadQRCodes.json in its Templates folder" width="50%" /></p>
+    <p>Add a template file to the project</p>
 </div>
 
 <div class="sample-code-prefix"></div>

@@ -16,7 +16,7 @@ This page provides a high-level overview of the underlying architecture and data
 How CVR Coordinates the Work
 
 <div align="center">
-    <p><img src="../../../assets/architecture-cvr.png" width="100%" alt="capture-vision-router"></p>
+    <p><img src="../../../assets/architecture-cvr.png" width="100%" alt="Capture Vision Router connects the image source, the settings, the functional modules, and the result receivers"></p>
 </div>
 
 - Fetch images from the camera or file folder.
@@ -61,7 +61,7 @@ A valid license is required to activate these functional modules.
 
 `DSBarcodeResultItem` represents a single detected barcode and contains the complete information for that barcode. If multiple barcodes are recognized in a single scan, the barcode result will contain multiple `DSBarcodeResultItem` objects.
 
-![barcode-result-item](../../../assets/barcode-result-item.png)
+![A QR Code with a highlight at its center](../../../assets/barcode-result-item.png)
 
 | Example BarcodeResultItem |  |
 | ----------------- | -- |

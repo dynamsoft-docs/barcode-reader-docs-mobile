@@ -92,7 +92,7 @@ Zoom control is commonly used when processing small barcodes or scanning from a 
 If your application mainly scans barcodes at a normal distance but also needs to recognize barcodes that are farther away, enabling auto-zoom is recommended.
 
 <div align="center">
-    <p><img src="../../../assets/auto-zoom.gif" width="30%" alt="auto-zoom"></p>
+    <p><img src="../../../assets/auto-zoom.gif" width="30%" alt="The camera zooms in on distant barcodes"></p>
     <p>Auto Zoom</p>
 </div>
 

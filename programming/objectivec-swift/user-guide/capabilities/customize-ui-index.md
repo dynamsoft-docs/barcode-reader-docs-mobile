@@ -20,6 +20,6 @@ noTitleIndex: true
 | [Graphics (DrawingItems)](add-graphics.md) | Quadrilateral, rectangle, arc, etc. |
 
 <div align="center">
-    <p><img src="../../../assets/customize-ui.png" width="70%" alt="customize-ui"></p>
+    <p><img src="../../../assets/customize-ui.png" width="70%" alt="Camera view with buttons, DrawingItems, a scan region stroke, and a scan region mask"></p>
     <p>Customizable UI Elements</p>
 </div>
