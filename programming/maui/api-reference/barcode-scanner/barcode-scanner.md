@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: BarcodeScanner Class - Dynamsoft Barcode Reader MAUI Edition
-description: BarcodeScanner of DynamsoftBarcodeScanner MAUI is an activity class that implements Barcode scanning features.
+description: BarcodeScanner of DynamsoftBarcodeScanner MAUI is a class that implements Barcode scanning features.
 keywords: Barcode, scanner, activity
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -10,7 +10,7 @@ breadcrumbText: BarcodeScanner
 
 # Class BarcodeScanner
 
-`BarcodeScanner` is an activity class that implements Barcode scanning features.
+`BarcodeScanner` is a class that implements Barcode scanning features.
 
 ## Definition
 

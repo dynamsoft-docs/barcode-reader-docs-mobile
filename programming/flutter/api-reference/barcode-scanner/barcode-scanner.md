@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: BarcodeScanner Class - Dynamsoft Barcode Reader Flutter Edition
-description: BarcodeScanner of DynamsoftBarcodeScanner Flutter is an activity class that implements barcode scanning features.
+description: BarcodeScanner of DynamsoftBarcodeScanner Flutter is a class that implements barcode scanning features.
 keywords: Barcode, scanner, activity
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
