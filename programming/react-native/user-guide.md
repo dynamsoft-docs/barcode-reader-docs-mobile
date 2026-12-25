@@ -136,7 +136,7 @@ const BarcodeScanResultToDisplayString = (barcodeResult: BarcodeScanResult) => {
     let barcode = barcodeResult?.barcodes![0];
     displayString = `${barcode.formatString}: ${barcode.text}`;
   } else if (barcodeResult.resultStatus === EnumResultStatus.RS_CANCELED) {
-    displayString = 'Scan cancelled.';
+    displayString = 'Scan canceled.';
   } else {
     displayString = `ErrorCode: ${barcodeResult.errorCode}\n\nErrorMessage: ${barcodeResult.errorString}`;
   }
