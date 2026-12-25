@@ -67,63 +67,63 @@ License activation:
 
 | Old APIs | New APIs |
 | :------- | :------- |
-| `BarcodeReader.initLicense` | `DSLicenseManager.initLicense` |
+| `DynamsoftBarcodeReader.initLicense` | `DSLicenseManager.initLicense` |
 
 Process Single Image:
 
 | Old APIs | New APIs |
 | :------- | :------- |
-| `BarcodeReader.decodeFile` | `DSCaptureVisionRouter.captureFromFile` |
-| `BarcodeReader.decodeFileInMemory` | `DSCaptureVisionRouter.captureFromFileBytes` |
-| `BarcodeReader.decodeBuffer` | `DSCaptureVisionRouter.captureFromBuffer` |
-| `BarcodeReader.decodeBufferedImage` | `DSCaptureVisionRouter.captureFromImage` |
-| `class TextResult` | `class BarcodeResultItem` |
-| `BarcodeReader.decodeBase64String` | **Currently not available**. |
+| `DynamsoftBarcodeReader.decodeFileWithName` | `DSCaptureVisionRouter.captureFromFile` |
+| `DynamsoftBarcodeReader.decodeFileInMemory` | `DSCaptureVisionRouter.captureFromFileBytes` |
+| `DynamsoftBarcodeReader.decodeBuffer` | `DSCaptureVisionRouter.captureFromBuffer` |
+| `DynamsoftBarcodeReader.decodeImage` | `DSCaptureVisionRouter.captureFromImage` |
+| `class iTextResult` | `class DSBarcodeResultItem` |
+| `DynamsoftBarcodeReader.decodeBase64` | **Currently not available**. |
 
 Process the video streaming:
 
 | Old APIs | New APIs |
 | :----------- | :------- |
-| `BarcodeReader.setImageSource` | `DSCaptureVisionRouter.setInput` |
-| `BarcodeReader.startScanning` | `DSCaptureVisionRouter.startCapturing` |
-| `BarcodeReader.stopScanning` | `DSCaptureVisionRouter.stopCapturing` |
-| `BarcodeReader.setTextResultListener` | `DSCaptureVisionRouter.addResultReceiver` |
-| `BarcodeReader.setIntermediateResultListener` | `DSCaptureVisionRouter.getIntermediateResultManager.addResultReceiver` |
-| `BarcodeReader.set/getMinImageReadingInterval` | `DSSimplifiedCaptureVisionSettings.minImageCaptureInterval` |
-| `BarcodeReader.enableResultVerification` | `DSMultiFrameResultCrossFilter.enableResultCrossVerification` |
-| `BarcodeReader.enableDuplicateFilter` | `DSMultiFrameResultCrossFilter.enableResultDeduplication` |
+| `DynamsoftBarcodeReader.setImageSource` | `DSCaptureVisionRouter.setInput` |
+| `DynamsoftBarcodeReader.startScanning` | `DSCaptureVisionRouter.startCapturing` |
+| `DynamsoftBarcodeReader.stopScanning` | `DSCaptureVisionRouter.stopCapturing` |
+| `DynamsoftBarcodeReader.setDBRTextResultListener` | `DSCaptureVisionRouter.addResultReceiver` |
+| `DynamsoftBarcodeReader.setDBRIntermediateResultListener` | `DSCaptureVisionRouter.getIntermediateResultManager.addResultReceiver` |
+| `DynamsoftBarcodeReader.minImageReadingInterval` | `DSSimplifiedCaptureVisionSettings.minImageCaptureInterval` |
+| `DynamsoftBarcodeReader.enableResultVerification` | `DSMultiFrameResultCrossFilter.enableResultCrossVerification` |
+| `DynamsoftBarcodeReader.enableDuplicateFilter` | `DSMultiFrameResultCrossFilter.enableResultDeduplication` |
 | `Protocol ImageSource` | `Class DSImageSourceAdapter` |
-| `Protocol TextResultListener` | `Protocol DSCapturedResultReceiver` |
-| `Protocol IntermediateResultListener` | `Protocol DSIntermediateResultReceiver` |
-| `class TextResult` | `class DSBarcodeResultItem` |
+| `Protocol DBRTextResultListener` | `Protocol DSCapturedResultReceiver` |
+| `Protocol DBRIntermediateResultListener` | `Protocol DSIntermediateResultReceiver` |
+| `class iTextResult` | `class DSBarcodeResultItem` |
 
 Template and Settings Management:
 
 | Old APIs | New APIs |
 | :------- | :------- |
-| `BarcodeReader.initRuntimeSettingsWithFile` | `DSCaptureVisionRouter.initSettingsFromFile` |
-| `BarcodeReader.initRuntimeSettingsWithString` | `DSCaptureVisionRouter.initSettings` |
-| `BarcodeReader.outputSettingsToFile` | `DSCaptureVisionRouter.outputSettingsToFile` |
-| `BarcodeReader.outputSettingsToString` | `DSCaptureVisionRouter.outputSettings` |
-| `BarcodeReader.resetRuntimeSettings` | `DSCaptureVisionRouter.resetSettings` |
-| `BarcodeReader.appendTplFileToRuntimeSettings` | **Not available**. |
-| `BarcodeReader.appendTplStringToRuntimeSettings` | **Not available**. |
-| `BarcodeReader.getRuntimeSettings` | `DSCaptureVisionRouter.getSimplifiedSettings` |
-| `BarcodeReader.updateRuntimeSettings` | `DSCaptureVisionRouter.updateSettings` |
-| `PublicRuntimeSettings.region` | `DSSimplifiedCaptureVisionSettings.roi` & `DSSimplifiedCaptureVisionSettings.roiMeasuredInPercentage` |
-| `PublicRuntimeSettings.timeout` | `DSSimplifiedCaptureVisionSettings.timeout` |
-| `PublicRuntimeSettings.minBarcodeTextLength` | `DSSimplifiedBarcodeReaderSettings.minBarcodeTextLength` |
-| `PublicRuntimeSettings.minResultConfidence` | `DSSimplifiedBarcodeReaderSettings.minResultConfidence` |
-| `PublicRuntimeSettings.localizationModes` | `DSSimplifiedBarcodeReaderSettings.localizationModes` |
-| `PublicRuntimeSettings.expectedBarcodesCount` | `DSSimplifiedBarcodeReaderSettings.expectedBarcodesCount` |
-| `PublicRuntimeSettings.barcodeFormatIds` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
-| `PublicRuntimeSettings.barcodeFormatIds_2` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
-| `PublicRuntimeSettings.deblurModes` | `DSSimplifiedBarcodeReaderSettings.deblurModes` |
-| `PublicRuntimeSettings.deblurLevel` | **Not available**, use `DSSimplifiedBarcodeReaderSettings.deblurModes`. |
-| `PublicRuntimeSettings.maxAlgorithmThreadCount` | `DSSimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
-| `FurtherModes.grayscaleTransformationModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
-| `FurtherModes.imagePreprocessingModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |
-| `PublicRuntimeSettings.scaleDownThreshold` | `DSSimplifiedBarcodeReaderSettings.scaleDownThreshold` |
+| `DynamsoftBarcodeReader.initRuntimeSettingsWithFile` | `DSCaptureVisionRouter.initSettingsFromFile` |
+| `DynamsoftBarcodeReader.initRuntimeSettingsWithString` | `DSCaptureVisionRouter.initSettings` |
+| `DynamsoftBarcodeReader.outputSettingsToFile` | `DSCaptureVisionRouter.outputSettingsToFile` |
+| `DynamsoftBarcodeReader.outputSettingsToString` | `DSCaptureVisionRouter.outputSettings` |
+| `DynamsoftBarcodeReader.resetRuntimeSettings` | `DSCaptureVisionRouter.resetSettings` |
+| `DynamsoftBarcodeReader.appendTplFileToRuntimeSettings` | **Not available**. |
+| `DynamsoftBarcodeReader.appendTplStringToRuntimeSettings` | **Not available**. |
+| `DynamsoftBarcodeReader.getRuntimeSettings` | `DSCaptureVisionRouter.getSimplifiedSettings` |
+| `DynamsoftBarcodeReader.updateRuntimeSettings` | `DSCaptureVisionRouter.updateSettings` |
+| `iPublicRuntimeSettings.region` | `DSSimplifiedCaptureVisionSettings.roi` & `DSSimplifiedCaptureVisionSettings.roiMeasuredInPercentage` |
+| `iPublicRuntimeSettings.timeout` | `DSSimplifiedCaptureVisionSettings.timeout` |
+| `iPublicRuntimeSettings.minBarcodeTextLength` | `DSSimplifiedBarcodeReaderSettings.minBarcodeTextLength` |
+| `iPublicRuntimeSettings.minResultConfidence` | `DSSimplifiedBarcodeReaderSettings.minResultConfidence` |
+| `iPublicRuntimeSettings.localizationModes` | `DSSimplifiedBarcodeReaderSettings.localizationModes` |
+| `iPublicRuntimeSettings.expectedBarcodesCount` | `DSSimplifiedBarcodeReaderSettings.expectedBarcodesCount` |
+| `iPublicRuntimeSettings.barcodeFormatIds` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
+| `iPublicRuntimeSettings.barcodeFormatIds_2` | `DSSimplifiedBarcodeReaderSettings.barcodeFormatIds` |
+| `iPublicRuntimeSettings.deblurModes` | `DSSimplifiedBarcodeReaderSettings.deblurModes` |
+| `iPublicRuntimeSettings.deblurLevel` | **Not available**, use `DSSimplifiedBarcodeReaderSettings.deblurModes`. |
+| `iPublicRuntimeSettings.maxAlgorithmThreadCount` | `DSSimplifiedBarcodeReaderSettings.maxThreadsInOneTask` |
+| `iFurtherModes.grayscaleTransformationModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleTransformationModes` |
+| `iFurtherModes.imagePreprocessingModes` | `DSSimplifiedBarcodeReaderSettings.grayscaleEnhancementModes` |
+| `iPublicRuntimeSettings.scaleDownThreshold` | `DSSimplifiedBarcodeReaderSettings.scaleDownThreshold` |
 
 Please use the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/) to upgrade your template if you are using `initRuntimeSettingsWithFile` or `initRuntimeSettingsWithString`. 
 
