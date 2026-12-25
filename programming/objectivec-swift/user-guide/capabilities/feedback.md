@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Add Scan Feedback for BarcodeScanner - Dynamsoft Barcode Reader iOS
-description: Learn how to enable scan feedback for BarcodeScanner on iOS, including beep and vibration.
+title: Add Scan Feedback - Dynamsoft Barcode Reader iOS
+description: Learn how to add scan feedback in Dynamsoft Barcode Reader iOS, including beep and vibration.
 keywords: BarcodeScanner, scanner, iOS, feedback, beep, vibration
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

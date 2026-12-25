@@ -1,14 +1,14 @@
 ---
 layout: default-layout
-title: UI Configurations - Dynamsoft Barcode Reader iOS
-description: Learn how to add basic UI elements on the DCECameraView for iOS edition.
+title: Customize Overlay with DrawingItems - Dynamsoft Barcode Reader iOS
+description: Learn how to add graphics to the CameraView and how to change their style in Dynamsoft Barcode Reader iOS.
 keywords: UI Configurations, iOS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
 ---
 
-# UI Configurations
+# Customize Overlay with DrawingItems
 
 > [!Important]
 > Features on this page are only available for the **Foundational APIs**.

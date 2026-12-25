@@ -29,7 +29,7 @@ redirect_from:
 > - ✅ New features and capabilities as they're released
 > - ✅ Full technical support and active maintenance
 
-Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend you to follow the [User Guide](../user-guide.md) and re-write your codes. This section highlights only the key changes and necessary actions for upgrading the SDK.
+Dynamsoft Barcode Reader SDK has been refactored to integrate with DynamsoftCaptureVision (DCV) architecture since version 10. To upgrade from version 9.x or earlier to 11.x, we recommend that you follow the [User Guide](../user-guide.md) and rewrite your code. This section highlights only the key changes and necessary actions for upgrading the SDK.
 
 **⚠️ Version 9.x is in maintenance mode only** - no new features or algorithm updates will be backported.
 
@@ -57,11 +57,11 @@ Follow the [SPM installation steps](../user-guide.md#add-the-sdk-via-swift-packa
 
 3. Click on the project settings then go to **General –> Frameworks, Libraries, and Embedded Content**. Set the **Embed** field to **Embed & Sign** for all above **xcframeworks**.
 
-### Update the Template File
+## Update the Template File
 
 If you are using a template file, please use the [online template converter](https://www.dynamsoft.com/tools/template-upgrade/) to convert it to the latest version. 
 
-### API Change Reference List
+## API Change Reference List
 
 License activation:
 

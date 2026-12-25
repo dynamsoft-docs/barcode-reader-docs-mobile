@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Scan Multiple Barcodes with BarcodeScanner - Dynamsoft Barcode Reader iOS
-description: Use BarcodeScanner iOS edition to scan multiple barcodes
+title: Single & Multiple Barcode Scanning - Dynamsoft Barcode Reader iOS
+description: Learn how to scan a single barcode or multiple barcodes with Dynamsoft Barcode Reader iOS.
 keywords: Multiple barcodes, iOS
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

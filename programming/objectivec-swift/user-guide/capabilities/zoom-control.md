@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Zoom Control for BarcodeScanner - Dynamsoft Barcode Reader iOS
-description: Learn how to configure zoom control for BarcodeScanner on iOS, including auto-zoom and zoom factor.
+title: Zoom Control - Dynamsoft Barcode Reader iOS
+description: Learn how to configure zoom control in Dynamsoft Barcode Reader iOS, including auto-zoom and zoom factor.
 keywords: BarcodeScanner, scanner, iOS, auto-zoom, zoom
 needAutoGenerateSidebar: true
 needGenerateH3Content: true

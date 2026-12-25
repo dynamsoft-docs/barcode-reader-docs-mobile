@@ -1,7 +1,7 @@
 ---
 layout: default-layout
-title: Customize the UI of BarcodeScanner - Dynamsoft Barcode Reader iOS
-description: Learn how to customize the BarcodeScanner UI on iOS.
+title: Add Functional Buttons - Dynamsoft Barcode Reader iOS
+description: Learn how to display the torch button and the camera toggle button in Dynamsoft Barcode Reader iOS.
 keywords: BarcodeScanner, scanner, iOS, scan region, torch button, close button, scan laser
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -16,11 +16,11 @@ noTitleIndex: true
 | Camera toggle button |
 | Close button (BarcodeScanner API only) |
 
-BarcodeScanner provides a set of UI elements that you can easily customize.
+`CameraView` provides a torch button and a camera toggle button. For how to configure the buttons of the `BarcodeScanner` component, see [Customize Scanner UI](../scanner-customize-ui.md#buttons).
 
 <div align="center">
-    <p><img src="../../../assets/buttons.png" width="70%" alt="buttons"></p>
-    <p>buttons</p>
+    <p><img src="../../../assets/buttons.png" width="70%" alt="Camera view with a close button, a torch button, and a camera toggle button"></p>
+    <p>Buttons</p>
 </div>
 
 - Torch button: A clickable button that turns the torch on or off.
