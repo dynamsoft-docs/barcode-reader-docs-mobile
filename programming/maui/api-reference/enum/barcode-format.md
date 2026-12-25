@@ -29,7 +29,7 @@ namespace Dynamsoft.BarcodeReader.Maui
         BF_ALL = 0xFFFFFFFEFFFFFFFF,
         /** Default barcode formats that are commonly used. This is a subset of `BF_ALL` tailored for general use. */
         BF_DEFAULT = 0xFE3BFFFF,
-        /** One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED and BF_MSI_CODE. */
+        /** One-dimensional barcode formats, including BF_CODE_39, BF_CODE_128, BF_CODE_93, BF_CODABAR, BF_ITF, BF_EAN_13, BF_EAN_8, BF_UPC_A, BF_UPC_E, BF_INDUSTRIAL_25, BF_CODE_39_EXTENDED, BF_MSI_CODE, and BF_CODE_11. */
         BF_ONED = 0x3007FF,
         /** Code 39 format, widely used in various industries for inventory and manufacturing. */
         BF_CODE_39 = 1L << 0,

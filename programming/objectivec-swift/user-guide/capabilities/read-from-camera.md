@@ -78,9 +78,11 @@ Follow these three steps to read barcodes from the camera:
 
 To use another camera source, complete the following steps so the library can process the input:
 
-1. Receive the camera input.
-2. Convert the raw camera input to a `DSImageData` object.
-3. Use `addImageToBuffer` to add the `ImageData` object to the buffer. 
+1. Create a class that extends `ImageSourceAdapter`.
+2. Receive the camera input in this class.
+3. Convert the raw camera input to an `ImageData` object.
+4. Use `addImageToBuffer` to add the `ImageData` object to the buffer.
+5. Use `CaptureVisionRouter.setInput` to set an object of your class as the input source.
 
 ## Result Receiver
 

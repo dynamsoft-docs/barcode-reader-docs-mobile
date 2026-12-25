@@ -101,7 +101,7 @@ var onScannedResult: ((BarcodeScanResult) -> Void)?
    [self.view addSubview:self.label];
 }
 
-// Config a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
+// Configure a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
 - (void)buttonTapped {
    DSBarcodeScannerViewController *vc = [[DSBarcodeScannerViewController alloc] init];
    DSBarcodeScannerConfig *config = [[DSBarcodeScannerConfig alloc] init];
@@ -156,7 +156,7 @@ class ViewController: UIViewController {
       view.addSubview(label)
    }
 
-   // Config a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
+   // Configure a button on the UI. Pop the BarcodeScannerViewController when the button is clicked.
    @objc func buttonTapped() {
           let vc = BarcodeScannerViewController()
           // Set up the license via the BarcodeScannerConfig
